@@ -185,7 +185,11 @@ whose tier, Strength and Luck set the weapon quality.
 
 The guild gets equipment from the shop, from crafting, and from drops.
 
-The shop is available from rank F, where the player can buy items and equipment.
+The shop is available from rank F, where the player can buy items and equipment. A piece
+sells to the shop for 5 gold at F class, doubling each class, and the shop charges twice
+what it pays, so an F-class piece costs 10 gold to buy. A piece's class alone sets the
+price — a well-rolled piece is worth more to the guild than to the shop, so the good
+ones go on members and the rest are sold at the flat rate for their class.
 
 Crafting is something the guild has only by holding a Blacksmith or an Armourer — the
 Blacksmith and the Armourer unlock at guild rank D. A craft takes real time and runs on
