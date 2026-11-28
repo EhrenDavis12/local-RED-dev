@@ -206,7 +206,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   on the floor power budget, questions on dungeon gold and fees, and questions on gear
   finds).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
-  as much, a dead Cook adds nothing and a Cook heals the same at every level for now, open
-  questions on the Cook).
+  as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
+  open questions on the Cook).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.
