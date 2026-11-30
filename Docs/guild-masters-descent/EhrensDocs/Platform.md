@@ -19,8 +19,12 @@ A dive in progress is saved too. If the game is sent to the background or killed
 through a dive, the save holds the dive itself, and opening the game again carries the
 dive on where it stopped — partway through a floor, if that's where it was. Closing the
 game never undoes a death: a member who died on the dive is still dead when the game
-opens again. Nor does it give back a potion: one drunk on the dive is still gone, and
-every member on the dive opens again holding exactly the potions left in their slots.
+opens again. Nor does it give back a potion: one drunk on the dive is still gone, a buff
+used on it too, and every member on the dive opens again holding exactly the potions
+left in their slots, buffs included.
+Nor does it roll a floor's loot again, or the weapon or armour piece it dropped: a
+floor's drops come from the dive's own saved rolls, and a piece the party carries keeps
+the figures it dropped with.
 A member holds potions only on a raid, so as a save loads, whatever sits in the slots of
 a member not on the saved dive goes back to the stores — which is how a played mission
 the game closed partway through comes back: its undrunk potions in the stores, its drunk
@@ -29,14 +33,20 @@ ones gone.
 That holds inside a battle too. For now the rest of a battle the game closed in plays out
 exactly as it would have if the game had never closed, the same rolls and all — closing
 and opening the game can't re-roll an attack or dodge a death. An attack already made
-counts as made, even if it hadn't finished showing on screen. The save holds where every
-cooldown stands — how long each fighter still has to wait, whether one is owed a free
-attack from the Luck reset, and how far each lasting effect has run — and what's left in
-every fighter's Luck bag, the enemies' too, so nothing is drawn again as it loads. It
-doesn't hold an order the player gave that hasn't been used yet: an ordered drink is
-lost when the game closes, and the battle carries on from the save with none. Saving
-doesn't bank anything, either: the gold found on the dive is still the party's until the
-dive ends, and what was found since the last rest area can still be lost.
+counts as made, even if it hadn't finished showing on screen, and so does every special
+that went off in the middle of it. The save holds where every cooldown stands — how long
+each fighter still has to wait, whether one is owed a free attack from the Luck reset,
+whether a full bar's special is still waiting to go off, and how far each lasting effect
+has run — and what's left in every fighter's Luck bag, the enemies' too, so nothing is
+drawn again as it loads. A Fighter or a Brute can be waiting on its special and a free
+attack at once, and the save holds both. The save holds every buff running and what it
+raises, and how many of a God's Wish's Trues each member's bag still holds unspent, so
+closing and opening the game neither ends a buff early nor gives a used one back. It
+doesn't hold an order the player gave that hasn't been used yet: an ordered drink is lost
+when the game closes, and the battle carries on from the save with none, and a buff that
+hadn't yet taken effect isn't used, its potion still held. Saving doesn't bank anything,
+either: the gold, loot and gear found on the dive are still the party's until the dive
+ends, and what was found since the last rest area can still be lost.
 
 A battle doesn't move on while the game is closed or in the background: it picks up at
 the moment it stopped. A long gap between two frames is dropped rather than played fast —
@@ -47,25 +57,52 @@ A save never costs the player the save before it. If saving fails, or the phone 
 partway through, the slot still holds the last good save, whole.
 
 Loading never changes or deletes a save. A save the game can't read, or one made by a
-newer version of the game, is reported as such and left on the phone as it is. A save
-made by an older version still loads; a dive one of those saved between battles, from
-before the save held special bars, loads with every bar empty, a save from before potions
-loads with none in the stores and none on any member, a save from before slots loads a
-member on the saved dive with the one potion they held and puts anyone else's in the
-stores, so no potion is made or lost, a save from before shields loads with no shields in
-the stores and none on any Tank, a save from before the Luck bag loads every member, and
-every enemy in a saved battle, with an empty bag that fills from that character's Luck at
-its first pull, and a save from before saved teams loads with all three empty. A saved
-battle is never judged against a placeholder number — a fighter left waiting longer than
-its own cooldown is accepted — so rebalancing a placeholder can't turn a good save into
-one the game can't read.
+newer version of the game, is reported as such and left on the phone as it is. A save made
+by an older version still loads; a dive one of those saved between battles, from before
+the save held special bars, loads with every bar empty, a save from before potions loads
+with none in the stores and none on any member, a save from before slots loads a member on
+the saved dive with the one potion they held and puts anyone else's in the stores, so no
+potion is made or lost, a save from before shields loads with no shields in the stores and
+none on any Tank, a save from before the Luck bag loads every member, and every enemy in a
+saved battle, with an empty bag that fills from that character's Luck at its first pull, a
+save from before saved teams loads with all three empty, a battle saved before specials
+went off by themselves loads with no special waiting, a bar full in it going off as the
+battle carries on, a save from before lost health healed at home loads every member in the
+hall at full health, and a save from before enemies had a cost keeps each dungeon as it
+was made, three battles a floor, with every monster saved without a cost, on a floor or in
+a battle saved partway through, costing its rank's baseline: at F its type's starting
+stats, and a kill that pays the full F value, never nothing. A save from before monsters
+carried gear keeps each dungeon as it was made, with every monster, on a floor or in a
+battle saved partway through, carrying no gear and keeping the cost and stats it was
+saved with. A save from before loot loads with no ore or herb in the stores, and a dive
+saved in it carries no loot. A dive saved before dives dropped gear carries no dropped
+piece. A save from before buff potions loads with none in the stores, none on any
+member, and none running in a saved battle. A saved battle is never judged against a
+placeholder number — a fighter left
+waiting longer than its own cooldown is accepted — so rebalancing a placeholder can't
+turn a good save into one the game can't read.
 
 Maximum health is never taken from a save: every member's and every monster's comes from
 the Constitution saved with them, so a save made before health followed Constitution
 loads under the rule as it is now.
 
+Current health is taken from a save. Every member is saved with the health they have and
+the part of a minute already counted toward their next point, so closing and opening the
+game gives back no more health than the time away heals, and never loses that part of a
+minute. As a save loads, a member's health is capped at the maximum their Constitution
+gives; a higher maximum doesn't raise it, and the gap heals with time at home.
+
 Every member's Luck bag is saved with them, part-used as it is, so closing the game
 between battles or between dives never refills a bag or hands back a token.
+
+Experience is saved exactly, as a whole number of parts of a point, 21,621,600 parts to
+the point. That is 360,360, which every party size from 1 to 15 divides, times 60, so a
+point of an enemy's cost pays a whole number of parts — a thirtieth of a point at F, a
+twentieth from E up — and a combat's share is never rounded. Times 30 would cover F only:
+an E-rank share split eight ways would stop coming out whole. A save from before enemies
+had a cost counted 360,360 parts to the point, and as it loads every member's experience
+is multiplied by 60, once and without loss, so their bar, level and whole experience
+read the same.
 
 For now:
 
@@ -81,12 +118,34 @@ For now:
   to none, and the save loads. So is a member holding fewer than none, who goes to none,
   and a member on the saved dive holding more than their slots take, whose extra goes to
   the stores.
+- A save holding fewer than no ore or herb of a kind and rank in the stores, or a
+  material or rank that doesn't exist, is fixed as it loads: that count goes to none,
+  and the save loads.
+- A save holding fewer than no buff potions of a kind, in the stores or on a member, is
+  fixed as it loads: that count goes to none, and the save loads. A member on the saved
+  dive holding more potions in all than their slots take is cut to their slots, the buffs
+  going back to the stores before any healing potion, the last kind the Alchemist's list
+  names first.
+- A saved battle's buffs that can't be true are fixed as it loads: a raise below none
+  goes to none, and a member's unspent God's Wish Trues are held between none and the
+  smaller of 2 and the Trues left in their bag. The save loads.
+- A saved dive's loot that can't be true — fewer than none of anything, a material or
+  rank that doesn't exist, or more found since the last rest area than the party carries
+  in all — makes the save one the game can't read, as the dive's gold does.
+- A saved dive's dropped weapon or armour piece that can't be true — a shield, a kind or
+  class that doesn't exist, a range starting below 0 or above its top, a maximum
+  durability below 1, or a current durability below none or past its maximum — makes
+  the save one the game can't read, as its loot does. Nothing is judged against the gear
+  bands.
 - A special bar saved below empty or past full is brought back inside the bar as it
   loads, and a dive saved between battles where every bar should be empty — at a rest
   area, or before a floor's first battle — loads with them empty.
 - A member on a saved dive keeps the health they had when the game saved, capped at
   their maximum — so a member saved at 7 of 10 under the old rule loads at 7 of, say,
   50, rather than keeping the damage they had taken.
+- A member in the hall saved with no health, which would read as dead, loads with 1. A
+  count toward the next point saved below none, or at a full minute or more, is brought
+  inside the minute as it loads, and a member at full loads with none counted.
 - A save made before experience became one bar per rank loads each member with their
   level and stats kept and their experience at the point where that level starts — an
   F-rank member at level 5 loads with 6, one at level 1 with none. On a dive one of those
@@ -100,6 +159,13 @@ For now:
   twice, or a member in it twice — is emptied as it loads, and the save loads. A saved
   team holding a member who has since left the guild keeps them, and can't be picked
   until it's saved over.
+- A saved monster's weapon or armour that can't be true — not its own type's kind for
+  that slot, a class that doesn't exist, a range starting below 0 or above its top, a
+  maximum durability below 1, or a current durability below none or past its maximum —
+  makes the save one the game can't read, on a dungeon floor or in a battle saved partway
+  through. So do a monster's stat points saved above its cost, or below 5 other than 0,
+  which reads as the cost. Nothing is judged against the gear bands, so rebalancing a
+  band can't turn a good save into one the game can't read.
 
 ## Open Questions
 
@@ -110,3 +176,10 @@ For now:
   had, capped at their new maximum. Should they keep the damage they had taken instead?
 - Is a saved Luck bag that can't be true — more tokens than a bag holds, fewer than none,
   or more Trues than tokens — emptied as it loads, or is the save refused?
+- A member in the hall saved with no health loads with 1. Is that right, or is the save
+  refused?
+- A member on a saved dive holding more potions than their slots take is cut to their
+  slots. Which kind goes back to the stores first?
+- Is a saved battle's buff that can't be true — a raise below none, or more of a God's
+  Wish's Trues unspent than the bag could hold — fixed as it loads, or is the save
+  refused?

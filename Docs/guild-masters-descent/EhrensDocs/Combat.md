@@ -28,7 +28,7 @@ Some enemy types can reposition mid-battle too, but not all of them can.
 **Why:** The original lets the player change formation mid-battle and names no cost, so it
 stays free for now.
 
-## Change: Status line on formation cost, speed and pausing
+## Change: Status line on formation cost and speed
 
 > Proposed 2026-11-11 · for review
 
@@ -47,12 +47,15 @@ stays free for now.
 
 ```
 > **Status:** Early design. Nothing is built yet — the grid, the cooldown pacing, the Luck
-> reset's chance, how a special fires, what formation costs and the fight's speed are
-> settled, and for now the fight can be paused; whether the enemies keep coming once the
-> grid is full, and whether the Mage's field bites a member that drinks are not.
+> reset's chance, how a special fires, the never-pausing simulation, what formation costs
+> and the fight's speed are settled; whether the enemies keep coming once the grid is
+> full, and whether the Mage's field bites a member that drinks are not.
 ```
 
-**Why:** What formation costs and the fight's speed are now settled, and the fight can be paused for now (see the changes on Formation and Player Input).
+**Why:** What formation costs and the fight's speed are now settled (see the changes on
+Formation and Player Input). The never-pausing simulation stays as the original has it:
+the pause button is only in a development build, in "The fight pauses only in a
+development build".
 
 ## Change: Formation-cost question answered
 
@@ -89,15 +92,16 @@ and the defender's mitigation is applied to it separately.
 Each strike of a multi-strike attack is resolved on its own: it rolls to hit separately,
 and the defender's mitigation is applied to it separately.
 
-For now a dive never leaves a member injured: a member comes home fine, or doesn't come
-home. Where everyone stands at the end of a battle is where they start the next one, and
+For now a dive never leaves a member injured: a member comes home, hurt or not, or
+doesn't come home. Where everyone stands at the end of a battle is where they start the next one, and
 the dead leave their places empty.
 ```
 
 **Why:** The dive is built this way. No doc says whether a dive can leave a member injured,
 or whether the formation carries from one battle to the next. Not settled by this: what
 reaching 0 health does on a training run, which "can injure a member, but can never kill
-one". Each is proposed as a question for `## Open Questions`.
+one". Each is proposed as a question for `## Open Questions`. Coming home hurt is lost health
+that heals at home, as `Core Concept.md` `## The Mead Hall` says, not the injured status.
 
 ## Change: A battle ends in a stand-off after a set time, for now
 
@@ -127,8 +131,7 @@ and a stand-off kills no one further.
 ```
 
 **Why:** The combat engine is built this way. No doc says whether a battle can run forever.
-The original paragraph is unchanged apart from the pause proposed in "The fight can be
-paused, for now"; the new one sits after it.
+The original paragraph is unchanged; the new one sits after it.
 
 ## Change: A special puts nothing in its owner's bar, for now
 
@@ -209,13 +212,14 @@ the allies behind the Tank rather than on the Tank. The duration is a count of t
 owner's own cooldown cycles, and a member who is dead completes no more of them, so
 there's no clock left for the effect to run on.
 
-The cycle an effect is cast in doesn't count: it lasts three of the owner's cycles after
-that. For now it ends once the third of those has played out, so the owner's next three
-cooldowns all happen under it — a vanished Rogue makes three attacks that can't miss, or
-one fewer for each it spends drinking a potion instead. For now, too, a free attack from
-the Luck reset isn't one of the three: only a cooldown that comes up after a wait counts.
-For now a field cast while the Mage's last one is still running stacks with it: both run,
-each to its own end, and both fields do their damage.
+A special going off isn't one of its owner's cycles, since it takes no action: the
+effect it casts lasts three of the owner's cycles after that. For now it ends once the
+third of those has played out, so the owner's next three cooldowns all happen under
+it — a vanished Rogue makes three attacks that can't miss, or one fewer for each it
+spends drinking a potion instead. For now, too, a free attack from the Luck reset isn't
+one of the three: only a cooldown that comes up after a wait counts. For now a field
+cast while the Mage's last one is still running stacks with it: both run, each to its
+own end, and both fields do their damage.
 ```
 
 **Why:** The combat engine is built this way. "Three of the owner's own cooldown cycles"
@@ -227,36 +231,24 @@ A drink ordered in place of an attack uses up one of the three too, as "Drinking
 is an order used at the next cooldown, for now" says, so the three are cooldowns, not
 attacks.
 
-## Change: What the targeting weights count, and how a taunt is spent
+## Change: How a taunt is spent
 
 > Proposed 2026-11-12 · for review
 
-**Where:** `## Targeting`, the paragraph (new paragraphs after it)
+**Where:** `## Targeting`, last paragraph (a new paragraph after it)
 
 **Now says:**
 
 ```
-Members and enemies pick targets by the same rule, whichever side they're on. The choice
-is weighted by how much damage that target has dealt, how easy it is to kill, and — for a
-far-range attacker — how far back its row sits, so it shoots past the front line at what
-stands behind it and leaves the two front lines fighting each other. A taunt overrides all
-three factors for an enemy until the taunted enemy's next hit — one attack, then it's
-spent — and the focus target the player marks overrides them for the whole party.
+A close attacker facing five in a front line gives the weakest of them 36% and each
+of the others 16%.
 ```
 
 **Proposed:**
 
 ```
-Members and enemies pick targets by the same rule, whichever side they're on. The choice
-is weighted by how much damage that target has dealt, how easy it is to kill, and — for a
-far-range attacker — how far back its row sits, so it shoots past the front line at what
-stands behind it and leaves the two front lines fighting each other. A taunt overrides all
-three factors for an enemy until the taunted enemy's next hit — one attack, then it's
-spent — and the focus target the player marks overrides them for the whole party.
-
-The damage counted is what the target has dealt in this battle, the Mage's lingering
-field included; how easy it is to kill is how low its health is now, next to the others
-the attacker can reach. How much each counts is a placeholder.
+A close attacker facing five in a front line gives the weakest of them 36% and each
+of the others 16%.
 
 The taunt is spent by that attack whether it hits or misses. While the taunter is out of
 reach, the taunted one picks as normal, and the taunt keeps for its next attack that can
@@ -265,12 +257,12 @@ dies. A taunt overrides the party's selected enemy too: a member taunted by an e
 goes for the Tank.
 ```
 
-**Why:** The combat engine is built this way. "Damage dealt" didn't say over what span,
-and "easy to kill" didn't say how it's judged. "Next hit — one attack" read two ways; this
-takes it as one attack, hit or miss. Nothing said what a taunt does while the taunter is
-out of reach, when two taunts overlap, when the taunter dies, or against the
-focus target the player marks — and with monsters having the six types, a monster Tank
-taunts members.
+**Why:** The combat engine is built this way. "Until the taunted enemy's next hit, one
+attack and then it's spent" reads two ways; this takes it as one attack, hit or miss.
+Nothing says what a taunt does while the taunter is out of reach, when two taunts
+overlap, when the taunter dies, or when a taunt and the focus target the player marks
+both make one target the only pick — and with monsters having the six types, a monster
+Tank taunts members.
 
 ## Change: Questions on specials, taunts and the dive
 
@@ -419,9 +411,10 @@ the special bar the same as any other attack. The member is eligible for a check
 its very next attack, the one that charges its cooldown normally — the lockout runs no
 further than the one free attack itself. Enemies get the Luck reset too, on the same terms
 as guild members. The free attack comes in the same tick, straight after the attack that
-earned it, and it's always the type's ordinary attack, never its special. For now a
-close-range fighter's free attack waits for its target like any other attack does. For
-now a special gets no Luck check.
+earned it — or after the special, when that attack filled its own bar — and it's always
+the type's ordinary attack, never its special. For now a close-range fighter's free
+attack waits for its target like any other attack does. For now a special gets no Luck
+check.
 ```
 
 **Why:** The combat engine is built this way. "Immediately" didn't say whether anyone else
@@ -644,8 +637,7 @@ fighters pulls nothing because a pull from a member's bag can't be handed back.
   its own bag, is the opening check a pull from that bag too, or a roll of its own?
 - A combatant that starts the fight ready attacks on the first tick. Is that an ordinary
   attack — with the Luck reset check after it, counting as one of its owner's cycles for a
-  lasting effect, and a special if its bar is full — or a free attack that gets none of
-  that?
+  lasting effect — or a free attack that gets none of that?
 ```
 
 **Why:** The combat engine is built with a default for now on all four: the first two in
@@ -655,11 +647,12 @@ original's own: Cooldowns calls the opening check a separate roll at the reset's
 and Luck Checks has every Luck check a character makes draw from the same bag. The pending
 changes to this list above are unchanged; these go after the entries they add.
 
-## Change: The fight can be paused, for now
+## Change: The fight pauses only in a development build
 
 > Proposed 2026-11-16 · for review
 
-**Where:** `## Player Input`, second paragraph
+**Where:** `## Player Input`, the paragraph beginning "The fight never pauses" (a new
+paragraph after it)
 
 **Now says:**
 
@@ -672,16 +665,21 @@ using a buff potion.
 **Proposed:**
 
 ```
-Nothing waits for the player. The fight runs from start to finish, and the player acts
-while it's running — changing formation, marking the focus target and using a buff potion.
-For now there's a pause button: it stops the fight and opens a pop-up to resume it or, on
-a dive or a played mission, quit. While it's paused the player can't mark the focus target
-or retreat.
+The fight never pauses, and nothing waits for the player. It runs from start to finish,
+and the player acts while it's running — changing formation, marking the focus target and
+using a buff potion.
+
+A development build — the Unity editor or a Development Build player — has a pause
+button, so the developer can stop the fight to take screenshots. It stops the fight and
+opens a pop-up to resume it or, on a dive or a played mission, quit. While it's paused
+the player can't mark the focus target or retreat. A release build, TestFlight included,
+has no pause: there the player leaves a dive or a played mission with the Retreat button.
 ```
 
-**Why:** The user, 2026-11-16: "Leave the pause button for now we can take it out later."
-The battle screen is built with it. This departs from the original's "The fight never
-pauses", so it stands for now.
+**Why:** The battle screen is built with a pause button. The user, 2026-11-24: "Pause
+make this a dev only feature. So i can pause and take screen shots if needed. but for
+released games this is not an option." So the original's "The fight never pauses" holds
+for the game as released, and the pause is only a tool for the developer.
 
 ## Change: The fight can be sped up, and only shows sooner
 
@@ -1000,8 +998,8 @@ Mage's field damages a character"
 - When a taunted member drinks instead of attacking, does the taunt keep for its next
   attack, or does the drink spend it?
 - With Auto on, below what share of their health does a member drink a potion?
-- With Auto on, when the player takes back a drink Auto ordered, or orders that member's
-  special instead, does the player's choice hold, or does Auto order the drink again?
+- With Auto on, when the player takes back a drink Auto ordered, does the player's choice
+  hold, or does Auto order the drink again?
 ```
 
 **Why:** The game is built with a default for now on each of these, in "Drinking a
@@ -1034,3 +1032,322 @@ before help (see the `Guild Members.md` change "Starting stats by type"). 100 ÷
 20) is 71.4, so 71 ticks, which is what this doc's own seconds list already says: "A
 newly recruited F-rank Rogue, 71 ticks". No combat type starts at Dexterity 5. The rest
 of the list is unchanged.
+
+## Change: A special goes off by itself, in its own turn
+
+> Proposed 2026-11-24 · for review
+
+**Where:** `## The Special Bar`, first paragraph (new paragraphs after it)
+
+**Now says:**
+
+```
+Each member and each enemy has a special bar, and the special fires the moment that bar is
+full — the same for both sides. It goes off once the attack that filled it has finished
+resolving, and it takes no action of its own, so a member doesn't give up an attack to use
+it. Each hit a member lands charges that member's bar: the first hit of an attack charges
+it by 30, and each additional hit — another strike of a multi-strike attack, or another
+target the attack reaches — charges it by 5. That's the base, and it's the same for
+every type. A bar fills on about the third hit once a bonus condition has fired, which
+is what puts a special inside the fight that earns it rather than the one after. Each
+combat type also has its own bonus condition, and each time it's met it adds 15 on top
+of that base — covered in the Individual Types doc. The attack that fills a bar need not
+be the holder's own — a bonus condition can be met while the holder isn't attacking at
+all, such as being hit or an ally taking a hit — and a bar that fills that way fires right
+then, in the middle of whichever attack filled it, the same as it would on the holder's
+own attack. The bar is full at 100.
+```
+
+**Proposed:**
+
+```
+Each member and each enemy has a special bar, and the special fires the moment that bar is
+full — the same for both sides. It goes off once the attack that filled it has finished
+resolving, and it takes no action of its own, so a member doesn't give up an attack to use
+it. Each hit a member lands charges that member's bar: the first hit of an attack charges
+it by 30, and each additional hit — another strike of a multi-strike attack, or another
+target the attack reaches — charges it by 5. That's the base, and it's the same for
+every type. A bar fills on about the third hit once a bonus condition has fired, which
+is what puts a special inside the fight that earns it rather than the one after. Each
+combat type also has its own bonus condition, and each time it's met it adds 15 on top
+of that base — covered in the Individual Types doc. The attack that fills a bar need not
+be the holder's own — a bonus condition can be met while the holder isn't attacking at
+all, such as being hit or an ally taking a hit — and a bar that fills that way fires right
+then, in the middle of whichever attack filled it, the same as it would on the holder's
+own attack. The bar is full at 100.
+
+A special goes off by itself. Nothing the player does, and nothing Auto does, can start,
+hold or take back a special, and a special and an ordered drink don't affect each other.
+A special takes its own turn and never lands at the same moment as another attack, hit
+or special. One that comes ready goes ahead of every attack that comes ready on the same
+tick, its holder's own free attack included, with no Dexterity compared and no draw
+between them; an attack that came ready on an earlier tick and is still waiting keeps
+its place ahead of it. Specials that come ready together go by their holders' own
+Dexterity, help from the support ring left out, highest first, then by a random draw.
+
+A bar filled in the middle of someone else's attack goes off after the hit that filled
+it and before that attack's next strike or next target, and the rest of the attack
+carries on against the fight as the special left it: a Fighter's first strike can fill a
+Tank's bar, so that its second strike meets Shields Up. When one strike fills several
+bars, they all go off after it, in the order above, so the order is set strike by strike
+rather than at the end of the attack. A special's own hits can fill someone else's bar
+the same way, so one special can go off in the middle of another. A special that has to
+wait doesn't hold the attack up: the attack carries on without it, and the special goes
+once its wait ends.
+
+Going off costs the holder nothing of its cooldown: the wait already running carries
+on, and when it comes up the holder makes its ordinary attack, or drinks if ordered to,
+never a special in its place. The attack that filled the bar still gets its Luck reset
+check. Charge earned while the bar is already full, such as the later strikes of the
+attack that filled it, is lost rather than carried into the next bar.
+
+A Fighter's flurry and a Brute's special wait the way a close-range attack does, until
+their target is back in its own spot, keeping that target and picking again only if it
+dies, goes out of reach or vanishes. A special whose holder dies before it goes off is
+lost, and none goes off once the battle has ended.
+
+For now:
+
+- A Fighter's or a Brute's special also waits until its holder is home. When the
+  holder's own attack filled the bar, it walks home first and then goes out again for
+  the special, ahead of any free attack that attack earned.
+- Volley and the Mage's field don't wait: they hit their target where it is, the way an
+  Archer's or a Mage's ordinary attack does. Vanish and Shields Up have no target, so
+  they never wait.
+- A bar already full when a fight begins goes off as the fight's first step, once the
+  battle's intro, or the ride in from the last battle, is over: after every opening Luck
+  check and before the first attack. That covers a bar carried full from the floor's
+  last battle.
+- Each member's skill button shows how full that member's bar is. Pressing it selects
+  that member, so the next tap on the grid moves them, and orders nothing.
+```
+
+**Why:** The combat engine and the battle screen are built this way. The original has a
+special go off the moment its bar is full, taking no action, but doesn't say where it
+falls among the other attacks on its tick, what becomes of charge earned while the bar
+is full, or what a bar already full as a fight begins does. Ordering it keeps the one
+rule of ours that beats the new docs — nothing lands at the same moment as anything
+else — and a close-range special waits for its target for the same reason a close-range
+attack does, as "A close-range attack waits for its target to be home" says. The skill
+buttons stay as a display of the bar, now that nobody orders a special. Each "for now" in
+the list is proposed as a question in "Questions on a special going off by itself".
+
+## Change: Questions on a special going off by itself
+
+> Proposed 2026-11-24 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- For a far-range attacker, each row further back counts double when the eighty is
+  shared out. Is that the right weight, and should it hold the same way on a grid three
+  rows deep as it does on the five-wide one?
+```
+
+**Proposed:**
+
+```
+- For a far-range attacker, each row further back counts double when the eighty is
+  shared out. Is that the right weight, and should it hold the same way on a grid three
+  rows deep as it does on the five-wide one?
+- When an Archer's Volley or a Mage's field goes off and the enemy it aims at is out of
+  its spot on an attack, should the special wait for it to walk back, or hit it wherever
+  it is?
+- A Fighter's or a Brute's own attack is usually what fills its special bar, and it is
+  out at its target when that happens. Should it walk back to its spot first and then
+  fire the special, or fire straight from where it stands?
+- A special bar that is already full when a fight starts — carried over from the floor's
+  last battle — should it go off the moment the fight begins?
+- Tapping a member's skill button no longer fires anything. Should the tap still select
+  that member, so they can then be moved on the grid, or should the button do nothing at
+  all?
+```
+
+**Why:** The game is built with a default for now on each of these, in "A special goes
+off by itself, in its own turn". The pending changes to this list above are unchanged;
+these go at the end of the list, after them.
+
+## Change: A tie for least health, and how the rows share the eighty, for now
+
+> Proposed 2026-11-24 · for review
+
+**Where:** `## Targeting`, last paragraph (new paragraphs after it, ahead of the one the
+pending "How a taunt is spent" change adds)
+
+**Now says:**
+
+```
+A close attacker facing five in a front line gives the weakest of them 36% and each
+of the others 16%.
+```
+
+**Proposed:**
+
+```
+A close attacker facing five in a front line gives the weakest of them 36% and each
+of the others 16%.
+
+Health left is counted in health points, not as a share of each one's most. For now,
+when more than one target the attacker can reach is tied for the least, the twenty is
+split evenly between them: with two of those five tied, it's 26%, 26%, 16%, 16% and 16%.
+
+For now a far-range attacker shares the eighty out to the rows first, then evenly among
+the targets it can reach in each row. A row's weight comes from where it sits on the
+grid: each row counts double the row directly in front of it, whether or not that row
+has anyone in it, and a row with no one the attacker can reach gets none of the eighty.
+So with the middle row empty, the back row counts four times the front. With two in the
+front row and one behind them, the weakest in front, the weakest gets 33⅓%, the other in
+front 13⅓%, and the one behind 53⅓%. Every chance is the exact figure, never rounded to
+a whole percent, and they always add up to a hundred.
+
+Every attack that picks a target picks it this way, on both sides, specials and a
+specialist's attack included.
+```
+
+**Why:** The combat engine is built this way. The original doesn't say how a tie for
+least health shares the twenty, or how "each row further back counting double" treats an
+empty row and the targets inside one row. Splitting the tie evenly, picking the row
+first, and weighting a row by its place on the grid even across an empty row are the
+user's going-ahead defaults, 2026-11-24. The original's own question on the far-range
+weight is unchanged and stays open.
+
+## Change: Using a buff potion mid-fight, for now
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Player Input`, the paragraph beginning "The fight never pauses" (new
+paragraphs after it, after the ones the pending changes above add)
+
+**Now says:**
+
+```
+The fight never pauses, and nothing waits for the player. It runs from start to finish,
+and the player acts while it's running — changing formation, marking the focus target and
+using a buff potion.
+```
+
+**Proposed:**
+
+```
+The fight never pauses, and nothing waits for the player. It runs from start to finish,
+and the player acts while it's running — changing formation, marking the focus target and
+using a buff potion.
+
+The player can use a buff at any moment the fight is running. Like a formation change, a
+use takes no fight time: it costs no one an attack or a cooldown, charges no bar and
+pulls no Luck token. It takes effect between two ticks, once whatever is due on the tick
+in progress has resolved; if the battle ends first, nothing is used. It takes one potion
+of its kind from a living member holding one, and reaches every party member alive at
+that moment, a specialist too, for the rest of that battle. No one is reached later, no
+monster is reached at all, and a fallen member's buffs can't be used.
+
+A buff's raise counts everywhere the battle reads that stat: damage, defence, each
+cooldown wait, the support ring's help, which of two attacks ready on the same tick goes
+first, and the figure the Tank's Shields Up gives. It never reaches anything outside the
+battle, and Rock Skin's never reaches health. Wind Step shortens only a wait that begins
+after it's used; a wait already running isn't shortened, and an attack already ready
+keeps its place in the order.
+
+For now:
+
+- Auto never uses a buff. Only the player does.
+- When more than one living member holds the kind being used, it comes out of the first
+  of them in the order the party was picked, so theirs is the slot freed for loot.
+- On the battle screen there's one button for each buff kind the living party still
+  holds, showing how many are left. Pressing it uses one. A buff button can't be pressed
+  while the fight is paused.
+```
+
+**Why:** The original says the player uses a buff while the fight runs, that it costs no
+member an attack, and that it reaches every member of the party, but not when in the
+fight it lands, whether the fallen or the monsters are reached, whose potion it uses, or
+which of the battle's uses of a stat its raise counts in. The combat engine is built this
+way. Auto never using a buff, whose potion is used, and the raise counting in the support
+ring's help, the same-tick order and Shields Up are defaults the build chose, not yet the
+user's word, proposed as questions in "Questions on buff potions". Rock Skin never
+reaching health is the original's own, in Specialists' `## The Alchemist`. The buttons are
+cheap to change; where they sit, and how a running buff is shown, are left to the look of
+the game.
+
+## Change: A God's Wish's Trues are drawn first and turn back when the battle ends, for now
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Luck Checks`, the paragraph beginning "Every Luck check a character makes"
+(a new paragraph after it)
+
+**Now says:**
+
+```
+Every Luck check a character makes draws from the same bag, so the checks compete with
+each other for the same tokens.
+```
+
+**Proposed:**
+
+```
+Every Luck check a character makes draws from the same bag, so the checks compete with
+each other for the same tokens.
+
+A God's Wish turns up to 2 of the Falses left in each reached member's bag into Trues: a
+bag with fewer than 2 Falses left converts what it has, and the bag holds as many tokens
+as before. For now, when a True is drawn while any converted True is still in the bag, a
+converted one is spent first, whatever the check. When the battle ends — won, lost, in a
+stand-off, or with the party turning back out of it — every converted True still unspent
+turns back into a False and stays in the bag. A God's Wish used while one is already
+running turns back what's left of the first before converting afresh, so a bag never
+holds more than 2 converted Trues.
+```
+
+**Why:** Specialists' `## The Alchemist` says God's Wish turns 2 Falses into Trues, that a
+converted True is spent when it's drawn, and that any still unspent turn back when the
+battle ends, but not which True a draw spends when the bag holds both, what a bag with
+fewer than 2 Falses left does, or what a second God's Wish does to the first's. The
+combat engine is built this way. A converted True being spent first is a default the
+build chose, not yet the user's word, proposed as a question in "Questions on buff
+potions"; it decides how many Trues the bag keeps once the battle ends. A second God's
+Wish replacing the first follows the original's "Using the same buff again replaces
+what's already running".
+
+## Change: Questions on buff potions
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- For a far-range attacker, each row further back counts double when the eighty is
+  shared out. Is that the right weight, and should it hold the same way on a grid three
+  rows deep as it does on the five-wide one?
+```
+
+**Proposed:**
+
+```
+- For a far-range attacker, each row further back counts double when the eighty is
+  shared out. Is that the right weight, and should it hold the same way on a grid three
+  rows deep as it does on the five-wide one?
+- Support-ring help is a share of the member's primary stat. When a buff raises that
+  stat, is the help worked out on the raised stat?
+- Two attacks ready on the same tick go in order of the higher Dexterity of its own, help
+  from the support ring left out. Does Wind Step's raise count in that Dexterity?
+- The Tank's Shields Up figure is his Constitution plus a roll of his armour, given to the
+  allies behind him as defence. Rock Skin reaches defence only — does it reach that
+  figure?
+- When several living members hold the kind being used, whose slot does it come out of?
+  It decides whose slot is free for loot at the dive's end.
+- After God's Wish, a member's bag holds its own Trues and up to 2 converted ones. When a
+  True is drawn, which is spent — a converted one first, or either at random?
+- Does Auto ever use a buff potion, and if so, when?
+```
+
+**Why:** The game is built with a default for now on each of these, in "Using a buff
+potion mid-fight, for now" and "A God's Wish's Trues are drawn first and turn back when
+the battle ends, for now": the help, the same-tick order and Shields Up all read the
+raised stat, the first holder in pick order gives up the potion, a converted True is
+spent first, and Auto never uses a buff. The pending changes to this list above are
+unchanged; these go at the end of the list, after them.

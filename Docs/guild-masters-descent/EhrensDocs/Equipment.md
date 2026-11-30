@@ -3,53 +3,9 @@
 > **Status:** Change notes against `Equipment.md`, for its owner to review. The original is
 > not edited.
 
-## Change: The Dorms shows none of a piece's numbers
+## Change: For now a mission yields only gold, and a dropped piece is the dungeon's rank
 
-> Proposed 2026-11-11 · for review
-
-**Where:** `## Assignment`, first paragraph
-
-**Now says:**
-
-```
-Gear sits in the guild's stores rather than belonging to any one member. The player
-assigns weapons and armour to members in the Dorms, a part of the guild hall where they
-see a piece's stats and hand gear to members.
-```
-
-**Proposed:**
-
-```
-Gear sits in the guild's stores rather than belonging to any one member. The player
-assigns weapons and armour to members in the Dorms, a part of the guild hall where they
-hand gear to members. For now the Dorms shows none of a piece's numbers — not its rolled
-range and not its durability.
-```
-
-**Why:** Answered: the Dorms is just blank at the moment. That replaces "see a piece's
-stats", which said the opposite.
-
-## Change: Dorms-visibility question answered
-
-> Proposed 2026-11-11 · for review
-
-**Where:** `## Open Questions`
-
-**Now says:**
-
-```
-- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
-  rough impression the way the recruiting board shows a candidate's strengths?
-```
-
-**Proposed:** delete. The other entries in `## Open Questions` stay as they are.
-
-**Why:** Answered: the Dorms shows nothing of a piece's numbers for now, written into
-Assignment.
-
-## Change: For now a dive yields only gold
-
-> Proposed 2026-11-11 · for review
+> Proposed 2026-11-25 · for review
 
 **Where:** `## Where Gear Comes From`, fourth and fifth paragraphs
 
@@ -78,16 +34,26 @@ rank for a mission drop.
 Materials feed better equipment: some missions are hunts for materials to make better
 equipment, and dives yield materials or items.
 
-For now, though, loot is just gold. In the first version a dive or a mission yields gold and nothing
-else — no materials, no items, and no dropped gear.
+For now a mission yields gold and nothing else, and only a dive drops gear. A piece a
+dive drops is the class of the dungeon's own rank, and how deep the floor is shows in the
+piece rather than its class: it's rolled from its class's bands the way a bought piece
+is, starting at full durability, and then its range slides toward the top of its band
+the deeper the floor, the same way a monster's piece does, never leaving the band.
+Durability doesn't slide. A dropped piece gets no Luck check, since that's a pull from
+a crafter's own Luck bag and a dropped piece has no crafter. Its figures are fixed once
+it drops, like any other piece's.
 ```
 
-**Why:** Answered: for now loot will just be gold. Both paragraphs have the dungeon
-dropping gear and yielding materials or items, which the first version doesn't do; they
-stay as the longer-term design, and the new paragraph scopes the first version. Missions
-are held to gold too, for now: that's a default the build chose, not yet the user's word,
-and it's proposed as a question in Core Concept's change "Questions on missions'
-defaults".
+**Why:** The game is built this way. Both paragraphs have the dungeon and missions
+dropping gear; they stay as the longer-term design, and the new paragraph scopes the
+first version. "Its class comes from where it dropped — from the dungeon's own rank and
+how deep the floor is" reads two ways, the depth raising the class or bettering the
+piece inside it; the game goes ahead with the second, a default the build chose, not yet
+the user's word, proposed as a question in The Dungeon's change "Questions on gear
+finds". Which floors drop a piece, and how it's carried home, is in The Dungeon's change
+"How a dive finds a weapon or armour piece, for now". Missions are held to gold, for
+now: that's a default the build chose, not yet the user's word, and it's proposed as a
+question in Core Concept's change "Questions on missions' defaults".
 
 ## Change: A dead member's gear takes a slot a piece, for now
 
@@ -114,7 +80,8 @@ For now each piece a dead member had on — weapon, armour, and a Tank's shield,
 or not — takes one slot. The room left is counted as the dive ends: the slots of the
 members still alive, a Porter's extra ones too, less the potions they still hold. A
 dead member's slots count for nothing, their potions take none of the room, and no
-potion or gold is left behind to make room for gear. The pieces come home in the order
+potion or gold is left behind to make room for gear, though loot is: the gear takes its
+slots first, and loot gets what's left. The pieces come home in the order
 the party was picked, each dead member's weapon first, then armour, then shield, and go
 back to the stores, held by no one; whatever no longer fits is left in the dungeon and
 lost. If a battle leaves no one in the party alive, every piece the party took in is
@@ -128,7 +95,9 @@ counted, which pieces come home when there isn't room for all, or what happens t
 gear when no one comes back. One slot a piece is a placeholder kept in the game's tuning
 file with the others. Which pieces come home first, and counting the room as the dive
 ends, are defaults the build chose, not yet the user's word, and they're proposed as
-questions in The Dungeon's change "Questions on the dive's defaults".
+questions in The Dungeon's change "Questions on the dive's defaults". Gear coming home
+before loot is a default too, proposed as a question in The Dungeon's change "Questions
+on loot".
 
 ## Change: Gear can be sold back to the shop
 
@@ -152,8 +121,8 @@ placeholder, to be balanced later.
 
 **Why:** Answered: sure, yes — the player can sell gear back to the shop. No doc said gear
 can be sold: `Core Concept.md`'s `## The Economy` has the guild selling items and
-materials at the shop, and that sentence is left as it is. With a dive yielding only gold
-for now, gear is the one thing the guild has to sell. What a piece's price is — each piece
+materials at the shop, and that sentence is left as it is. For now the shop buys back
+only gear: ore, herb and potions can't be sold. What a piece's price is — each piece
 is rolled, so two of the same kind and class differ, and crafted or dropped gear was never
 bought — is not settled by this.
 
@@ -182,11 +151,11 @@ defence bands do. For now, though, repair costs gold only: in the first version 
 piece is fixed for gold and no materials.
 ```
 
-**Why:** Answered: for now, repair costs gold only. Nothing in the first version gives the
-guild materials, so a broken piece could not otherwise be fixed. The paragraph and the
+**Why:** Answered: for now, repair costs gold only. Dives bring home ore and herb, but
+nothing spends them yet, so a broken piece is fixed for gold alone. The paragraph and the
 third paragraph's "for gold and materials" stay as the longer-term design; the new
-sentence scopes the first version. The open question on which materials a broken piece needs stays open for that
-longer-term design.
+sentence scopes the first version. The open question on how much ore or herb a broken
+piece needs stays open for that longer-term design.
 
 ## Change: Two questions on stores and condition
 
@@ -198,23 +167,24 @@ broken one"
 **Now says:**
 
 ```
-- Crafting a piece and fixing a broken one both take materials, and it isn't said which
-  kinds or how many either needs.
+- Crafting a piece and fixing a broken one both take materials, which come as ores or
+  herbs — the Dungeon doc covers where they come from — and it isn't said how much of
+  either goes into which.
 ```
 
 **Proposed:**
 
 ```
-- Crafting a piece and fixing a broken one both take materials, and it isn't said which
-  kinds or how many either needs.
+- Crafting a piece and fixing a broken one both take materials, which come as ores or
+  herbs — the Dungeon doc covers where they come from — and it isn't said how much of
+  either goes into which.
 - Are the guild's stores capped?
 - Where do the condition bands' edges fall? Good is above 50% and Worn is 25% to 49%, so a
   piece at exactly 50% — or between 49% and 50%, or between 24% and 25% — sits in no band.
 ```
 
 **Why:** None of the docs answers the first. The second is a gap in `## Durability`'s
-condition list. The existing entries, and the pending deletion of the Dorms question, are
-unchanged.
+condition list. The existing entries are unchanged.
 
 ## Change: A hit that does nothing still wears gear
 
@@ -273,105 +243,6 @@ nothing for a guild above rank F.
 there, isn't settled, so the shop doesn't rise with the guild yet. No guild rises above
 rank F yet, so the empty shop above F doesn't come up.
 
-## Change: The Brute carries axes and the Tank warhammers
-
-> Proposed 2026-11-14 · for review
-
-**Where:** `## What a Member Carries`, the list of the six weapon kinds
-
-**Now says:**
-
-```
-- Fighter — two-handed swords, and only two-handed swords
-- Brute — clubs
-- Tank — short swords
-- Archer — bows
-- Mage — staffs
-- Rogue — knives
-```
-
-**Proposed:**
-
-```
-- Fighter — two-handed swords, and only two-handed swords
-- Brute — axes
-- Tank — warhammers
-- Archer — bows
-- Mage — staffs
-- Rogue — knives
-```
-
-**Why:** Answered 2026-11-14: the weapons follow the character art that's already drawn —
-the Brute swings an axe and the Tank holds a warhammer. The user: "the tank now has a
-Warhammer just just make it so cause the animations to redo is painful". Only the names
-change. Each band in `## Quality` stays as it is, because a band is set by how a kind's
-strikes land, and the axe cleaves the way the club did. The next two changes rename the
-kinds in Quality's band lists.
-
-## Change: The Attack Damage bands name the axe and the warhammer
-
-> Proposed 2026-11-14 · for review
-
-**Where:** `## Quality`, the list after "Each kind's F-class Attack Damage band, in
-ascending order:"
-
-**Now says:**
-
-```
-- Knife, the Rogue's — 2–12
-- Staff, the Mage's — 3–15
-- Two-handed sword, the Fighter's — 4–16
-- Club, the Brute's — 4–18
-- Short sword, the Tank's — 5–21
-- Bow, the Archer's — 6–26
-```
-
-**Proposed:**
-
-```
-- Knife, the Rogue's — 2–12
-- Staff, the Mage's — 3–15
-- Two-handed sword, the Fighter's — 4–16
-- Axe, the Brute's — 4–18
-- Warhammer, the Tank's — 5–21
-- Bow, the Archer's — 6–26
-```
-
-**Why:** Follows "The Brute carries axes and the Tank warhammers". The bands are
-unchanged.
-
-## Change: The Durability bands name the axe and the warhammer
-
-> Proposed 2026-11-14 · for review
-
-**Where:** `## Quality`, the list after "Each kind's F-class Durability band, grouped by
-how many hits it lands in one attack:"
-
-**Now says:**
-
-```
-- Bow, the Archer's, and short sword, the Tank's — 40–80. One strike on one target, so
-  one hit an attack.
-- Knife, the Rogue's, and two-handed sword, the Fighter's — 80–160. Two strikes, so two
-  hits an attack.
-- Club, the Brute's, and staff, the Mage's — 120–240. One strike, but it lands on three,
-  so three hits an attack.
-```
-
-**Proposed:**
-
-```
-- Bow, the Archer's, and warhammer, the Tank's — 40–80. One strike on one target, so one
-  hit an attack.
-- Knife, the Rogue's, and two-handed sword, the Fighter's — 80–160. Two strikes, so two
-  hits an attack.
-- Axe, the Brute's, and staff, the Mage's — 120–240. One strike, but it lands on three,
-  so three hits an attack.
-```
-
-**Why:** Follows "The Brute carries axes and the Tank warhammers". The bands are
-unchanged.
-
 ## Change: The Tank carries a shield, and shields can be swapped
 
 > Proposed 2026-11-14 · for review
@@ -412,10 +283,12 @@ range and a Durability, each rolled once when it's made; its Defence band double
 each class above F, and its Durability band is the same at every class. There are four
 shields, each its own item with its own shop entry, and the shop sells all four at class
 F. In a battle the shield's range is rolled afresh on every strike, the same as the
-armour's, and it counts as part of the Tank's defence wherever defence is used — a
-Brute's hit quarters the whole of it, shield and armour together. It spends one use on
-every hit that lands on the Tank, wherever the armour spends one, and Shields Up spends
-none of it.
+armour's, and it counts as part of the Tank's defence on every strike against him — a
+Brute's hit quarters the whole of it, shield, armour and any Shields Up on him together.
+It isn't part of the figure Shields Up adds, which leaves the shield out, as Individual
+Types' change "The Tank's taunt, Shields Up and bonus, for now" says. It spends one use
+on every hit that lands on the Tank, wherever the armour spends one, and Shields Up
+spends none of it.
 ```
 
 **Why:** Answered 2026-11-14: "we should keep the shield swappable" — "item wise will
@@ -431,7 +304,8 @@ it is a default the build chose, not yet the user's word. Whether a type other t
 Tank can carry a shield, whether a Tank with no shield can still use Shields Up, what
 wears a shield down, whether shields have classes, how a Brute's hit treats a shield, who
 repairs one on a dive, and whether the four share one picture are proposed as questions
-in "Questions on shields and potions".
+in "Questions on shields and potions". Shields Up's figure leaving the shield out is the
+user's going-ahead default, 2026-11-24.
 
 ## Change: A broken shield adds nothing, and a working one outlasts broken armour
 
@@ -460,9 +334,9 @@ just like all other gear, and `## Durability` already says broken gear contribut
 nothing. As written, a Tank whose armour breaks would lose its working shield's defence
 too.
 
-## Change: For now the only potion is a healing potion, bought at the shop
+## Change: For now the shop sells healing potions and the five buffs
 
-> Proposed 2026-11-14 · for review
+> Proposed 2026-11-25 · for review
 
 **Where:** `## What a Member Carries`, last paragraph (a new paragraph after it)
 
@@ -481,24 +355,32 @@ The weapon the Rogue carries adds less damage than the Fighter's. The Brute wear
 hide, which adds a little defence on top of its Constitution — less than a properly
 armoured type has.
 
-For now the only potion is a healing potion, and the shop sells it. A healing potion
-costs 20 gold, a placeholder to be balanced later, and goes into the guild's stores. A
-potion can't be sold back to the shop. Every potion the shop sells is F rank, and for now
-each one heals the same 18 health points, a placeholder inside the F band of 10 to 25;
-no potion rolls an amount of its own.
+For now the shop sells every potion the guild can get: healing potions, and the five
+buffs — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and God's Wish. A healing
+potion costs 20 gold, each of the four stat buffs 30 and God's Wish 40, placeholders to be
+balanced later, and every potion bought goes into the guild's stores. A potion can't be
+sold back to the shop. Every potion the shop sells is F rank, and for now none rolls an
+amount of its own: each healing potion heals the same 18 health points, a placeholder
+inside the F band of 10 to 25, and each stat buff raises its stat by the same 3, a
+placeholder inside the F band of 2 to 5.
 ```
 
-**Why:** Answered 2026-11-14: "only healing potions for now". The originals say how a
-healing potion goes into a dive, how a member drinks one and how much it heals, but not
-where a guild gets one before it holds an Alchemist, who unlocks at guild rank D; for now
-the shop sells them. The price is kept in the game's tuning file with the other
-placeholders. Selling one back is a default the build chose, not yet the user's word, and
-it's proposed as a question in "Questions on shields and potions". The shop selling F
-rank, and every shop potion healing a fixed 18, are the user's going-ahead defaults,
-2026-11-18: "every shop potion heals a fixed 18, a placeholder in the tuning file". The
-Alchemist's bands set a potion's heal by its rank, and the Alchemist's Intelligence and
-Luck place it inside its band; with no Alchemist, nothing places a shop potion, so every
-one heals the same, inside the F band.
+**Why:** The originals say how a healing potion goes into a dive, how a member drinks one
+and how much it heals, and what the five buffs do, but not where a guild gets a potion
+before it holds an Alchemist, who unlocks at guild rank D; for now the shop sells them.
+The user, 2026-11-24, on the buffs: "build them now if nothing is blocking". The prices
+are kept in the game's tuning file with the other placeholders. Selling one back is a
+default the build chose, not yet the user's word, and it's proposed as a question in
+"Questions on shields and potions". The shop selling F rank, and every shop healing
+potion healing a fixed 18, are the user's going-ahead defaults, 2026-11-18: "every shop
+potion heals a fixed 18, a placeholder in the tuning file". The Alchemist's bands set a
+potion's strength by its rank, and the Alchemist's Intelligence and Luck place it inside
+its band; with no Alchemist, nothing places a shop potion, so every one of a kind is the
+same, inside the F band. The shop selling the buffs, their prices, and each stat buff's
+fixed 3 are defaults the build chose, not yet the user's word, proposed as a question in
+Open Questions. Using a buff is in Combat's change "Using a buff potion mid-fight, for
+now", and carrying one in The Dungeon's change "Buff potions are packed for a dive and
+come back at its end, for now".
 
 ## Change: A member's gear can't change during a dive, for now
 
@@ -542,15 +424,17 @@ questions on stores and condition" adds
 **Now says:**
 
 ```
-- Crafting a piece and fixing a broken one both take materials, and it isn't said which
-  kinds or how many either needs.
+- Crafting a piece and fixing a broken one both take materials, which come as ores or
+  herbs — the Dungeon doc covers where they come from — and it isn't said how much of
+  either goes into which.
 ```
 
 **Proposed:**
 
 ```
-- Crafting a piece and fixing a broken one both take materials, and it isn't said which
-  kinds or how many either needs.
+- Crafting a piece and fixing a broken one both take materials, which come as ores or
+  herbs — the Dungeon doc covers where they come from — and it isn't said how much of
+  either goes into which.
 - Can a type other than the Tank carry a shield?
 - When a Tank has no shield equipped, can it still use Shields Up?
 - What wears a Tank's shield down — every time the Tank is hit, the same as armour; only
@@ -576,7 +460,7 @@ questions on stores and condition" adds
 
 **Why:** None of the docs answers these, and the answers on shields and potions leave them
 open. The game is built with a default for now on selling a potion back, in "For now the
-only potion is a healing potion, bought at the shop", and on each shield question: only
+shop sells healing potions and the five buffs", and on each shield question: only
 the Tank carries a shield; a Tank with no shield equipped can still use Shields Up; a
 shield spends a use on every hit the Tank takes, wherever armour spends one, and Shields
 Up spends none of it; shields have classes and rolled numbers, built the way armour is; a
@@ -590,3 +474,49 @@ when the raid ends, a dead member's too, unless the whole party fell. That's in 
 Dungeon's change "Healing potions are packed at the start of a raid and come back at its
 end, for now". The existing entries, and the pending changes to this list above, are
 unchanged.
+
+## Change: A span is counted in whole figures, ends included
+
+> Proposed 2026-11-24 · for review
+
+**Where:** `## Quality`, the paragraph beginning "A weapon carries two attributes"
+
+**Now says:**
+
+```
+A weapon carries two attributes: an Attack Damage range and a Durability. Each kind of
+weapon has its own Attack Damage range, and so does each class — the ranges differ per
+kind so the damage comes out balanced across the combat types. But a weapon's range is not
+a fixed figure for its kind and class: each kind at each class has a wider band, and an
+individual piece's own range is drawn from inside that band when the piece is made, so two
+pieces of the same kind and class are not the same. The span itself is rolled too, not
+just where it sits in the band — one piece's range can come out wider or narrower than
+another's, not only higher or lower within it. A span is never narrower than a quarter
+of its band and never wider than half of it, so no piece comes out as a single flat
+figure and none spans its whole band.
+```
+
+**Proposed:**
+
+```
+A weapon carries two attributes: an Attack Damage range and a Durability. Each kind of
+weapon has its own Attack Damage range, and so does each class — the ranges differ per
+kind so the damage comes out balanced across the combat types. But a weapon's range is not
+a fixed figure for its kind and class: each kind at each class has a wider band, and an
+individual piece's own range is drawn from inside that band when the piece is made, so two
+pieces of the same kind and class are not the same. The span itself is rolled too, not
+just where it sits in the band — one piece's range can come out wider or narrower than
+another's, not only higher or lower within it. A span is never narrower than a quarter
+of its band and never wider than half of it, so no piece comes out as a single flat
+figure and none spans its whole band. A span and a band are both measured by how many
+whole figures they cover, ends included: 2–4 covers three, and the knife's F-class band
+of 2–12 covers eleven, so an F-class knife's range covers from three figures, like 2–4,
+to five, like 2–6.
+```
+
+**Why:** The game is built this way, the user's going-ahead default, 2026-11-24. "A
+quarter of its band" doesn't say how a span is measured. Measured as the gap between its
+ends, 2–4 is 2 against the knife band's 10, under a quarter, so this doc's own example
+of an F knife coming out 2–4 or 10–12 would break the rule; counted in whole figures,
+ends included, it holds. Armour's range is measured the same way, and so is a shield's,
+built the way armour is.

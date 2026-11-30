@@ -27,30 +27,159 @@ against.
 **Why:** Answered: a guild starts off with a single F-rank dungeon. "Dungeons are found
 through the mission board" said every dungeon is found, and the starting one isn't.
 
-## Change: For now a dive yields only gold
+## Change: For now a dive drops ore, herb and healing potions, and gear on set floors
 
-> Proposed 2026-11-11 · for review
+> Proposed 2026-11-25 · for review
 
-**Where:** `## The Dungeon`, fourth paragraph
+**Where:** `## The Dungeon`, the paragraph beginning "Dungeon diving yields materials or items"
 
 **Now says:**
 
 ```
-Dungeon diving yields materials or items, and sometimes small amounts of gold. A dive can
-also drop a weapon or a piece of armour.
+Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
+drop a weapon or a piece of armour on certain floors.
 ```
 
 **Proposed:**
 
 ```
-Dungeon diving yields materials or items, and sometimes small amounts of gold. A dive can
-also drop a weapon or a piece of armour. For now, though, loot is just gold: in the first
-version a dive yields gold and nothing else — no materials, no items, and no dropped gear.
+Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
+drop a weapon or a piece of armour on certain floors. For now the materials and items are
+ore, herb and the healing potion. When a floor is cleared, each enemy on it has its own
+one-in-four chance to drop something: half the time one healing potion, the same as a
+bought one, and otherwise one ore or one herb, at even odds. The loot drops with the
+floor's gold, and only once every battle on the floor is won, so a floor the party leaves
+early drops nothing, and neither does a rest area. A floor's drops are rolled again each
+time it is cleared, from the dive's own saved rolls, so saving and loading can't roll them
+a second time. Each unit of ore or herb records the rank of the dungeon it came from.
+
+Each unit of loot takes one slot. Until the dive ends the loot is the party's as a whole,
+never one member's: nothing limits what the party gathers on the way down, and a potion
+that drops can't be drunk on the dive it dropped on. The room is counted once, as the
+dive ends — the free slots of the members still alive, a Porter's extra ones too, less
+the potions they still hold — and a fallen member's gear takes its share first, then any
+weapon or armour the dive found. The loot fills what's left in this order, and the rest
+is lost: healing potions, then ore, then herb, and within a kind a higher rank before a
+lower one. Going home at a rest area brings everything that fits. Turning back between
+rest areas, a stand-off included, loses the loot found since the last rest area, and the
+rest comes home if it fits. A party with no one left alive brings nothing out. What comes
+home goes into the guild's stores: ore and herb counted by kind and rank, and a dropped
+potion with the bought ones.
 ```
 
-**Why:** Answered: for now loot will just be gold. The paragraph names materials, items and
-dropped gear as what a dive yields, which the first version doesn't do; the new sentence
-scopes the first version and leaves the longer-term design standing.
+**Why:** The game is built this way. The paragraph and the list after it name materials,
+items and dropped gear as what a dive yields, but not which materials and items there
+are, when they drop, or how they're carried. Ore and herb are the original's two
+materials, and one enemy in four, the same for every rank and floor, is its drop rate.
+Losing what was found since the last rest area on turning back is the original's
+"Retreating always costs the loot gathered since the last safe floor". Half the drops
+being an item is the user's placeholder for the original's open question on how often a
+drop is one rather than the other. The rest are defaults the build chose, not yet the
+user's word: counting the room as the dive ends is asked in "Questions on carrying", a
+found piece coming home before loot in "Questions on gear finds", and the others in
+"Questions on loot". How a dropped weapon or armour piece is found and carried is the
+next change, "How a dive finds a weapon or armour piece, for now".
+
+## Change: How a dive finds a weapon or armour piece, for now
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## The Dungeon`, the list after the paragraph beginning "Dungeon diving yields
+materials or items", its last two bullets (new paragraphs after the list)
+
+**Now says:**
+
+```
+- A weapon or a piece of armour drops on the last fighting floor before each rest area,
+  and on the dungeon's last floor.
+- A drop the party has no room for is lost, the same way a dead member's gear is lost
+  when there's no capacity left for it.
+```
+
+**Proposed:**
+
+```
+- A weapon or a piece of armour drops on the last fighting floor before each rest area,
+  and on the dungeon's last floor.
+- A drop the party has no room for is lost, the same way a dead member's gear is lost
+  when there's no capacity left for it.
+
+For now one piece drops on each of those floors, however deep, and a floor that is both
+drops one. A rest area is never fought, so it drops nothing, even as the dungeon's last
+floor: the starting dungeon, ten floors with rest areas on 5 and 10, drops a piece on
+floors 4 and 9. The piece drops with the floor's gold and loot, and only once every
+battle on the floor is won. A floor cleared again on a later dive drops a piece again,
+from the dive's own saved rolls, so saving and loading can't roll it a second time, and
+a piece keeps the figures it dropped with.
+
+The piece is a weapon or an armour piece at even odds, never a shield, and its kind is
+the weapon or armour of one of the six combat types, picked at even odds. Its class and
+how it's rolled are in Equipment's change "For now a mission yields only gold, and a
+dropped piece is the dungeon's rank".
+
+Until the dive ends a dropped piece is the party's as a whole, like the loot: it isn't in
+the stores and can't be put on. It takes one slot. As the dive ends, the room the fallen
+members' gear leaves goes to the dropped pieces next, the deepest first, and the loot
+gets what's left. Nothing can be thrown away to make room, so a piece that doesn't fit
+is lost. Going home at a rest area brings every piece that fits; turning back between
+rest areas, a stand-off included, loses the pieces found since the last rest area, and
+the rest come home if they fit. A party with no one left alive brings none out. A piece
+that comes home goes into the guild's stores, held by no one.
+
+The victory list after the floor shows the piece with the gold and loot. When a dive
+found a piece, the panel at the end of the dive adds one row, "Gear home", giving the
+pieces brought home of those found, such as "1 of 2", and nothing more. It is one row,
+not two, because the dive screen's left column is a fixed height: a fifth row squeezes
+the message under it until a two-line message overflows, so the panel stays at four
+rows.
+```
+
+**Why:** The game is built this way. The original says where a weapon or a piece of
+armour drops and that a drop with no room is lost, but not how many pieces drop, which
+it is, whose kind, how it's carried home or what it comes before. Two of these are its
+own open questions — how many pieces drop there, and whether a full party can throw
+something away to make room for a find — and the game goes ahead with one piece, and no
+throwing away. The rest are defaults the build chose, not yet the user's word: a weapon
+or armour at even odds and never a shield, the kind from any of the six types, the
+pieces coming home after the fallen gear and before the loot with the deepest first, and
+a floor cleared again dropping again. They're proposed as questions in "Questions on
+gear finds".
+
+## Change: How a floor's gold count is drawn, for now
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## The Dungeon`, the list after the paragraph beginning "Dungeon diving yields
+materials or items", the bullet beginning "Gold comes by the floor"
+
+**Now says:**
+
+```
+- Gold comes by the floor rather than by the enemy. A floor pays a count drawn from its
+  enemy count less two up to its enemy count, and each one in that count is worth 1 gold
+  in an F-rank dungeon, doubling each rank — a floor of fifteen enemies pays 13 to 15
+  gold.
+```
+
+**Proposed:**
+
+```
+- Gold comes by the floor rather than by the enemy. A floor pays a count drawn from its
+  enemy count less two up to its enemy count, and each one in that count is worth 1 gold
+  in an F-rank dungeon, doubling each rank — a floor of fifteen enemies pays 13 to 15
+  gold. For now every whole number in that range is as likely as any other, and the
+  range never starts below 0, so a floor of one enemy pays 0 or 1 gold and a floor of
+  two pays 0 to 2. A floor's gold is drawn again each time it is cleared, from the
+  dive's own saved rolls, the same as its loot, so saving and loading can't draw it a
+  second time.
+```
+
+**Why:** The game is built this way. The original gives the range and what each one in
+the count is worth, but not the odds inside the range, what a floor of fewer than two
+enemies pays, or whether a floor cleared again on a later dive draws its gold again or
+keeps a figure fixed when the dungeon is made, as its monsters are. All three are
+defaults the build chose, not yet the user's word, and are proposed as questions in
+"Questions on dungeon gold and fees".
 
 ## Change: A floor is a series of battles that scrolls right into the next
 
@@ -70,21 +199,22 @@ Each floor has 1–3 battles.
 ```
 Each floor is a series of battles, 1–3 of them. At the end of a battle the screen scrolls
 right into the next battle, with no result screen and nothing to click in between: a
-floor's battles play straight through, back to back. The first dungeon has 3 battles a
-floor to win. After the last one comes victory, dropping loot: the floor's gold drops as
+floor's battles play straight through, back to back. How many a floor has is rolled for
+each fighting floor when the dungeon is created, 1, 2 or 3 at equal odds, the starting
+dungeon too. After the last one comes victory, dropping loot: the floor's gold drops as
 one lump at the end of the floor, and only once every battle on that floor is won — if a
-floor has 3 battles, the party needs to beat all 3. How much gold a floor drops is a
-placeholder, to be balanced later.
+floor has 3 battles, the party needs to beat all 3.
 ```
 
 **Why:** Answered: each floor is a series of battles, and at the end of a battle the
-screen scrolls right into the next one; the first dungeon has 3 battles to win, then
-victory, dropping loot. Answered too: loot at the end of the floor — if 3 battles on that
-floor then they need to beat all 3. "Each floor has 2–3 battles" gave the count but not
-how one battle leads into the next, or where the loot drops. The 3 battles are inside the
-original's 1–3 range, so the range stays for dungeons in general. What the board's floor layout shows, whether a party picks a route, and what makes a
-boss floor are not settled by this. The rest of the paragraph, on rest areas and
-retreating, is the next change. Answered 2026-11-14, too: "you enter a level and the
+screen scrolls right into the next one, then victory, dropping loot. Answered too: loot
+at the end of the floor — if 3 battles on that floor then they need to beat all 3. "Each
+floor has 1–3 battles" gave the count but not how one battle leads into the next, or
+where the loot drops. The original's 1–3 holds for the starting dungeon too, since the
+new docs win where they and an earlier answer disagree; the equal odds are a default the
+build chose, not yet the user's word. What the board's floor layout shows, whether a
+party picks a route, and what makes a boss floor are not settled by this. The rest of the
+paragraph, on rest areas and retreating, is the next change. Answered 2026-11-14, too: "you enter a level and the
 level should go through" — a floor's battles play back to back, with no screen after
 each one showing what was gained and waiting for a click on Continue.
 
@@ -112,7 +242,7 @@ Every 5th floor is a safe rest area, where every member gets back fifteen per ce
 instead of the five, not both, and the player may choose to return to the top and exit
 the dungeon. The Cook adds to both figures, covered in the Specialists doc. The party can
 turn back anywhere, not only at a rest area — but leaving between rest areas loses the
-gold found since the last rest area. "Anywhere" includes the middle of a battle: a
+gold and loot found since the last rest area. "Anywhere" includes the middle of a battle: a
 Retreat button is there all through a floor's battles, and the party can leave with it at
 any moment. For now a battle that ends in a stand-off counts as the party turning back
 there.
@@ -204,21 +334,165 @@ name written on it.
 A monster is given a rank and a level like a member is, and uses the same stat rules. For
 now every monster in a dungeon is the dungeon's own rank — F, as the guild's starting
 dungeon is, and there's no grade below F — and level 1.
-
-In a battle, for now, a monster's damage is its damage stat alone and its defence its
-Constitution alone — there's no weapon or armour in either.
 ```
 
 **Why:** Answered: the enemies are monsters, but for now we might be limited to just the
-archer animations. Answered too, on gear: fixed numbers. The yellow-shape clause is the
+archer animations. The yellow-shape clause is the
 project's standing rule for missing art. A monster's rank follows Combat's `## Enemies`:
 an enemy is the dungeon's rank or one grade below it. The first paragraph is unchanged.
-How a monster fights is a default for now: the answer on gear was fixed numbers, read as
-the monster's own stats with nothing added for gear, while Combat's `## Enemies` gives an
-enemy a chance of a weapon and of armour set by the dungeon's rank.
-For the owner to reconcile: `Individual Types.md` explains two type traits by gear — the
-Brute's tanned hide adds a little defence, and the Rogue's weapon adds less damage — and
-a monster Brute or Rogue carries none for now.
+
+## Change: How a monster's gear is rolled and paid for, for now
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## The Dungeon`, the two paragraphs beginning "The chance an enemy carries a
+weapon or wears armour rises with the floor" (new paragraphs after them)
+
+**Now says:**
+
+```
+The chance an enemy carries a weapon or wears armour rises with the floor. A weapon's
+chance is 1 to 3 per cent on the first floor and rises 5 to 7 points a floor; armour's
+chance starts on floor 11 at 3 to 5 per cent and rises at the same rate a floor. A
+weapon is therefore always the likelier of the two.
+
+An enemy's cost is its stat points plus what its gear is worth, a piece being worth
+the middle of its rolled range — so arming an enemy means fewer of them on the floor.
+```
+
+**Proposed:**
+
+```
+The chance an enemy carries a weapon or wears armour rises with the floor. A weapon's
+chance is 1 to 3 per cent on the first floor and rises 5 to 7 points a floor; armour's
+chance starts on floor 11 at 3 to 5 per cent and rises at the same rate a floor. A
+weapon is therefore always the likelier of the two.
+
+An enemy's cost is its stat points plus what its gear is worth, a piece being worth
+the middle of its rolled range — so arming an enemy means fewer of them on the floor.
+
+For now each dungeon rolls its own three figures once, when it's created, each a whole
+number at even odds: the weapon's chance on the first floor, 1 to 3 per cent; the rise,
+5 to 7 points a floor, the same for both; and armour's chance on floor 11, 3 to 5 per
+cent. Every floor counts toward the rise, rest areas included — so with a start of 2 and
+a rise of 6, a weapon's chance is 32 per cent on floor 6 — and a chance of 100 or more
+means always. Each monster rolls its weapon chance and its armour chance for itself, one
+apart from the other. The starting dungeon is 10 floors deep, so its monsters carry
+weapons only.
+
+A monster's weapon is its type's weapon kind and its armour its type's armour kind, as a
+member's are, and a monster never carries a shield. For now a piece is the class of the
+monster's own rank, and its range and durability are rolled from the same bands, the same
+way, as any member's piece, starting at full durability. Deeper floors give better gear:
+once rolled, the piece's range slides toward the top of its band, keeping its width — not
+at all on the dungeon's first fighting floor, all the way to the top on its deepest, and
+evenly between, counting fighting floors only and rounding down to a whole figure. The
+slide stays inside the class's band, so F gear never outclasses F. Durability doesn't
+slide.
+
+A piece's worth is the middle of its range after the slide, an exact half rounding up:
+an axe of 9–13 is worth 11, and a knife of 4–7 is worth 6.
+
+In a fight a monster's gear adds, wears and breaks exactly as a member's does. For now
+the wear lasts that battle only, the same as a monster's health: every battle starts from
+the pieces as the dungeon made them, so a floor fought again on a later dive meets the
+same gear, unworn. A monster's gear is its own and never the guild's — it never goes into
+the stores.
+```
+
+**Why:** The game is built this way. The original gives each chance's range, the rise
+and what a piece is worth, but not whether the figures are rolled once a dungeon or
+afresh, whether rest areas count toward the rise, whether a monster's two chances are
+rolled together, what class a monster's piece is, how "the better the equipment those
+enemies carry" in Combat's `## Enemies` works, which way a half rounds, or what happens
+to a monster's gear after a battle. Battle Test's Test Dungeon table has a weapon at 32
+per cent on floor 6, which counts the rest area on 5, and says "any gear an enemy has is
+of its own type's kind". Every "for now" here is a default the build chose, not yet the
+user's word, and changing one reaches only dungeons made after it: a dungeon already made
+keeps its monsters and their gear. For the owner to reconcile: Battle Test's `## The
+Enemy Team` has its armour and the Fighter's sword at 10 durability, "matching the player
+team's own rolls", but `## The Player's Team` has every piece at the top of its
+durability band — 120 for every armour, 160 for the two-handed sword — and a monster's
+piece here starts at full durability, as a member's does.
+
+## Change: How a floor's power becomes its enemies, for now
+
+> Proposed 2026-11-24 · for review
+
+**Where:** `## The Dungeon`, the paragraph beginning "An enemy's share becomes its stats in
+a fixed shape" (new paragraphs after it)
+
+**Now says:**
+
+```
+An enemy's share becomes its stats in a fixed shape. The points are spread down the
+ordering its type's stat weighting gives, in the ratio 8 : 7 : 6 : 5 : 4 — so a
+30-point enemy comes out at 8 in its type's leading stat, then 7, 6, 5 and 4. The
+weightings are in the Guild Members doc.
+```
+
+**Proposed:**
+
+```
+An enemy's share becomes its stats in a fixed shape. The points are spread down the
+ordering its type's stat weighting gives, in the ratio 8 : 7 : 6 : 5 : 4 — so a
+30-point enemy comes out at 8 in its type's leading stat, then 7, 6, 5 and 4. The
+weightings are in the Guild Members doc.
+
+For now the starting dungeon is 10 floors deep, with rest areas on 5 and 10, rather than
+rolled from the F band. "Climbing evenly" is the same ratio from each fighting floor to
+the next, counting fighting floors only, and an enemy's scaled cost falls the same way,
+from its baseline on the first fighting floor to a third of it on the deepest. So the
+starting dungeon runs from 100 power on floor 1 to 300 on floor 9, and from 30 points an
+enemy down to 10.
+
+Each battle makes one roll for the cost, from half to twice the scaled figure at even
+odds. Its enemy count is its share divided by the rolled cost, rounded down, then held
+between 1 and 15. Every enemy in a battle has the same stat points: the share divided by
+the count, rounded to the nearest whole point, an exact half rounding up. That is the
+only rounding — neither the floor's power nor the share is rounded first — so a battle
+can spend a little more or a little less than its share. The same rule covers both
+edges: past 15, the share divided by 15 raises every enemy's points, and a share smaller
+than one rolled cost fields a single enemy holding the whole share.
+
+For now a battle with gear in it is filled one enemy at a time. Enemies are drawn up to
+15, each costing the rolled cost plus the worth of whatever gear it rolled, and one is
+kept if it's the first, or if the kept enemies' costs, its own included, come to no more
+than the share — landing exactly on the share is kept, armed or not. The first that
+doesn't fit is let go and no more are drawn. With no one armed, that is exactly the count
+above. The kept enemies still all have the same stat points: the share less the worth of
+all their gear, divided by the count and rounded the same way, never below 5. So a share
+of 100 at a rolled cost of 30, with the first enemy carrying an axe worth 11, fields two
+enemies, each on 45 stat points, costing 56 and 45.
+
+An enemy's cost is its stat points plus its gear's worth, and both are kept as figures of
+their own: the cost is never worked back out from the stats, nor the stat points from the
+cost less the worth. An unarmed enemy's cost is its stat points. For now the stats are
+rounded so they add up to the enemy's stat points: each stat's exact share is rounded
+down, and the points left over go one at a time to the stats with the largest fractions,
+the stat earlier in the ordering winning a tie. An F enemy never has fewer than 5 stat
+points, so no stat is below 1, and a 30-point enemy has exactly its type's starting
+stats.
+
+For now there's no enemy-type ladder: every floor draws each monster's type from all six
+combat types.
+```
+
+**Why:** The game is built this way. The original gives the power, the shares, the
+baseline, the roll and the 8 : 7 : 6 : 5 : 4 shape, but not the curve "climbing evenly"
+means, how the count and the points round, how the ratio lands on whole stats, or how a
+battle is filled once its enemies carry gear; Battle Test's Test Dungeon table, rolled
+from these rules, shows the equal ratio. The starting dungeon's depth, the even odds,
+rounding the count down and having no type ladder yet are defaults the build chose, and
+so are filling a battle with gear in it one enemy at a time and its enemies sharing the
+stat points the gear leaves, never below 5 — the original's "arming an enemy means fewer
+of them on the floor" is what that keeps. How the stats round, and which way an exact
+half goes, are waiting on the user's word, and are proposed as questions in "Questions on
+the floor power budget". For the owner to reconcile: Battle Test's `## What This Is For`
+says "The largest single battle an F-rank dungeon produces is 150 points", but these
+rules give 300 when the deepest fighting floor rolls one battle; and Combat's `## Open
+Questions` still asks whether the enemies keep coming once the grid of fifteen fills,
+though this doc caps a battle at fifteen.
 
 ## Change: A floor's monsters are the same every dive, for now
 
@@ -239,11 +513,12 @@ as the party reaches each floor.
 A newly claimed dungeon starts near-blank. The enemy types and the floor layout appear
 as the party reaches each floor.
 
-For now a floor's monsters are the same on every dive: which monsters, their levels and
-where they stand are set once, when the dungeon is created, and a dungeon from an older
-save keeps the monsters it was made with. Each monster stands on a node of its own, drawn
-at random. A floor counts as reached once the party starts its first battle there, or
-arrives there if it's a rest area.
+For now a floor's monsters are the same on every dive: how many battles the floor has,
+which monsters, their levels, their points, their gear and where they stand are set
+once, when the dungeon is created, and a dungeon from an older save keeps the monsters it
+was made with. Each monster stands on a node of its own, drawn at random. A floor counts
+as reached once the party starts its first battle there, or arrives there if it's a rest
+area.
 ```
 
 **Why:** The dive is built this way. "Appear as the party reaches each floor" reads as a
@@ -252,7 +527,7 @@ floor for the deepest floor reached. Both are proposed as questions for
 `## Open Questions`. Nothing said where a monster stands on its grid either; Combat's
 `## Formation` says only that enemies use the same style of grid.
 
-## Change: Where a party re-enters, and what it pays, for now
+## Change: Where a party re-enters, for now
 
 > Proposed 2026-11-12 · for review
 
@@ -263,16 +538,18 @@ last rest area reached" (new paragraphs after it)
 
 ```
 The player re-enters at the last rest area reached, and must pay the entry fee again plus
-a teleportation fee. This stops the player exploring five floors, returning, and
-rearranging the party with no penalty.
+a teleportation fee, reckoned from the floor being returned to: 1 gold a floor in an
+F-rank dungeon, rising 1 a rank. This stops the player exploring five floors, returning,
+and rearranging the party with no penalty.
 ```
 
 **Proposed:**
 
 ```
 The player re-enters at the last rest area reached, and must pay the entry fee again plus
-a teleportation fee. This stops the player exploring five floors, returning, and
-rearranging the party with no penalty.
+a teleportation fee, reckoned from the floor being returned to: 1 gold a floor in an
+F-rank dungeon, rising 1 a rank. This stops the player exploring five floors, returning,
+and rearranging the party with no penalty.
 
 For now the last rest area reached is the deepest one the most recent dive reached, and
 a dive that re-entered counts the rest area it started at. So the re-entry point can move
@@ -280,12 +557,10 @@ back up, from floor 10 to floor 5, and a dive that reaches no rest area leaves n
 party can re-enter, not only the one that got there, and its first battle is on the floor
 after the rest area. There's no re-entering at a rest area with no floor past it.
 
-For now the entry fee is so much for each member of the party, and how much depends on
-the dungeon's rank — the lower the rank, the cheaper the fee, and the less gold its floors
-drop. An F-rank dungeon costs 2 gold a member, so a party of three pays 6 and the first
-floor's 8 gold more than pays it back. Each rank up costs more per member and drops more
-gold a floor. The teleportation fee stays one flat amount whatever the party's size. All
-the amounts are placeholders.
+For now the teleport fee is the rest area's own floor times the gold a floor, and it's
+the gold a floor that rises 1 a rank: 1 at F, 2 at E, and on up to 9 at SSS. So
+re-entering an F-rank dungeon at floor 5 costs 5 gold on top of the entry fee, and an
+E-rank one at floor 5 costs 10.
 
 For now, once a party is in, the guild hall can't be reached until the dive ends — no
 hiring, shopping or changing gear partway through a dive and then carrying on with it.
@@ -293,14 +568,12 @@ hiring, shopping or changing gear partway through a dive and then carrying on wi
 
 **Why:** The dive is built this way. "The last rest area reached" reads two ways — the
 deepest one ever reached, or the one the most recent dive reached — and nothing said
-whether the teleportation fee grows with the party the way the entry fee does, or whether
-the player can leave a dive for the guild hall and come back to it. All three are
-proposed as questions for `## Open Questions`. Answered 2026-11-14, too, on the entry
-fee: "it takes 10 gold per person to send them into the dungeon after completing three
-fights. I only get eight gold. ... That's financially bankrupt me instantly in the game.
-... We need to make the entrance fee a lot cheaper for these dungeons. The cheaper, the
-dungeon, the cheaper the entrance fee that might be a necessary thing. Then the lesser
-the reward." At 10 gold a member a party of three paid 30 to win 8 on floor 1.
+whether the player can leave a dive for the guild hall and come back to it. Both are
+proposed as questions for `## Open Questions`. The teleport fee's "1 gold a floor in an
+F-rank dungeon, rising 1 a rank" reads two ways too — the gold a floor rising 1 a rank,
+or the whole fee — and doesn't say whether the floor returned to is the rest area's own
+or the first one fought after it. Both are defaults the build chose, not yet the user's
+word, proposed as questions in "Questions on dungeon gold and fees".
 
 ## Change: Healing potions are packed at the start of a raid and come back at its end, for now
 
@@ -356,6 +629,48 @@ one's own slots, and what a played mission packs, are proposed as questions in
 happens to a dead member's, are already asked in Equipment's change "Questions on
 shields and potions". Each member starting at one, and the counts not being saved, are
 cheap to change.
+
+## Change: Buff potions are packed for a dive and come back at its end, for now
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Entering the Dungeon`, last paragraph (new paragraphs after it, after the
+ones "Healing potions are packed at the start of a raid and come back at its end, for now"
+adds)
+
+**Now says:**
+
+```
+Potions take up the party's carrying capacity, and they're added to it at the start of
+the raid.
+```
+
+**Proposed:**
+
+```
+Potions take up the party's carrying capacity, and they're added to it at the start of
+the raid.
+
+A buff potion takes one slot, the same as a healing potion, and counts as a potion
+everywhere slots are counted, the room counted at the dive's end included. For a dive,
+the player chooses how many of each buff kind each member packs while planning the party,
+and going in or re-entering packs exactly those from the stores. Every kind starts at none
+for each member. A member's potions of every kind together never pass their slots, and the
+party's total of a kind never passes what the stores hold of it; while choosing, the
+player sees what's left of each kind in the stores and how many of the member's slots are
+still free. For now a played mission packs no buffs, and no buff drops as loot on a dive.
+
+When the raid ends, every buff left unused goes back to the stores, a dead member's too,
+and one used stays gone. If the whole party falls on a dive, every buff packed for it is
+lost.
+```
+
+**Why:** The game is built this way, carrying buffs the way it carries healing potions.
+The original's "A potion takes 1 slot" doesn't say whether a buff counts as one, and
+nothing says how buffs are packed or where the unused ones go. A played mission packing
+none, and no buff dropping as loot, are defaults the build chose, not yet the user's word,
+proposed as questions in "Questions on buff potions in the dive". Each kind starting at
+none is cheap to change.
 
 ## Change: A question on what gold a retreat keeps
 
@@ -414,8 +729,6 @@ lose all the gold found since the last rest area, and the two may not agree.
 - When does a floor count as reached, for the deepest floor reached?
 - "The last rest area reached": is that the deepest rest area ever reached, or the one the
   most recent dive reached?
-- Is the teleportation fee flat, or does it rise with party size the way the entry fee
-  does?
 - While a dive is in progress, can the player leave it for the guild hall — hire, shop,
   change gear — and come back to it?
 - If a dungeon is deeper than its last rest area, what happens when the bottom floor is
@@ -484,40 +797,142 @@ above are unchanged.
 are packed at the start of a raid and come back at its end, for now": each member
 drinking from their own, and a played mission, which has no planning step, packing one
 each in pick order while the stores last, where a dive packs what the player chose. The
-last doesn't come up until a dive yields items. The pending changes to this list above
-are unchanged.
+last has a default too, in "For now a dive drops ore, herb and healing potions, and gear
+on set floors": loot takes room only on the way out, counted as the dive ends. The
+pending changes to this list above are unchanged.
 
-## Change: Party planning is one screen
+## Change: Questions on loot
 
-> Proposed 2026-11-16 · for review
+> Proposed 2026-11-25 · for review
 
-**Where:** `## The Dungeon Board`, the paragraph beginning "Planning happens in two steps"
+**Where:** `## Open Questions`, at the end of the list
 
 **Now says:**
 
 ```
-Planning happens in two steps: the player selects the members first, then arranges them
-on the grid. That second step is a zoomed-in view of the battle map rather than a
-separate screen. The system does the initial placement, putting combat types in front and
-making support links where it can — the player can edit it from there.
+- How far can a training mission level a member?
 ```
 
 **Proposed:**
 
 ```
-Party planning is one screen. The guild's characters are listed on the left, each showing
-who it is — picture, type, name and level — and the placement grid is on the right. The
-player picks, places and rearranges at the same time, and can see everyone they are
-taking, up to 15. As each member is added, the game still places them first, putting
-combat types in front and making support links where it can, and the player edits from
-there. Taking a member off the grid puts them back in the list.
+- How far can a training mission level a member?
+- When the free slots at the end of a dive can't hold both, which comes home first: the
+  loot, or a fallen member's gear?
+- What is "an item"? The Dungeon and Equipment say a dive yields "materials or items",
+  but no doc names an item a dive drops.
+- Does a unit of ore or herb carry a rank, from the dungeon it came from, or are all ore
+  alike?
+- Does "one enemy in four" mean each enemy rolls on its own, or that exactly a quarter of
+  a floor's enemies drop?
+- How often is a materials drop ore rather than herb, and how much is one drop?
+- When the same floor is cleared on a later dive, are its drops rolled again, or fixed
+  when the dungeon is made, as its monsters are?
+- Can a healing potion that drops on a dive be drunk on that same dive?
+- When the loot doesn't all fit on the way out, which is left behind?
 ```
 
-**Why:** The user, 2026-11-16: "If we choose our members we can choose up to 15 members
-but I won't be able to see them all. So let's design the select your characters, place
-your characters on the same screen where we have the list of the characters on the left
-and the placement on the right side. This way they can place and rearrange at the same
-time, knowing who they are getting."
+**Why:** The dive is built with a default for now on each of these, in "For now a dive
+drops ore, herb and healing potions, and gear on set floors": the gear first, the
+healing potion, each unit recording its dungeon's rank, each enemy rolling on its own,
+even odds and one unit a slot, drops rolled again each dive, a dropped potion not drunk
+on its dive, and potions then ore then herb, a higher rank first. None of the docs
+settles them. The pending changes to this list above are unchanged.
+
+## Change: Questions on buff potions in the dive
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- How far can a training mission level a member?
+```
+
+**Proposed:**
+
+```
+- How far can a training mission level a member?
+- Does a played mission carry buff potions, and if so, how many of each, with no planning
+  step to choose them?
+- Can a buff potion drop as loot on a dive?
+```
+
+**Why:** The game is built with a default for now on both, in "Buff potions are packed for
+a dive and come back at its end, for now": a played mission packs none, and no buff
+drops. The pending changes to this list above are unchanged.
+
+## Change: Questions on dungeon gold and fees
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- How far can a training mission level a member?
+```
+
+**Proposed:**
+
+```
+- How far can a training mission level a member?
+- A floor pays a count from its enemy count less two up to its enemy count. What does a
+  floor of one or two enemies pay, where that would start below 0?
+- Is every count in that range as likely as any other?
+- When the same floor is cleared on a later dive, is its gold drawn again, or fixed when
+  the dungeon is made, as its monsters are?
+- In the teleport fee's "1 gold a floor in an F-rank dungeon, rising 1 a rank", is it the
+  gold a floor that rises 1 a rank, or the whole fee?
+- Is "the floor being returned to" the rest area's own floor, or the floor of the first
+  battle after it?
+```
+
+**Why:** The game is built with a default for now on each of these, in "How a floor's
+gold count is drawn, for now" and "Where a party re-enters, for now": the range never
+starting below 0, even odds, the gold drawn again each time the floor is cleared, the
+gold a floor rising 1 a rank, and the rest area's own floor. None of the docs settles
+them. The pending changes to this list above are unchanged.
+
+## Change: Questions on gear finds
+
+> Proposed 2026-11-25 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- How far can a training mission level a member?
+```
+
+**Proposed:**
+
+```
+- How far can a training mission level a member?
+- Is a dropped piece a weapon or an armour piece at even odds, or one more often than the
+  other, and can it be a shield?
+- Whose kind is a dropped piece — any of the six combat types, one of the floor's own
+  monsters', or one of the party's, so it's gear the party can use?
+- Is a dropped piece's class the dungeon's own rank, with a deeper floor giving a better
+  piece inside that class, or does a deep enough floor drop a higher class?
+- When the free slots at the end of a dive can't hold every dropped piece and the loot,
+  which comes home first, and among dropped pieces, which one?
+- When the same floor is cleared on a later dive, does it drop a piece again, or only
+  once a dungeon?
+```
+
+**Why:** The game is built with a default for now on each of these, in "How a dive finds a
+weapon or armour piece, for now" and Equipment's change "For now a mission yields only
+gold, and a dropped piece is the dungeon's rank": even odds and never a shield, any of the
+six types at even odds, the dungeon's rank with the range sliding deeper down, the pieces
+before the loot and the deepest first, and a piece again each time the floor is cleared.
+None of the docs settles them. The original's own questions on how many pieces drop and
+on throwing something away are unchanged. The pending changes to this list above are
+unchanged.
 
 ## Change: The guild keeps three saved teams
 
@@ -556,5 +971,34 @@ dongeon if all members in that team are available. clicking the formation auto p
 those characters for the doungon dive. While in the doungon dive you should be able to
 save a formation to one of the 3 slots. for next time." The game is built this way. No
 doc has saved teams. What "available" means, and a saved team holding no potions, are
-defaults the build chose, not yet the user's word, and cheap to change. The pending
-"Party planning is one screen" change to the paragraph before is unchanged.
+defaults the build chose, not yet the user's word, and cheap to change.
+
+## Change: Questions on the floor power budget
+
+> Proposed 2026-11-24 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- A drop the party has no room for is lost, which is the same rule a dead member's
+  gear follows. Should a full party be able to throw something away to make room for
+  a find instead?
+```
+
+**Proposed:**
+
+```
+- A drop the party has no room for is lost, which is the same rule a dead member's
+  gear follows. Should a full party be able to throw something away to make room for
+  a find instead?
+- How does 8 : 7 : 6 : 5 : 4 round to whole stats?
+- When an enemy's points (share ÷ count) come out at exactly a half, which way do they
+  round?
+```
+
+**Why:** The game goes ahead with a default on both, in "How a floor's power becomes its
+enemies, for now": stats that add up to the enemy's points with none below 1, and a half
+rounding up. A half can only come up on the first and last fighting floors, where the
+floor's power is a whole number. The pending changes to this list above are unchanged.

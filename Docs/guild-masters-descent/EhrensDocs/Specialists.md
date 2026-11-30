@@ -3,7 +3,7 @@
 > **Status:** Change notes against `Specialists.md`, for its owner to review. The original
 > is not edited.
 
-## Change: Two Cooks heal twice as much, a dead Cook adds nothing, and a Cook heals the same at every level, for now
+## Change: Two Cooks heal twice as much, a dead Cook adds nothing, and a Cook's dive heal grows with its tier, for now
 
 > Proposed 2026-11-13 · for review
 
@@ -23,15 +23,20 @@ The Cook heals a little between floors — another five per cent — and substan
 a rest area — a further fifteen per cent — on top of what the party gets anyway.
 For now two Cooks heal twice as much, a Cook who has died before the heal adds nothing,
 and each living Cook's share goes to every living member, the Cook included. For now,
-too, a Cook's five and fifteen per cent are the same at every level and every tier.
+too, those are a Novice Cook's figures, and both grow by 1 percentage point, a
+placeholder, for each tier the Cook has reached above Novice: an Apprentice adds 6%
+between floors and 16% at a rest area, and so on up the tiers. Levels alone don't change
+them. This is the heal on a dive only; the mead hall's heal is unchanged.
 ```
 
-**Why:** The dive is built this way. Nothing says what a second Cook adds, or whether a
-Cook who dies on the floor still heals. The flat share pulls against `## Tiers`, "For a
-specialist, promotion makes the same ability stronger", and Guild Members.md's "their
-specialty improves alongside" — neither gives a rule for the Cook, so the dive heals the
-same at every level until one is settled. What a second Cook adds and how a Cook's heal
-grows are proposed as questions for `## Open Questions`.
+**Why:** Nothing says what a second Cook adds, or whether a Cook who dies on the floor
+still heals; for now the answers are the defaults above. On growth, `## Tiers` says "For a
+specialist, promotion makes the same ability stronger" without saying by how much.
+Answered 2026-11-13: "it sounds like cook should get better by the percentage that they
+heal by that sounds fair one percent additions maybe for now". Guild Members.md also says
+a specialist's "specialty improves alongside" its levelling, and whether levels grow the
+dive heal is not settled. That and what a second Cook adds are proposed as questions for
+`## Open Questions`.
 
 ## Change: Questions on the Cook
 
@@ -56,7 +61,7 @@ grows are proposed as questions for `## Open Questions`.
   its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
   no matter who brewed it?
 - Do two Cooks both heal?
-- How does a Cook's heal grow with its level and with promotion?
+- Should a Cook's heal on a dive also grow as the Cook levels up between promotions?
 ```
 
 **Why:** None of the docs answers either. The Cook's healing above is a default for now.

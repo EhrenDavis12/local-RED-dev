@@ -108,30 +108,35 @@ The dungeon board, finding and entering dungeons, and training missions.
   how a cooldown rounds, the clock and a multi-strike attack landing in one tick, the Luck
   reset's free attack and specials, a battle ending in a stand-off after a set time, a
   special putting nothing in its owner's bar, every dive starting with every bar empty,
-  an effect's count, its end and a second cast stacking, targeting weights and taunts, a
+  an effect's count, its end and a second cast stacking, how a taunt is spent, a
   specialist's cooldown, open questions on specials, taunts and the dive, on cooldown
-  combat's defaults, and on the special bar, the fight pausing for now, the fight's
-  speed, the speed question answered, a close-range attack waiting for its target to be
+  combat's defaults, and on the special bar, the fight pausing only in a development
+  build, the fight's speed, the speed question answered, a close-range attack waiting for its target to be
   home, attacks on the same tick going in turn, questions on that wait, every
   character's own Luck bag and when no token is pulled for now, the opening check as a
   pull from the combatant's own bag for now, questions on the Luck bag's defaults,
   drinking a potion as an order used at the next cooldown for now (the battle screen's
-  drink buttons and Auto drinking included), questions on drinking a potion, and a new
-  Rogue's worked cooldown of 71 ticks).
+  drink buttons and Auto drinking included), questions on drinking a potion, a new
+  Rogue's worked cooldown of 71 ticks, a special going off by itself in its own turn,
+  questions on it, a tie for least health and how the rows share the eighty for now, using
+  a buff potion mid-fight for now, a God's Wish's Trues drawn first and turned back at the
+  battle's end for now, and questions on buff potions).
 - `EhrensDocs/Core Concept.md` — proposed changes to Core Concept.md (the guild can't go
   into debt, open questions on the roster, injury and a new guild, how time away is
   counted, missions in the first version as F-rank jobs that pay gold, open
   questions on missions' defaults, a member on a dive can't be dismissed for now, and a
   question on dismissing a member on a dive, a mission can be played as a battle for
-  now, questions on played missions, and a guild with no members and no way to hire gets
-  nothing, for now).
-- `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (Dorms visibility, open
-  question, dive and mission loot is gold only, selling gear back, repair costs gold only for now,
+  now (its monsters not built from a floor's power), questions on played missions, a guild with no members and no way to hire gets
+  nothing, for now, and lost health heals at home, for now).
+- `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
+  and a dropped piece is the dungeon's rank for now, selling gear back, repair costs gold
+  only for now,
   open questions on stores and condition, a zero-damage hit still wears gear, a dead
-  member's gear takes slots for now, the shop sells class F only for now, the Brute's
-  axe and the Tank's warhammer, the Tank's swappable shield, the healing potion bought at
-  the shop, F rank and healing a fixed 18, for now, a member's gear locked for a dive for
-  now, a broken shield adding nothing, and questions on shields and potions).
+  member's gear takes slots for now, the shop sells class F only for now, the Tank's
+  swappable shield, the shop selling healing potions and the five buffs, F rank and
+  fixed, for now, a member's gear locked for a dive for
+  now, a broken shield adding nothing, questions on shields and potions, and a span
+  counted in whole figures, ends included).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
   recruits and promotion, who shares a combat's experience and a stand-off's for now, help
   follows the board live, an open question on sharing experience, a specialist's K from
@@ -139,7 +144,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   and what's taken staying taken for now, questions on health, experience as the bar and
   level as the number for now, questions on experience, help coming back to whole points
   once, starting stats by type, and a question on the Cook's and the Porter's starting
-  stats).
+  stats, and a kill paying on the enemy's cost exactly).
 - `EhrensDocs/Individual Types.md` — proposed changes to Individual Types.md (where the
   Brute's cleaves land, the Tank's taunt, Shields Up and bonus for now, the Fighter's and
   the Rogue's ordinary strikes when the target dies, the Rogue's bonus for now, the
@@ -171,27 +176,37 @@ The dungeon board, finding and entering dungeons, and training missions.
   - How to answer
   - Open Questions
     - Loot and carrying
-    - Enemies
     - Health
     - Battle
     - Guild rank
     - Finding dungeons
+    - Buff potions
+    - Dungeon gold and fees
+    - Gear finds
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
-  health afresh as a save loads and keeping every Luck bag and the three saved teams.
+  health afresh as a save loads, keeping each member's health and every Luck bag, any
+  special waiting to go off and the three saved teams, and experience saved exactly in
+  whole parts of a point.
   - Orientation
   - Saving
   - Open Questions
-- `EhrensDocs/The Dungeon.md` — proposed changes to The Dungeon.md (starting dungeon, dive
-  loot is gold only, a floor is a series of battles whose gold drops at the end, turning
+- `EhrensDocs/The Dungeon.md` — proposed changes to The Dungeon.md (starting dungeon, a dive
+  drops ore, herb and healing potions and gear on set floors, how a dive finds a weapon or
+  armour piece for now, a floor is a series of battles whose gold drops at the end, turning
   back anywhere and gold taking no slots for now, enemies
-  are monsters with a rank and level and how they fight for now, a floor's monsters the
-  same every dive and where each stands, re-entering and its fees for now, open questions
+  are monsters with a rank and level, a floor's monsters the
+  same every dive and where each stands, how a monster's gear is rolled and paid for, for
+  now, how a floor's power becomes its enemies for now, how a floor's gold count is drawn
+  for now, re-entering and the teleport fee for now, open questions
   on what gold a retreat keeps and the dive's defaults, how a heal in the dive lands (for now), open questions on healing in the
   dive, potions packed at a raid's start and returned at its end for now, questions on
-  carrying, party planning as one screen, and the guild's three saved teams).
+  carrying, buff potions packed for a dive and returned at its end for now, questions on
+  loot, questions on buff potions in the dive, the guild's three saved teams, questions
+  on the floor power budget, questions on dungeon gold and fees, and questions on gear
+  finds).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
-  as much, a dead Cook adds nothing and a Cook heals the same at every level for now, open
-  questions on the Cook).
+  as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
+  open questions on the Cook).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.
