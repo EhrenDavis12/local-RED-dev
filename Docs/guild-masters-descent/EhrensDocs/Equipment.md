@@ -280,9 +280,9 @@ durability it has are placeholders, to be balanced later.
 For now a shield is built the way armour is. It sits in a slot of its own beside the
 Tank's weapon and armour, and never goes in either of theirs. It has a class, a Defence
 range and a Durability, each rolled once when it's made; its Defence band doubles with
-each class above F, and its Durability band is the same at every class. There are four
-shields, each its own item with its own shop entry, and the shop sells all four at class
-F. In a battle the shield's range is rolled afresh on every strike, the same as the
+each class above F, and its Durability band is the same at every class. There is only
+one shield for now, and the shop sells it at class F, wearing the purple shield with the
+gold cross. In a battle the shield's range is rolled afresh on every strike, the same as the
 armour's, and it counts as part of the Tank's defence on every strike against him — a
 Brute's hit quarters the whole of it, shield, armour and any Shields Up on him together.
 It isn't part of the figure Shields Up adds, which leaves the shield out, as Individual
@@ -299,13 +299,16 @@ shield adds — "in incresses armor stats" — and whether it wears down and bre
 weapon or armour does — "A just like all other gear". The user didn't give the figures,
 so they're placeholders, kept in the game's tuning file with the others. Whatever shield
 is equipped, the Tank's art keeps the shield it's drawn with; that's in `Look and Feel.md`,
-"Gear and the art". The game is built as the "For now" paragraph says, and each part of
-it is a default the build chose, not yet the user's word. Whether a type other than the
-Tank can carry a shield, whether a Tank with no shield can still use Shields Up, what
-wears a shield down, whether shields have classes, how a Brute's hit treats a shield, who
-repairs one on a dive, and whether the four share one picture are proposed as questions
-in "Questions on shields and potions". Shields Up's figure leaving the shield out is the
-user's going-ahead default, 2026-11-24.
+"Gear and the art". Answered 2026-11-30: one shield, wearing the purple shield with the
+gold cross — "move the nights shield to represent his shield and not his armor" and "We
+only need one shield item in the shop at this time." That's a scope for now, so "there is
+more than one shield" stays as the longer-term design. The rest of the "For now"
+paragraph is a default the build chose, not yet the user's word. Whether a type other
+than the Tank can carry a shield, whether a Tank with no shield can still use Shields Up,
+what wears a shield down, whether shields have classes, how a Brute's hit treats a
+shield, and who repairs one on a dive are proposed as questions in "Questions on shields
+and potions". Shields Up's figure leaving the shield out is the user's going-ahead
+default, 2026-11-24.
 
 ## Change: A broken shield adds nothing, and a working one outlasts broken armour
 
@@ -445,8 +448,6 @@ questions on stores and condition" adds
   together, or ignore the shield's part completely and leave the armour's part whole?
 - On a dive, who fixes a Tank's shield in the field — the Armourer, the Blacksmith, or
   nobody, so shields are only repaired back at the guild hall?
-- Should all four shields share the one shield picture the game carries, or does each get
-  its own — and if so, where do the other three come from?
 - If a member comes home without drinking their potion, does it go back to the stores?
 - In the guild hall, does a member's potion behave like their gear — taken back in the
   Dorms, left as it is while they're away on a mission, and back to the stores when
@@ -464,10 +465,9 @@ shop sells healing potions and the five buffs", and on each shield question: onl
 the Tank carries a shield; a Tank with no shield equipped can still use Shields Up; a
 shield spends a use on every hit the Tank takes, wherever armour spends one, and Shields
 Up spends none of it; shields have classes and rolled numbers, built the way armour is; a
-Brute's hit quarters the Tank's whole defence, shield included; nobody repairs a shield on a
-dive, because field repair isn't built yet; and all four shields wear the one shield
-picture the game carries, with the other three named on the game's missing-art list. On
-potions the default is that no member holds one in the guild hall: potions wait in the
+Brute's hit quarters the Tank's whole defence, shield included; and nobody repairs a
+shield on a dive, because field repair isn't built yet. On potions the default is that
+no member holds one in the guild hall: potions wait in the
 stores and are packed only at the start of a raid, so there's no handing one over or
 taking it back, on a dive or off it, and every undrunk potion goes back to the stores
 when the raid ends, a dead member's too, unless the whole party fell. That's in The

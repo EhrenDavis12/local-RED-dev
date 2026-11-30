@@ -405,14 +405,19 @@ Assets:
 and
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/icons_currency/crystal/`.
 
-**What the game carries.** Only the pictures the game draws: the gear icons, the shields
-for the Tank's shields, and the red round flask, which is the health potion. The rest are
+**What the game carries.** Only the pictures the game draws: the gear icons, the shield
+for the Tank's shield, and the red round flask, which is the health potion. The rest are
 left out of the game and out of the shop — the food and the jug, the ring, the amulet,
 the key, the chest, the scroll, the boot, the curved sword, the arrows, the crystal and
 the other two flasks. The user, 2026-11-14: "remove the 21 pictures that nobody uses we
 don't need them them from the shop too". Ore, herb and the five buff potions have no
 picture yet, so the victory list, the shop and the battle screen draw each as the
 missing-art stand-in, a bright yellow shape with its name on it.
+
+**Shield and armour pictures.** The Tank's shield wears the purple shield with the gold
+cross, and the Tank's full armour wears a picture of armour, never a shield. The user,
+2026-11-30: "move the nights shield to represent his shield and not his armor" (queue
+item #135).
 
 ## Palette
 
