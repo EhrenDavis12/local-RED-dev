@@ -738,7 +738,8 @@ lose all the gold found since the last rest area, and the two may not agree.
 **Why:** The dive is built with a default for now on each of these but the last, in the
 changes above and, for a dead member's gear, in Equipment's change "A dead member's gear
 takes a slot a piece, for now": one slot a piece, pieces coming home in pick order,
-weapon then armour then shield, the room counted as the dive ends, and no change to the
+weapon then what is in the accessory slots, the room counted as the dive ends, and no
+change to the
 end-of-dive screen. None of the docs settles them. The last is open because nothing
 says; the starting dungeon's depth is set to end on a rest area, so it doesn't come up
 yet. The pending "A question on what gold a retreat keeps" change to this list is

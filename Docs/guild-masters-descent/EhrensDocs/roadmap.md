@@ -132,11 +132,11 @@ The dungeon board, finding and entering dungeons, and training missions.
   and a dropped piece is the dungeon's rank for now, selling gear back, repair costs gold
   only for now,
   open questions on stores and condition, a zero-damage hit still wears gear, a dead
-  member's gear takes slots for now, the shop sells class F only for now, the Tank's
-  swappable shield, the shop selling healing potions and the five buffs, F rank and
-  fixed, for now, a member's gear locked for a dive for
-  now, a broken shield adding nothing, questions on shields and potions, and a span
-  counted in whole figures, ends included).
+  member's gear takes slots for now, the shop sells class F only for now, one weapon and
+  three accessory slots, a broken piece adding nothing, the shop selling healing potions
+  and the five buffs, F rank and fixed, for now, a member's gear locked for a dive for
+  now, questions on shields and potions, questions on armour types and accessories, and a
+  span counted in whole figures, ends included).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
   recruits and promotion, who shares a combat's experience and a stand-off's for now, help
   follows the board live, an open question on sharing experience, a specialist's K from

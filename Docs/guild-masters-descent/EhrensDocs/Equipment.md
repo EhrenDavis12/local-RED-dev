@@ -76,16 +76,16 @@ If a member dies in the dungeon, the party brings their gear back if there's roo
 in the party's carrying capacity — the same capacity the Porter adds a lot of and any
 member contributes to by carrying some of the loot; otherwise the gear is lost.
 
-For now each piece a dead member had on — weapon, armour, and a Tank's shield, broken
-or not — takes one slot. The room left is counted as the dive ends: the slots of the
-members still alive, a Porter's extra ones too, less the potions they still hold. A
-dead member's slots count for nothing, their potions take none of the room, and no
-potion or gold is left behind to make room for gear, though loot is: the gear takes its
-slots first, and loot gets what's left. The pieces come home in the order
-the party was picked, each dead member's weapon first, then armour, then shield, and go
-back to the stores, held by no one; whatever no longer fits is left in the dungeon and
-lost. If a battle leaves no one in the party alive, every piece the party took in is
-lost.
+For now each piece a dead member had on — their weapon and whatever is in their
+accessory slots, broken or not — takes one slot. The room left is counted as the dive
+ends: the slots of the members still alive, a Porter's extra ones too, less the potions
+they still hold. A dead member's slots count for nothing, their potions take none of the
+room, and no potion or gold is left behind to make room for gear, though loot is: the
+gear takes its slots first, and loot gets what's left. The pieces come home in the order
+the party was picked, each dead member's weapon first, then what is in their accessory
+slots, and go back to the stores, held by no one; whatever no longer fits is left in the
+dungeon and lost. If a battle leaves no one in the party alive, every piece the party
+took in is lost.
 ```
 
 **Why:** The dive is built this way. The original has the gear come back only if there's
@@ -97,7 +97,9 @@ file with the others. Which pieces come home first, and counting the room as the
 ends, are defaults the build chose, not yet the user's word, and they're proposed as
 questions in The Dungeon's change "Questions on the dive's defaults". Gear coming home
 before loot is a default too, proposed as a question in The Dungeon's change "Questions
-on loot".
+on loot". The accessory slots are the user's answer of 2026-12-03, in "Each member
+carries one weapon and three accessory slots"; the order among a dead member's
+accessory-slot pieces is left to The Dungeon's question on which pieces get left behind.
 
 ## Change: Gear can be sold back to the shop
 
@@ -243,76 +245,126 @@ nothing for a guild above rank F.
 there, isn't settled, so the shop doesn't rise with the guild yet. No guild rises above
 rank F yet, so the empty shop above F doesn't come up.
 
-## Change: The Tank carries a shield, and shields can be swapped
+## Change: Each member carries one weapon and three accessory slots
 
-> Proposed 2026-11-14 · for review
+> Proposed 2026-12-03 · for review
 
-**Where:** `## What a Member Carries`, the paragraph beginning "How much defence armour
-adds depends on its kind too" (a new paragraph after it)
+**Where:** `## What a Member Carries`, the whole section
 
 **Now says:**
 
 ```
+Each combat type carries one kind of weapon and wears one kind of armour, and both kinds
+are fixed by the type — neither changes over a member's life. What changes is their
+quality.
+
+The six weapon kinds, one per combat type:
+
+- Fighter — two-handed swords, and only two-handed swords
+- Brute — axes
+- Tank — war hammers
+- Archer — bows
+- Mage — staffs
+- Rogue — knives
+
+How much damage a weapon adds depends on its kind, so the kinds differ from each other.
+
+The six armour kinds, one per combat type:
+
+- Tank — full armour
+- Fighter — light armour
+- Brute — tanned hide
+- Rogue — hooded armour
+- Archer — leather
+- Mage — a robe
+
 How much defence armour adds depends on its kind too. The Tank's full armour adds more
 defence than the Brute's tanned hide, and the Fighter's light armour sits between the two.
 Each kind of armour can only be worn by its own combat type, so the player never chooses
 between kinds.
+
+A member's damage comes from whichever of Strength, Dexterity or Intelligence its type
+ranks highest, plus their weapon. A member's defence comes from Constitution plus their
+equipment. Damage is the stat plus what you carry, defence is the stat plus what you wear.
+
+The weapon the Rogue carries adds less damage than the Fighter's. The Brute wears tanned
+hide, which adds a little defence on top of its Constitution — less than a properly
+armoured type has.
 ```
 
 **Proposed:**
 
 ```
-How much defence armour adds depends on its kind too. The Tank's full armour adds more
-defence than the Brute's tanned hide, and the Fighter's light armour sits between the two.
-Each kind of armour can only be worn by its own combat type, so the player never chooses
-between kinds.
+Each member carries one weapon and has three accessory slots beside it. The weapon's kind
+is fixed by the combat type and never changes over a member's life; what changes is its
+quality.
 
-The Tank carries a shield as well as its weapon and its armour. A shield is a piece of
-gear: there is more than one shield, and the player can equip a Tank with a shield, take
-it off, or swap it for another.
+The six weapon kinds, one per combat type:
 
-A shield adds defence on top of the Tank's armour, so a Tank with a shield takes less
-damage from every hit. It wears down and breaks just like all other gear: it loses
-durability as it's used, it can break partway through a battle and then adds nothing, and
-it's repaired the way a weapon or armour is. How much defence a shield adds and how much
-durability it has are placeholders, to be balanced later.
+- Fighter — two-handed swords, and only two-handed swords
+- Brute — axes
+- Tank — war hammers
+- Archer — bows
+- Mage — staffs
+- Rogue — knives
 
-For now a shield is built the way armour is. It sits in a slot of its own beside the
-Tank's weapon and armour, and never goes in either of theirs. It has a class, a Defence
-range and a Durability, each rolled once when it's made; its Defence band doubles with
-each class above F, and its Durability band is the same at every class. There is only
-one shield for now, and the shop sells it at class F, wearing the purple shield with the
-gold cross. In a battle the shield's range is rolled afresh on every strike, the same as the
-armour's, and it counts as part of the Tank's defence on every strike against him — a
-Brute's hit quarters the whole of it, shield, armour and any Shields Up on him together.
-It isn't part of the figure Shields Up adds, which leaves the shield out, as Individual
-Types' change "The Tank's taunt, Shields Up and bonus, for now" says. It spends one use
-on every hit that lands on the Tank, wherever the armour spends one, and Shields Up
-spends none of it.
+How much damage a weapon adds depends on its kind, so the kinds differ from each other.
+
+Armour comes in eight simple types, and any combat type can wear any of them and get what
+it adds:
+
+- Robes
+- Chainmail
+- Platemail
+- Rags
+- Leather armour
+- Shield
+- Tower shield
+- Boots
+
+Rings, amulets and other accessories go in the accessory slots too. There are only a few
+of them.
+
+Any armour type or accessory can go in any accessory slot, and nothing stops two or three
+slots holding the same type: a member can wear three armours, or three boots, if the
+player wants. Every piece in an accessory slot adds what it gives to the member wearing
+it.
+
+A member's damage comes from whichever of Strength, Dexterity or Intelligence its type
+ranks highest, plus their weapon. A member's defence comes from Constitution plus their
+equipment. Damage is the stat plus what you carry, defence is the stat plus what you wear.
+
+The weapon the Rogue carries adds less damage than the Fighter's.
 ```
 
-**Why:** Answered 2026-11-14: "we should keep the shield swappable" — "item wise will
-have other shields that can be equipped and equipped". The docs already gave the Tank a
-shield (the Brute pushes "the Tank's shield aside" in `Individual Types.md`, and the
-Tank's special is Shields Up) but never said it was gear. Answered 2026-11-15: what a
-shield adds — "in incresses armor stats" — and whether it wears down and breaks the way a
-weapon or armour does — "A just like all other gear". The user didn't give the figures,
-so they're placeholders, kept in the game's tuning file with the others. Whatever shield
-is equipped, the Tank's art keeps the shield it's drawn with; that's in `Look and Feel.md`,
-"Gear and the art". Answered 2026-11-30: one shield, wearing the purple shield with the
-gold cross — "move the nights shield to represent his shield and not his armor" and "We
-only need one shield item in the shop at this time." That's a scope for now, so "there is
-more than one shield" stays as the longer-term design. The rest of the "For now"
-paragraph is a default the build chose, not yet the user's word. Whether a type other
-than the Tank can carry a shield, whether a Tank with no shield can still use Shields Up,
-what wears a shield down, whether shields have classes, how a Brute's hit treats a
-shield, and who repairs one on a dive are proposed as questions in "Questions on shields
-and potions". Shields Up's figure leaving the shield out is the user's going-ahead
-default, 2026-11-24.
+**Why:** Answered 2026-12-03, asked whether to keep the weapon and armour slots, with the
+Tank's shield, or switch to one weapon plus three free slots: "(b) Switch to one weapon
+plus three free slots." and "we only need simple armor types as well. Robes, Chainmain,
+Platemail, Rags,  Leather armor, Shiled, tower shield, Boots we can do there armor types
+and pull them from what we already created. THen all chachters will be able to equip any
+armor type and get those bonuses. They could even equip 3 armors or 3 boots if they want
+in the accessories slots. We can also Do Rings, Amulets and other accessories." This
+contradicts the original's six armour kinds, one per combat type, and "Each kind of
+armour can only be worn by its own combat type, so the player never chooses between
+kinds"; the user's answer is what this proposes. The weapon stays fixed by the combat
+type. The eight types replace the six kinds and the Tank's own shield slot: the Shield
+and the Tower shield are armour types like the rest, worn in an accessory slot by any
+combat type. The slots are called accessory slots, the user's own name for them, because
+"free slots" already means the carrying room left in a member's slots. The armour types'
+pictures come from the art already made; the accessories' are new, from the animation
+side — the user: "come up with a few items, ask annie to develop those item images. We
+dont need meny." Which accessories there are and what each gives, what each armour type
+adds, and how wear works across three worn pieces are proposed as questions in
+"Questions on armour types and accessories". `## Quality`'s list of each kind's F-class
+Defence band still names the six kinds, and waits on what each armour type adds. For the
+owner to reconcile: Individual Types' `## The Brute` has the Brute wearing tanned hide and
+pushing the Tank's shield aside, Guild Members' `## Combat Types` has type advantages
+coming partly from "how much defence each kind of armour adds", and Battle Test's teams
+each wear their own type's armour.
 
-## Change: A broken shield adds nothing, and a working one outlasts broken armour
+## Change: A broken piece adds nothing, and the rest of what a member wears still counts
 
-> Proposed 2026-11-16 · for review
+> Proposed 2026-12-03 · for review
 
 **Where:** `## Durability`, the paragraph "Broken armour means the member's defence falls
 back to Constitution alone."
@@ -326,16 +378,15 @@ Broken armour means the member's defence falls back to Constitution alone.
 **Proposed:**
 
 ```
-Broken armour means the member's defence falls back to Constitution alone, plus a Tank's
-shield if it carries one that hasn't broken. A broken shield adds nothing either, so a
-Tank whose armour and shield have both broken is down to Constitution alone.
+Broken armour adds nothing: the member's defence falls back to Constitution plus what
+the other pieces they wear add, if those haven't broken. A member whose every piece has
+broken is down to Constitution alone.
 ```
 
-**Why:** Follows "The Tank carries a shield, and shields can be swapped": answered
-2026-11-15, a shield adds defence on top of the Tank's armour and wears down and breaks
-just like all other gear, and `## Durability` already says broken gear contributes
-nothing. As written, a Tank whose armour breaks would lose its working shield's defence
-too.
+**Why:** Follows "Each member carries one weapon and three accessory slots": answered
+2026-12-03, a member wears up to three pieces in their accessory slots and gets what each
+one adds, and `## Durability` already says broken gear contributes nothing. As written,
+a member whose one piece of armour breaks would lose what their other pieces still add.
 
 ## Change: For now the shop sells healing potions and the five buffs
 
@@ -354,9 +405,7 @@ armoured type has.
 **Proposed:**
 
 ```
-The weapon the Rogue carries adds less damage than the Fighter's. The Brute wears tanned
-hide, which adds a little defence on top of its Constitution — less than a properly
-armoured type has.
+The weapon the Rogue carries adds less damage than the Fighter's.
 
 For now the shop sells every potion the guild can get: healing potions, and the five
 buffs — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and God's Wish. A healing
@@ -383,7 +432,8 @@ same, inside the F band. The shop selling the buffs, their prices, and each stat
 fixed 3 are defaults the build chose, not yet the user's word, proposed as a question in
 Open Questions. Using a buff is in Combat's change "Using a buff potion mid-fight, for
 now", and carrying one in The Dungeon's change "Buff potions are packed for a dive and
-come back at its end, for now".
+come back at its end, for now". The paragraph's sentence on the Brute's tanned hide goes,
+as in "Each member carries one weapon and three accessory slots".
 
 ## Change: A member's gear can't change during a dive, for now
 
@@ -405,11 +455,11 @@ rank — a C-class piece on an F-rank diver is allowed.
 Nothing stops the player giving a member gear of a higher class than the member's own
 rank — a C-class piece on an F-rank diver is allowed.
 
-For now a member's gear — weapon, armour and shield — can't be put on or taken off from
-the moment the party goes into a dive until that dive ends, even while the player has
-stepped back out to the guild hall. A member away on a mission can still have their gear
-put on and taken off, since a mission's outcome is fixed when it's sent and never reads
-gear.
+For now a member's gear — their weapon and what is in their accessory slots — can't be
+put on or taken off from the moment the party goes into a dive until that dive ends,
+even while the player has stepped back out to the guild hall. A member away on a mission
+can still have their gear put on and taken off, since a mission's outcome is fixed when
+it's sent and never reads gear.
 ```
 
 **Why:** The game is built this way. Nothing says whether gear can change partway
@@ -438,7 +488,6 @@ questions on stores and condition" adds
 - Crafting a piece and fixing a broken one both take materials, which come as ores or
   herbs — the Dungeon doc covers where they come from — and it isn't said how much of
   either goes into which.
-- Can a type other than the Tank carry a shield?
 - When a Tank has no shield equipped, can it still use Shields Up?
 - What wears a Tank's shield down — every time the Tank is hit, the same as armour; only
   when the Tank uses Shields Up; or both?
@@ -461,8 +510,8 @@ questions on stores and condition" adds
 
 **Why:** None of the docs answers these, and the answers on shields and potions leave them
 open. The game is built with a default for now on selling a potion back, in "For now the
-shop sells healing potions and the five buffs", and on each shield question: only
-the Tank carries a shield; a Tank with no shield equipped can still use Shields Up; a
+shop sells healing potions and the five buffs", and on each shield question: a Tank
+with no shield equipped can still use Shields Up; a
 shield spends a use on every hit the Tank takes, wherever armour spends one, and Shields
 Up spends none of it; shields have classes and rolled numbers, built the way armour is; a
 Brute's hit quarters the Tank's whole defence, shield included; and nobody repairs a
@@ -474,6 +523,35 @@ when the raid ends, a dead member's too, unless the whole party fell. That's in 
 Dungeon's change "Healing potions are packed at the start of a raid and come back at its
 end, for now". The existing entries, and the pending changes to this list above, are
 unchanged.
+
+## Change: Questions on armour types and accessories
+
+> Proposed 2026-12-03 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the original's last entry
+
+**Now says:**
+
+```
+- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
+  rough impression the way the recruiting board shows a candidate's strengths?
+```
+
+**Proposed:**
+
+```
+- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
+  rough impression the way the recruiting board shows a candidate's strengths?
+- Which rings, amulets and other accessories are there, and what does each one give?
+- What does each of the eight armour types add — its Defence band at each class — and
+  what do Boots give?
+- How does wear work across the three pieces in a member's accessory slots?
+```
+
+**Why:** The answer of 2026-12-03, in "Each member carries one weapon and three accessory
+slots", names the eight armour types and puts rings, amulets and other accessories in the
+accessory slots, but doesn't say what any of them gives or how three worn pieces wear.
+None of the docs answers them. The pending changes to this list above are unchanged.
 
 ## Change: A span is counted in whole figures, ends included
 
@@ -518,5 +596,4 @@ to five, like 2–6.
 quarter of its band" doesn't say how a span is measured. Measured as the gap between its
 ends, 2–4 is 2 against the knife band's 10, under a quarter, so this doc's own example
 of an F knife coming out 2–4 or 10–12 would break the rule; counted in whole figures,
-ends included, it holds. Armour's range is measured the same way, and so is a shield's,
-built the way armour is.
+ends included, it holds. Armour's range is measured the same way.
