@@ -33,7 +33,8 @@ piece, for now" (**[Dead]**) and "A member's gear can't change during a dive, fo
 accessories"; the build goes ahead on these defaults instead.
 
 - **Dn** — a going-ahead default the main loop chose for queue item #216 on 2026-12-03, **not
-  the user's word**. Every figure it sets is a placeholder kept in the tuning file.
+  the user's word**. Every figure it sets is a placeholder kept in the tuning file. D1–D10
+  came with the dispatch; D11–D17 settle the PRD review's notes.
 - **Pn** — a default this PRD proposed where neither the docs nor the main loop said, accepted
   by the main loop on 2026-12-03 as a going-ahead default; also **not the user's word**.
 
@@ -49,7 +50,10 @@ accessories"; the build goes ahead on these defaults instead.
    dropped, rolled or shown any more. [Slots]
 3. Any diver, of any combat type, can wear any armour type in any accessory slot. Two or three
    slots may hold pieces of the same type. One piece is never in two slots at once. A weapon
-   never goes in an accessory slot, nor an armour piece in the weapon slot. [Slots]
+   never goes in an accessory slot, nor an armour piece in the weapon slot. [Slots] Slots keep
+   their positions: taking a piece off slot 1 leaves slot 1 empty, and nothing shifts. [D13]
+   Equipping always names the slot it fills — weapon, accessory 1, 2 or 3; the game never picks
+   one. [D14]
 4. Specialists still have no slots and carry nothing; their defence is Constitution alone.
    [Equipment.md `## Assignment`]
 5. Every rule that today acts on a member's armour and shield acts on every accessory slot:
@@ -64,7 +68,11 @@ accessories"; the build goes ahead on these defaults instead.
    type; only the per-type data (name, picture, bands, price, the conversion table, the
    drop/recruit/monster tables and Shields Up's exclusion) does. Adding a later accessory is a new
    kind in the accessory family plus its data, with **no** save-format change and no save
-   version bump for it: existing kinds keep their saved values. [Slots; dispatch]
+   version bump for it. [Slots; D16 — the main loop's instruction, not the user's word]
+6a. The eight new kinds are appended after Shield4; every existing kind keeps its saved
+    value, so old saves still parse. The six old armour kinds and Shield1–Shield4 become
+    retired values: they load and convert (R15), and are never sold, dropped, rolled or made.
+    A later accessory is appended after the eight the same way. [D11]
 
 ### What a piece adds and how it wears
 
@@ -100,7 +108,14 @@ accessories"; the build goes ahead on these defaults instead.
 ### Old saves
 
 15. Every saved piece converts as it loads — in the stores, held by members, a saved dive's
-    found pieces, and monsters' gear in saved dungeons: Full armour → Platemail, Light armour →
+    found pieces, monsters' gear in saved dungeons, and each monster's gear copy in a battle in
+    progress inside a saved dive (`BattleCombatantSave.Armour`). Conversion runs before
+    **every** load check that looks at gear and can call a save corrupt — the guild's
+    meaningfulness check, the dive's restore and the battle's restore (whose monster-gear
+    soundness check, R20, sees only converted kinds) — not only before the slot checks of R17.
+    Today's retired-shield conversion runs after the first of those, which is too late for
+    this. A version-22 save taken mid-battle against an armoured monster loads, and the battle
+    resumes with that monster in its converted armour. Kinds: Full armour → Platemail, Light armour →
     Chainmail, Leather → Leather armour, Robe → Robes, Tanned hide → Rags, Hooded armour →
     Leather armour, every shield (Shield1–Shield4) → Shield. Class, Defence span, durability and
     ID are unchanged, even where the span now lies outside the new type's band; nothing is
@@ -111,7 +126,8 @@ accessories"; the build goes ahead on these defaults instead.
 17. The load's slot checks: a slot pointing at a missing piece, a piece that doesn't fit the
     slot (R1, R3), or a specialist's slot is emptied and reported, as today. A piece claimed by
     two slots stays with the lower member ID, then the lower slot (weapon, 1, 2, 3). [P3,
-    generalising today's rule]
+    generalising today's rule] Each report line names the slot emptied, in the style "member 4
+    accessory slot 2 emptied (piece 17)". [D17]
 18. The save version rises by one. A save from any older version loads per R15–R16; a save
     newer than the game still loads as NewerVersion. [D4]
 
@@ -127,6 +143,8 @@ accessories"; the build goes ahead on these defaults instead.
     Tank → Platemail, Archer → Leather armour, Mage → Robes, Rogue → Leather armour. This covers
     a recruit arriving with armour, a monster's armour (a monster wears one piece only; its
     roll, slide and worth are unchanged), the Battle Test teams and the Demo Battle. [D7; D10]
+    A saved monster's armour, after conversion, is sound only if it is its type's kind from
+    this list; anything else fails the existing monster-gear soundness check. [D12]
 21. **Dive finds.** A found piece is still a weapon or armour at even odds. A weapon is one of
     the six combat types' weapons at even odds, as today. An armour find is one of the six
     non-shield types — Robes, Chainmail, Platemail, Rags, Leather armour, Boots — at even odds,
@@ -148,7 +166,7 @@ accessories"; the build goes ahead on these defaults instead.
     first, and the Take off card on a filled slot. The weapon slot's picker is unchanged. [D9]
 26. The picker's Def change rows count the whole defence: the After figure is Constitution plus
     the working ranges of the member's other two accessory slots plus the piece going in (or
-    less the piece coming out). [D9]
+    less the piece coming out). An empty or broken piece in another slot counts 0. [D9; D15]
 27. Layout follows the existing UI kit; it is checked by looking, not asserted beyond R24–R26.
     [D9]
 
