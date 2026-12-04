@@ -82,9 +82,20 @@ placeholder number — a fighter left
 waiting longer than its own cooldown is accepted — so rebalancing a placeholder can't
 turn a good save into one the game can't read.
 
+A save from before the accessory slots loads each member's armour in their first
+accessory slot and their shield, if they had one, in the second, with the third empty.
+Every piece of an old armour kind or an old shield becomes the armour type that replaces
+it — full armour Platemail, light armour Chainmail, leather and hooded armour Leather
+armour, a robe Robes, tanned hide Rags, and every shield the Shield — wherever it is: in
+the stores, on a member, found on a saved dive, or on a monster in a saved dungeon or in a
+battle saved partway through. It stays the same piece, its class, range and durability
+unchanged, even where its range now lies outside the new type's band. The pieces change
+before anything checks whether the save can be true, so an old save's armour is never
+what makes it one the game can't read.
+
 Maximum health is never taken from a save: every member's and every monster's comes from
-the Constitution saved with them, so a save made before health followed Constitution
-loads under the rule as it is now.
+the Constitution saved with them, a member's with what any accessory they wear adds, so a
+save made before health followed Constitution loads under the rule as it is now.
 
 Current health is taken from a save. Every member is saved with the health they have and
 the part of a minute already counted toward their next point, so closing and opening the
@@ -110,10 +121,12 @@ For now:
 - Starting a new game in a slot that already holds a save — even one the game can't
   read — needs the player to say to overwrite it. The game never replaces a save on its
   own.
-- A save with gear equipped where it can't be — on the wrong combat type, on a
-  specialist, in a slot that isn't its own, on two members at once, or gear that's no
-  longer in the stores — is fixed as it loads: the gear comes off and goes back to the
-  stores, and the save loads. Gear on two members stays with the one hired first.
+- A save with gear equipped where it can't be — a weapon on the wrong combat type or in
+  an accessory slot, anything but a weapon in the weapon slot, gear on a specialist, a
+  piece in two slots at once, or gear that's no longer in the stores — is fixed as it
+  loads: the gear comes off and goes back to the stores, and the save loads. A piece on
+  two members stays with the one hired first, and a piece in two of one member's slots
+  stays in the first of them: the weapon slot, then accessory slots 1, 2 and 3.
 - A save holding fewer than no potions in the stores is fixed as it loads: the stores go
   to none, and the save loads. So is a member holding fewer than none, who goes to none,
   and a member on the saved dive holding more than their slots take, whose extra goes to
@@ -132,11 +145,11 @@ For now:
 - A saved dive's loot that can't be true — fewer than none of anything, a material or
   rank that doesn't exist, or more found since the last rest area than the party carries
   in all — makes the save one the game can't read, as the dive's gold does.
-- A saved dive's dropped weapon or armour piece that can't be true — a shield, a kind or
-  class that doesn't exist, a range starting below 0 or above its top, a maximum
-  durability below 1, or a current durability below none or past its maximum — makes
-  the save one the game can't read, as its loot does. Nothing is judged against the gear
-  bands.
+- A saved dive's dropped weapon or armour piece that can't be true — a Shield, a Tower
+  shield or an accessory, a kind or class that doesn't exist, a range starting below 0 or
+  above its top, a maximum durability below 1, or a current durability below none or past
+  its maximum — makes the save one the game can't read, as its loot does. Nothing is
+  judged against the gear bands.
 - A special bar saved below empty or past full is brought back inside the bar as it
   loads, and a dive saved between battles where every bar should be empty — at a rest
   area, or before a floor's first battle — loads with them empty.
@@ -159,9 +172,10 @@ For now:
   twice, or a member in it twice — is emptied as it loads, and the save loads. A saved
   team holding a member who has since left the guild keeps them, and can't be picked
   until it's saved over.
-- A saved monster's weapon or armour that can't be true — not its own type's kind for
-  that slot, a class that doesn't exist, a range starting below 0 or above its top, a
-  maximum durability below 1, or a current durability below none or past its maximum —
+- A saved monster's weapon or armour that can't be true — a weapon that isn't its own
+  type's, armour other than the one armour type its combat type wears, a class that
+  doesn't exist, a range starting below 0 or above its top, a maximum durability below 1,
+  or a current durability below none or past its maximum —
   makes the save one the game can't read, on a dungeon floor or in a battle saved partway
   through. So do a monster's stat points saved above its cost, or below 5 other than 0,
   which reads as the cost. Nothing is judged against the gear bands, so rebalancing a

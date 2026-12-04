@@ -133,10 +133,12 @@ The dungeon board, finding and entering dungeons, and training missions.
   only for now,
   open questions on stores and condition, a zero-damage hit still wears gear, a dead
   member's gear takes slots for now, the shop sells class F only for now, one weapon and
-  three accessory slots, a broken piece adding nothing, the shop selling healing potions
-  and the five buffs, F rank and fixed, for now, a member's gear locked for a dive for
-  now, questions on shields and potions, questions on armour types and accessories, and a
-  span counted in whole figures, ends included).
+  three accessory slots with the five accessories, a broken piece adding nothing, each
+  hit wearing one piece of armour picked at random, the shop selling healing potions and
+  the five buffs, F rank and fixed, for now, a member's gear locked for a dive for now, a
+  piece's stats showing only when picking it, questions on shields and potions, a
+  question on what each armour type adds, and a span counted in whole figures, ends
+  included).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
   recruits and promotion, who shares a combat's experience and a stand-off's for now, help
   follows the board live, an open question on sharing experience, a specialist's K from
@@ -186,8 +188,9 @@ The dungeon board, finding and entering dungeons, and training missions.
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any
-  special waiting to go off and the three saved teams, and experience saved exactly in
-  whole parts of a point.
+  special waiting to go off and the three saved teams, experience saved exactly in whole
+  parts of a point, and an old save's armour and shields moved into the accessory slots
+  as the new armour types.
   - Orientation
   - Saving
   - Open Questions

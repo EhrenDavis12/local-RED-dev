@@ -225,12 +225,15 @@ Constitution already means toughness, so it is the pool and the base of defence 
 health needs no stat of its own. A specialist's health and a monster's come the same way, from their own
 Constitution.
 
-For now health counts only a member's own Constitution, never what the support ring adds.
-The Tank's primary stat is Constitution, and help that reached its health would make its
-pool change with who stands next to it, and shrink when they move away or die. Help still
-counts toward the defence Constitution gives. For now, too, when a level-up raises
-Constitution mid-dive, current health rises by as much as the maximum does, so the damage
-already taken stays taken.
+For now health counts a member's own Constitution, with what the accessories they wear
+add to it, never what the support ring adds. The Tank's primary stat is Constitution, and
+help that reached its health would make its pool change with who stands next to it, and
+shrink when they move away or die. Help still counts toward the defence Constitution
+gives. For now, too, when a level-up raises Constitution mid-dive, current health rises
+by as much as the maximum does, so the damage already taken stays taken. Putting on an
+accessory that raises Constitution raises the maximum but not current health, which
+heals with time as usual; taking one off lowers the maximum and caps current health at
+it.
 ```
 
 **Why:** The game is built this way. "A member's health" sits under "the fighting
@@ -238,7 +241,10 @@ members", which leaves specialists unsaid; Levels and Experience has specialists
 stats the same way divers do, and the Dungeon change notes give a monster the same stat
 rules. Help raises the receiver's primary stat, and nothing says whether that reaches
 health; nor does "it grows as Constitution grows" say what happens to the health a member
-has left. Both are proposed as questions in "Questions on health".
+has left. Both are proposed as questions in "Questions on health". An accessory's raise
+reaching health, and putting one on or taking one off moving only the maximum, are
+defaults the build chose, not yet the user's word, following Equipment's change "Each
+member carries one weapon and three accessory slots".
 For the owner to reconcile: experience is shared at the end of every combat, so a
 level-up that raises Constitution after a battle partway through a floor raises current
 health before the next battle, while The Dungeon.md says nothing comes back between the

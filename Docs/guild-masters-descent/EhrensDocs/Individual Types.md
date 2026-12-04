@@ -94,14 +94,15 @@ fully additive: an ally behind two Tanks gets both lots of defence. For now it g
 whoever stands behind him when he raises it, and doesn't follow anyone moving into or out
 of his column while it lasts.
 
-For now the figure is set once, as he raises it: his Constitution, with help, plus one
-roll of his armour. His shield isn't in it, and nor is any Shields Up already on him, his
-own or another Tank's. Armour that's broken or not worn adds nothing to it, and the roll
-isn't a hit, so it wears nothing. The figure then holds for the whole length, for him and
-for every ally who has it — his armour breaking or his help changing while it lasts
-doesn't move it. On a strike against him it's added to his defence as usual, on top of
-the armour and shield he rolls for that strike. A Tank at Constitution 8, with no help,
-armour or shield, goes to 16, and the ally behind him gains 8.
+For now the figure is set once, as he raises it: his Constitution, with help and what his
+accessories add, plus one roll of each piece of armour he wears. A Shield or a Tower
+shield isn't in it, and nor is any Shields Up already on him, his own or another Tank's.
+Armour that's broken or not worn adds nothing to it, and the roll isn't a hit, so it
+wears nothing. The figure then holds for the whole length, for him and for every ally
+who has it — his armour breaking or his help changing while it lasts doesn't move it. On
+a strike against him it's added to his defence as usual, on top of the armour he rolls
+for that strike. A Tank at Constitution 8, with no help and no armour, goes to 16, and
+the ally behind him gains 8.
 
 For now raising it again while his own is still up gives a fresh figure, made the same
 way, and a fresh length, in place of the old: raised again, that Tank stays at 16, not
@@ -117,12 +118,16 @@ lingering field isn't a strike, so its damage earns nothing.
 **Why:** The combat types are built this way. Nothing said whether a miss still taunts,
 whether the bonus follows the column as allies move, or how often being attacked pays.
 Each is proposed as a question below. "Doubles the Tank's own defence" doesn't say which
-of it is doubled, when the armour and the shield are rolled afresh on every strike, so
-Shields Up needed a figure. Its make-up, the figure holding for the whole length, and on
-raising it again the allies behind getting the fresh share while one who has moved away
-keeps the old, are the user's going-ahead defaults, 2026-11-24. "Unshielded" is read as
-leaving out the shield as well as any Shields Up, and "at the same size" as made the same
-way, so raising it again rolls the armour afresh.
+of it is doubled, when his armour is rolled afresh on every strike, so Shields Up needed
+a figure. Its make-up, the figure holding for the whole length, and on raising it again
+the allies behind getting the fresh share while one who has moved away keeps the old,
+are the user's going-ahead defaults, 2026-11-24. "Unshielded" is read as leaving out the
+shield as well as any Shields Up, and "at the same size" as made the same way, so raising
+it again rolls the armour afresh. With a Tank wearing up to three pieces of armour in his
+accessory slots, every Shield and Tower shield he wears is left out and the rest are each
+rolled once — a default the build chose, not yet the user's word. "What his accessories
+add" follows Equipment's change "Each member carries one weapon and three accessory
+slots".
 
 ## Change: The Fighter's ordinary strikes stop when the target dies, for now
 
@@ -427,9 +432,9 @@ For now the two columns are the target's and the one to its right, or the one to
 when the target is in the right-hand column. The half each hit deals is taken from a
 figure set once, when the field is cast: the Mage's Intelligence, with help, plus one roll
 of its staff, before defence. That figure isn't rounded. Each time the field deals damage,
-the victim's armour, and a Tank's shield, are rolled afresh for it the way they are for a
-strike. Each of those hits rounds once, after defence, and spends a use of each of them,
-the way a strike that lands does.
+every piece of armour the victim wears is rolled afresh for it the way it is for a
+strike. Each of those hits rounds once, after defence, and wears one of those pieces, the
+way a strike that lands does.
 ```
 
 **Why:** The combat engine and the six combat types are built this way. With monsters
@@ -440,9 +445,10 @@ whether it ends a vanished Rogue's Vanish. Which columns, how much, and Vanish a
 proposed as questions below. Nor did it say whether a special counts as beginning an
 attack, whether the field hurts in the tick it's cast, or whether the Brute's push past
 the front row is a move into it; those are proposed as questions too, in "Questions on the
-field's timing". A field hit wears the armour and shield it's defended with because
+field's timing". A field hit wears one of the pieces it's defended with because
 `Equipment.md` `## Durability` has armour wear from everything, the Mage's field named,
-and a shield spends a use wherever the armour spends one.
+and Equipment's change "Each hit wears one piece of armour, picked at random" has one
+piece wear on each hit.
 
 ## Change: The Mage's bonus pays per hit, for now
 

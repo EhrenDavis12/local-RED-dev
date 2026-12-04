@@ -83,9 +83,9 @@ they still hold. A dead member's slots count for nothing, their potions take non
 room, and no potion or gold is left behind to make room for gear, though loot is: the
 gear takes its slots first, and loot gets what's left. The pieces come home in the order
 the party was picked, each dead member's weapon first, then what is in their accessory
-slots, and go back to the stores, held by no one; whatever no longer fits is left in the
-dungeon and lost. If a battle leaves no one in the party alive, every piece the party
-took in is lost.
+slots, slot 1 first, and go back to the stores, held by no one; whatever no longer fits
+is left in the dungeon and lost. If a battle leaves no one in the party alive, every
+piece the party took in is lost.
 ```
 
 **Why:** The dive is built this way. The original has the gear come back only if there's
@@ -98,8 +98,9 @@ ends, are defaults the build chose, not yet the user's word, and they're propose
 questions in The Dungeon's change "Questions on the dive's defaults". Gear coming home
 before loot is a default too, proposed as a question in The Dungeon's change "Questions
 on loot". The accessory slots are the user's answer of 2026-12-03, in "Each member
-carries one weapon and three accessory slots"; the order among a dead member's
-accessory-slot pieces is left to The Dungeon's question on which pieces get left behind.
+carries one weapon and three accessory slots"; slot 1 first among a dead member's
+accessory-slot pieces is a default the build chose too, left to The Dungeon's question on
+which pieces get left behind.
 
 ## Change: Gear can be sold back to the shop
 
@@ -323,7 +324,19 @@ it adds:
 - Boots
 
 Rings, amulets and other accessories go in the accessory slots too. There are only a few
-of them.
+of them, and each raises one stat by a set amount for its class: 2 at class F, doubling
+with each class up, so 4 at E, 8 at D, and so on to 512 at SSS.
+
+- Ring of Might — Strength
+- Ring of Swiftness — Dexterity
+- Ring of Insight — Intelligence
+- Amulet of Vigour — Constitution
+- Lucky Charm — Luck
+
+An accessory's raise counts wherever the game reads that stat, in a fight and in the
+member's health, and a buff potion adds on top of it; it never changes the member's own
+stat, which level-ups raise as before. An accessory never wears down or breaks. The shop
+sells every armour type and all five accessories, at class F.
 
 Any armour type or accessory can go in any accessory slot, and nothing stops two or three
 slots holding the same type: a member can wear three armours, or three boots, if the
@@ -350,17 +363,25 @@ kinds"; the user's answer is what this proposes. The weapon stays fixed by the c
 type. The eight types replace the six kinds and the Tank's own shield slot: the Shield
 and the Tower shield are armour types like the rest, worn in an accessory slot by any
 combat type. The slots are called accessory slots, the user's own name for them, because
-"free slots" already means the carrying room left in a member's slots. The armour types'
-pictures come from the art already made; the accessories' are new, from the animation
-side — the user: "come up with a few items, ask annie to develop those item images. We
-dont need meny." Which accessories there are and what each gives, what each armour type
-adds, and how wear works across three worn pieces are proposed as questions in
-"Questions on armour types and accessories". `## Quality`'s list of each kind's F-class
-Defence band still names the six kinds, and waits on what each armour type adds. For the
-owner to reconcile: Individual Types' `## The Brute` has the Brute wearing tanned hide and
-pushing the Tank's shield aside, Guild Members' `## Combat Types` has type advantages
-coming partly from "how much defence each kind of armour adds", and Battle Test's teams
-each wear their own type's armour.
+"free slots" already means the carrying room left in a member's slots. The five
+accessories and what each raises are the user's, 2026-12-03, approving them with their
+stats and class bonuses and the shop selling them at class F: "I can approve of these 5.
+and go ahead ask annie to build it. do the same styleing as our potion icon. Build those
+at the same." The game is built this way. The raise being a set figure for its class
+rather than a rolled range, the raise counting toward health, the shop selling all eight
+armour types, and every price are defaults the build chose, not yet the user's word, the
+prices placeholders kept in the game's tuning file. So is the armour a recruit can arrive
+with: one piece in accessory slot 1, the type a monster of its combat type wears, in The
+Dungeon's change "How a monster's gear is rolled and paid for, for now"; a recruit never
+arrives with an accessory. The armour types' pictures come from the art already made;
+the accessories' are new, from the animation side — the user: "come up with a few
+items, ask annie to develop those item images. We dont need meny." What each armour type
+adds is proposed as a question in "A question on what each armour type adds".
+`## Quality`'s list of each kind's F-class Defence band still names the six kinds, and
+waits on what each armour type adds. For the owner to reconcile: Individual Types'
+`## The Brute` has the Brute wearing tanned hide and pushing the Tank's shield aside,
+Guild Members' `## Combat Types` has type advantages coming partly from "how much defence
+each kind of armour adds", and Battle Test's teams each wear their own type's armour.
 
 ## Change: A broken piece adds nothing, and the rest of what a member wears still counts
 
@@ -435,6 +456,46 @@ now", and carrying one in The Dungeon's change "Buff potions are packed for a di
 come back at its end, for now". The paragraph's sentence on the Brute's tanned hide goes,
 as in "Each member carries one weapon and three accessory slots".
 
+## Change: Each hit wears one piece of armour, picked at random
+
+> Proposed 2026-12-03 · for review
+
+**Where:** `## Durability`, last paragraph (a new paragraph after it)
+
+**Now says:**
+
+```
+A special spends none of the attacker's own weapon durability, however many hits it
+lands — the Fighter's flurry, the Archer's Volley, the Brute's two-row cleave and the
+Mage's field cost the weapon nothing. Armour spends durability for every hit it takes
+regardless, whoever lands it and whether it came from an ordinary attack or a special: a
+weapon only wears from ordinary attacks, armour wears from everything.
+```
+
+**Proposed:**
+
+```
+A special spends none of the attacker's own weapon durability, however many hits it
+lands — the Fighter's flurry, the Archer's Volley, the Brute's two-row cleave and the
+Mage's field cost the weapon nothing. Armour spends durability for every hit it takes
+regardless, whoever lands it and whether it came from an ordinary attack or a special: a
+weapon only wears from ordinary attacks, armour wears from everything.
+
+A member can wear up to three pieces of armour, and each hit wears only one of them: of
+the pieces that hadn't broken when the hit was defended, one, picked at random, spends
+the hit's use and the others spend none. A member wearing one piece wears that one, and
+Shields Up wears nothing. A ring, an amulet or a charm has no durability, so it never
+wears down or breaks.
+```
+
+**Why:** Answered 2026-12-03, asked how wear works across the three pieces in a member's
+accessory slots: "One will randomly ware down. not all 3." The combat engine is built
+this way. Even odds among the pieces, and picking only among the pieces still working
+when the hit was defended, are defaults the build chose, not yet the user's word. A hit
+whose damage defence takes entirely still wears a piece, as in "A hit that does nothing
+still wears gear". Accessories never wearing follows "Each member carries one weapon and
+three accessory slots".
+
 ## Change: A member's gear can't change during a dive, for now
 
 > Proposed 2026-11-16 · for review
@@ -466,6 +527,39 @@ it's sent and never reads gear.
 through a dive; it's a default the build chose, not yet the user's word. A member on a
 dive that hasn't ended can't be dismissed either; that's in Core Concept's change "A
 member on a dive can't be dismissed, for now".
+
+## Change: A piece's stats show only when picking it
+
+> Proposed 2026-12-03 · for review
+
+**Where:** `## Assignment`, first paragraph
+
+**Now says:**
+
+```
+Gear sits in the guild's stores rather than belonging to any one member. The player
+assigns weapons and armour to members in the Dorms, a part of the guild hall where they
+see a piece's stats and hand gear to members.
+```
+
+**Proposed:**
+
+```
+Gear sits in the guild's stores rather than belonging to any one member. The player
+assigns weapons and armour to members in the Dorms, a part of the guild hall where they
+hand gear to members. A piece's stats show only while the player is picking a piece for
+one of a member's slots: the slots themselves show what each holds, its class and its
+condition, and none of its numbers. A member's own stats show with what their
+accessories add.
+```
+
+**Why:** Answered 2026-12-03: "A gera pieces stats only show when picking the item." That
+narrows "see a piece's stats" to the picker. The Dorms is built this way: a member's
+slots show a piece's name, class and condition, and the picker a slot opens shows each
+piece's range or raise and what the change does to the member's figures. A member's
+stats showing with their accessories' raise is a default the build chose, not yet the
+user's word. The original's question on whether the player sees a piece's exact range or
+a rough impression is left as it is.
 
 ## Change: Questions on shields and potions
 
@@ -511,11 +605,12 @@ questions on stores and condition" adds
 **Why:** None of the docs answers these, and the answers on shields and potions leave them
 open. The game is built with a default for now on selling a potion back, in "For now the
 shop sells healing potions and the five buffs", and on each shield question: a Tank
-with no shield equipped can still use Shields Up; a
-shield spends a use on every hit the Tank takes, wherever armour spends one, and Shields
-Up spends none of it; shields have classes and rolled numbers, built the way armour is; a
-Brute's hit quarters the Tank's whole defence, shield included; and nobody repairs a
-shield on a dive, because field repair isn't built yet. On potions the default is that
+with no shield equipped can still use Shields Up; a shield is armour like the rest, worn
+in an accessory slot, so a hit on its wearer can wear it as it can any piece they wear,
+and Shields Up spends none of it; shields have classes and rolled numbers, built the way
+armour is; a Brute's hit quarters the Tank's whole defence, every piece he wears
+included; and nobody repairs a shield on a dive, because field repair isn't built yet.
+On potions the default is that
 no member holds one in the guild hall: potions wait in the
 stores and are packed only at the start of a raid, so there's no handing one over or
 taking it back, on a dive or off it, and every undrunk potion goes back to the stores
@@ -524,7 +619,7 @@ Dungeon's change "Healing potions are packed at the start of a raid and come bac
 end, for now". The existing entries, and the pending changes to this list above, are
 unchanged.
 
-## Change: Questions on armour types and accessories
+## Change: A question on what each armour type adds
 
 > Proposed 2026-12-03 · for review
 
@@ -542,16 +637,19 @@ unchanged.
 ```
 - Does the player see a piece's exact rolled range and durability in the Dorms, or only a
   rough impression the way the recruiting board shows a candidate's strengths?
-- Which rings, amulets and other accessories are there, and what does each one give?
 - What does each of the eight armour types add — its Defence band at each class — and
   what do Boots give?
-- How does wear work across the three pieces in a member's accessory slots?
 ```
 
 **Why:** The answer of 2026-12-03, in "Each member carries one weapon and three accessory
-slots", names the eight armour types and puts rings, amulets and other accessories in the
-accessory slots, but doesn't say what any of them gives or how three worn pieces wear.
-None of the docs answers them. The pending changes to this list above are unchanged.
+slots", names the eight armour types but doesn't say what any of them adds, and none of
+the docs answers it. The game is built with a default for now, every figure a placeholder
+kept in the game's tuning file: each type has a Defence band and a Durability band shaped
+like the old armour's, the F-class Defence band doubling with each class up and a
+piece's range rolled inside it, and Durability 60–120 at every class. The F-class Defence
+bands are 1–6 for Rags and for Robes, 3–10 for Leather armour, 2–8 for Boots, 5–16 for
+Chainmail, 6–18 for Platemail, 4–12 for the Shield and 5–16 for the Tower shield; Boots
+add defence like any other type. The pending changes to this list above are unchanged.
 
 ## Change: A span is counted in whole figures, ends included
 

@@ -112,10 +112,12 @@ battle on the floor is won. A floor cleared again on a later dive drops a piece 
 from the dive's own saved rolls, so saving and loading can't roll it a second time, and
 a piece keeps the figures it dropped with.
 
-The piece is a weapon or an armour piece at even odds, never a shield, and its kind is
-the weapon or armour of one of the six combat types, picked at even odds. Its class and
-how it's rolled are in Equipment's change "For now a mission yields only gold, and a
-dropped piece is the dungeon's rank".
+The piece is a weapon or an armour piece at even odds. A weapon is one of the six combat
+types' weapons, and an armour piece one of the six armour types that aren't shields —
+Robes, Chainmail, Platemail, Rags, Leather armour and Boots — each at even odds. A piece
+is never a Shield, a Tower shield or an accessory. Its class and how it's rolled are in
+Equipment's change "For now a mission yields only gold, and a dropped piece is the
+dungeon's rank".
 
 Until the dive ends a dropped piece is the party's as a whole, like the loot: it isn't in
 the stores and can't be put on. It takes one slot. As the dive ends, the room the fallen
@@ -140,10 +142,10 @@ it is, whose kind, how it's carried home or what it comes before. Two of these a
 own open questions — how many pieces drop there, and whether a full party can throw
 something away to make room for a find — and the game goes ahead with one piece, and no
 throwing away. The rest are defaults the build chose, not yet the user's word: a weapon
-or armour at even odds and never a shield, the kind from any of the six types, the
-pieces coming home after the fallen gear and before the loot with the deepest first, and
-a floor cleared again dropping again. They're proposed as questions in "Questions on
-gear finds".
+or armour at even odds and never a shield or an accessory, a weapon of any of the six
+types and armour of the six armour types that aren't shields, the pieces coming home
+after the fallen gear and before the loot with the deepest first, and a floor cleared
+again dropping again. They're proposed as questions in "Questions on gear finds".
 
 ## Change: How a floor's gold count is drawn, for now
 
@@ -380,10 +382,13 @@ means always. Each monster rolls its weapon chance and its armour chance for its
 apart from the other. The starting dungeon is 10 floors deep, so its monsters carry
 weapons only.
 
-A monster's weapon is its type's weapon kind and its armour its type's armour kind, as a
-member's are, and a monster never carries a shield. For now a piece is the class of the
-monster's own rank, and its range and durability are rolled from the same bands, the same
-way, as any member's piece, starting at full durability. Deeper floors give better gear:
+A monster's weapon is its type's weapon kind, as a member's is. Its armour is one piece,
+for now the one armour type its combat type wears: Chainmail for a Fighter, Rags for a
+Brute, Platemail for a Tank, Leather armour for an Archer or a Rogue, and Robes for a
+Mage. A monster never carries a Shield, a Tower shield or an accessory. For now a piece
+is the class of the monster's own rank, and its range and durability are rolled from the
+same bands, the same way, as any member's piece, starting at full durability. Deeper
+floors give better gear:
 once rolled, the piece's range slides toward the top of its band, keeping its width — not
 at all on the dungeon's first fighting floor, all the way to the top on its deepest, and
 evenly between, counting fighting floors only and rounding down to a whole figure. The
@@ -928,8 +933,9 @@ them. The pending changes to this list above are unchanged.
 
 **Why:** The game is built with a default for now on each of these, in "How a dive finds a
 weapon or armour piece, for now" and Equipment's change "For now a mission yields only
-gold, and a dropped piece is the dungeon's rank": even odds and never a shield, any of the
-six types at even odds, the dungeon's rank with the range sliding deeper down, the pieces
+gold, and a dropped piece is the dungeon's rank": even odds and never a shield, a weapon
+of any of the six types and armour of any of the six armour types that aren't shields,
+each at even odds, the dungeon's rank with the range sliding deeper down, the pieces
 before the loot and the deepest first, and a piece again each time the floor is cleared.
 None of the docs settles them. The original's own questions on how many pieces drop and
 on throwing something away are unchanged. The pending changes to this list above are

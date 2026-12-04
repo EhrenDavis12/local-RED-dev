@@ -267,8 +267,9 @@ say.
 
     **Answer:**
 
-42. **Whose kind.** A piece is the weapon or armour of one combat type. Going ahead
-    with: any of the six types, at even odds. Or should it be the type of one of the
+42. **Whose kind.** A weapon belongs to one combat type; any diver can wear any armour.
+    Going ahead with: a weapon of any of the six types, or one of the six armour types
+    that aren't shields, at even odds. Or should it be the type of one of the
     floor's own monsters, or of someone in the party, so it's gear the party can use?
     (Cheap to change.)
 
