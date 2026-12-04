@@ -308,10 +308,19 @@ clip:
 
 ## Menus and the scroll
 
-**The One Rod scroll.** R04 One Rod is the house style for every menu and button. The user,
-2026-10-29: "R04 One Rode is our choice for all our menus and buttons… apply it to any
-menue items we create when building in unity" (animation items #38 and #49). Assets:
-`/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/scroll_v3/R04_OneRod/`.
+**The menu screens.** The menus are the UI redesign of 2 December: information blocks
+are flat parchment panels, light parchment cards with a thin inked edge and no rod, and
+only buttons are scrolls, each with a wooden rod on its left edge. Screen titles are large
+ink lettering with a hand-ruled line under them, never a scroll. A red scroll is the
+screen's one main action, or Back; gold is whatever is selected, chosen or in use; a
+parchment scroll is a secondary action. A button that can't be pressed keeps full-strength
+ink and wears a dashed outline. Detail you read and close opens in a drawer from the
+right; anything that changes the game or needs a choice opens in a pop-up that only its
+own button closes. The Shop and the dive screen aren't redesigned yet and stay as they
+are. The user, 2026-12-03: "keep the new menu screens designs." The spec, the screen
+pictures and the exact sizes and colours:
+`/Users/ehrendavis/work/local-RED-dev-2/.claude/systems/forge/queue/refs/ui-redesign-2026-12/`
+(DESIGN_SPEC.md, SCREENS.md, tokens.json, screens/).
 
 **Scroll animation.** Made by code: the rod rolls across while the writing stays still,
 0.8 seconds each way, and closing is opening reversed. The user: "The scroll animation is
@@ -320,7 +329,7 @@ amazing approved" (animation item #74). Assets:
 and
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/unity/scroll_unroll/take_A/`.
 
-**Screens.** The map is the main menu, and each building opens its own scroll page. There
+**Screens.** The map is the main menu, and each building opens its own screen. There
 is no title screen; the user: "No not needed for now" (animation item #113). The picks are
 settings 4, about 6, character select 8 and shop 10. Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/screens_v1/`.
@@ -338,12 +347,15 @@ in normal, pressed and selected states (animation item #223). Still in review, n
 approved:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/game_ready_v1/`.
 
-**Readable text and spacing.** One global minimum text size that every text in the game
-obeys, no exceptions: cap height 32 px on a 2340x1080 phone for any text, 36 for button and
-tab labels, 44 for titles (provisional; not yet checked on a device). Text never shrinks to
-fit below it: a label that doesn't fit gets a wider scroll or shorter words. There is no
-faded or 0.6-alpha ink, and disabled words keep at least 3:1 contrast. A scroll holds only a
-page, a title, a one-action button (two words at most) or an icon pick. Status, stats,
+**Readable text and spacing.** On the redesigned menu screens no text is smaller than
+42 px (14 pt) on a 2532x1170 phone, and a badge or tag goes down to 34 to 38 px only
+inside a pill. Every other text in the game obeys one minimum text size, no exceptions:
+cap height 32 px on a 2340x1080 phone for any text, 36 for button and tab labels, 44 for
+titles (provisional; not yet checked on a device). Text never shrinks to fit below its
+minimum: a label that doesn't fit gets a wider scroll or shorter words. There is no
+faded or 0.6-alpha ink, and disabled words keep at least 3:1 contrast. On the redesigned
+screens a scroll is only ever a button; elsewhere a scroll holds only a page, a title, a
+one-action button (two words at most) or an icon pick. Status, stats,
 prices, reasons and long text go on the page paper: Buy, Hire and Send say only the action,
 the price sits on the paper above, and a red "Need 80 gold" line sits on the paper when
 gold is short. Every text and every image on a scroll is padded on all four sides inside

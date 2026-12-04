@@ -966,18 +966,19 @@ saved team is who goes and the spot each one stands on. While planning a party, 
 player can pick a saved team, which fills the grid with its members on their saved spots
 in place of whatever was planned, and the player edits from there. A team can be picked
 only when every member in it is available — still in the guild, not injured and not out
-on a mission; one that isn't shows but can't be picked. During a dive, between battles
-and at a rest area, the player can save the party into any of the three, over whatever
-it held: the members still alive, on the spots they stand on now. A saved team holds no
-potions, so each member starts at one, as anyone picked does.
+on a mission; one that isn't shows but can't be picked. A party is saved into a team on
+the second planning step, where it's arranged on the grid: the player can save it into
+any of the three, over whatever it held, with the members picked on the spots they stand
+on. A team is never saved during a dive. A saved team holds no potions, so each member
+starts at one, as anyone picked does.
 ```
 
 **Why:** The user, 2026-11-18: "I also what a place where i can save team formations.
 give me 3 slots to save 3 team formations. a fomratoin is available to select for a
 dongeon if all members in that team are available. clicking the formation auto populates
-those characters for the doungon dive. While in the doungon dive you should be able to
-save a formation to one of the 3 slots. for next time." The game is built this way. No
-doc has saved teams. What "available" means, and a saved team holding no potions, are
+those characters for the doungon dive." Where a team is saved, 2026-12-03: "The Dive
+screen should not have the save formations it should be on the Arragned screen." No doc
+has saved teams. What "available" means, and a saved team holding no potions, are
 defaults the build chose, not yet the user's word, and cheap to change.
 
 ## Change: Questions on the floor power budget
