@@ -78,9 +78,9 @@ member contributes to by carrying some of the loot; otherwise the gear is lost.
 
 For now each piece a dead member had on — their weapon and whatever is in their
 accessory slots, broken or not — takes one slot. The room left is counted as the dive
-ends: the slots of the members still alive, a Porter's extra ones too, less the potions
-they still hold. A dead member's slots count for nothing, their potions take none of the
-room, and no potion or gold is left behind to make room for gear, though loot is: the
+ends: the slots of the members still alive, a Porter's extra ones too, and for now the
+party's potions take none of it. A dead member's slots count for nothing, and no potion
+or gold is left behind to make room for gear, though loot is: the
 gear takes its slots first, and loot gets what's left. The pieces come home in the order
 the party was picked, each dead member's weapon first, then what is in their accessory
 slots, slot 1 first, and go back to the stores, held by no one; whatever no longer fits
@@ -97,7 +97,7 @@ file with the others. Which pieces come home first, and counting the room as the
 ends, are defaults the build chose, not yet the user's word, and they're proposed as
 questions in The Dungeon's change "Questions on the dive's defaults". Gear coming home
 before loot is a default too, proposed as a question in The Dungeon's change "Questions
-on loot". The accessory slots are the user's answer of 2026-12-03, in "Each member
+on loot", and so is the potions taking none of the room, in "Questions on carrying". The accessory slots are the user's answer of 2026-12-03, in "Each member
 carries one weapon and three accessory slots"; slot 1 first among a dead member's
 accessory-slot pieces is a default the build chose too, left to The Dungeon's question on
 which pieces get left behind.
@@ -592,14 +592,9 @@ questions on stores and condition" adds
 - On a dive, who fixes a Tank's shield in the field — the Armourer, the Blacksmith, or
   nobody, so shields are only repaired back at the guild hall?
 - If a member comes home without drinking their potion, does it go back to the stores?
-- In the guild hall, does a member's potion behave like their gear — taken back in the
-  Dorms, left as it is while they're away on a mission, and back to the stores when
-  they're dismissed?
 - When a member dies in the dungeon still holding their potion, does it come home the
   way their gear does, and is it lost if the whole party falls?
 - Can a potion be sold back to the shop?
-- While a dive hasn't ended, can the player give a potion to, or take one from, a member
-  who is on it?
 ```
 
 **Why:** None of the docs answers these, and the answers on shields and potions leave them
@@ -610,11 +605,12 @@ in an accessory slot, so a hit on its wearer can wear it as it can any piece the
 and Shields Up spends none of it; shields have classes and rolled numbers, built the way
 armour is; a Brute's hit quarters the Tank's whole defence, every piece he wears
 included; and nobody repairs a shield on a dive, because field repair isn't built yet.
-On potions the default is that
-no member holds one in the guild hall: potions wait in the
-stores and are packed only at the start of a raid, so there's no handing one over or
-taking it back, on a dive or off it, and every undrunk potion goes back to the stores
-when the raid ends, a dead member's too, unless the whole party fell. That's in The
+On potions, answered 2026-12-03: "One shared pile no longer slotted item." A raid's
+potions are one pile for the party and no member holds one, on a dive or off it, which
+settles whether a potion behaves like gear in the guild hall and whether one can be
+handed to or taken from a member on a dive. The default is that potions wait in the
+stores and are packed only at the start of a raid, and every undrunk potion goes back to
+the stores when the raid ends, unless the whole party fell on a dive. That's in The
 Dungeon's change "Healing potions are packed at the start of a raid and come back at its
 end, for now". The existing entries, and the pending changes to this list above, are
 unchanged.

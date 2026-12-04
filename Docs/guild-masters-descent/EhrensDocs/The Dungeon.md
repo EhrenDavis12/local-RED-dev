@@ -56,8 +56,8 @@ a second time. Each unit of ore or herb records the rank of the dungeon it came 
 Each unit of loot takes one slot. Until the dive ends the loot is the party's as a whole,
 never one member's: nothing limits what the party gathers on the way down, and a potion
 that drops can't be drunk on the dive it dropped on. The room is counted once, as the
-dive ends — the free slots of the members still alive, a Porter's extra ones too, less
-the potions they still hold — and a fallen member's gear takes its share first, then any
+dive ends — the slots of the members still alive, a Porter's extra ones too, the potions
+for now taking none of it — and a fallen member's gear takes its share first, then any
 weapon or armour the dive found. The loot fills what's left in this order, and the rest
 is lost: healing potions, then ore, then herb, and within a kind a higher rank before a
 lower one. Going home at a rest area brings everything that fits. Turning back between
@@ -75,7 +75,7 @@ Losing what was found since the last rest area on turning back is the original's
 "Retreating always costs the loot gathered since the last safe floor". Half the drops
 being an item is the user's placeholder for the original's open question on how often a
 drop is one rather than the other. The rest are defaults the build chose, not yet the
-user's word: counting the room as the dive ends is asked in "Questions on carrying", a
+user's word: counting the room as the dive ends, with the potions taking none of it, is asked in "Questions on carrying", a
 found piece coming home before loot in "Questions on gear finds", and the others in
 "Questions on loot". How a dropped weapon or armour piece is found and carried is the
 next change, "How a dive finds a weapon or armour piece, for now".
@@ -601,39 +601,44 @@ the raid.
 
 A raid starts when a party goes into a dive, re-enters one at a rest area, or plays a
 mission as a battle. A mission that's sent packs nothing, and a raid that's refused packs
-nothing and changes nothing. No member holds a potion in the guild hall: there's no
-handing one to a member in the Dorms, and every potion waits in the stores until a raid
-packs it.
+nothing and changes nothing. No member holds a potion, on a raid or off it: a raid's
+potions are one pile that belongs to the party as a whole, a count of each kind, and
+every potion waits in the stores until a raid packs it.
 
-For a dive, the player chooses how many potions each member packs while planning the
-party, and going in or re-entering packs exactly those from the stores. A member's count
-runs from none up to their slots, and the party's total never passes what the stores
-hold. While choosing, the player sees how many of that member's slots are still free for
-loot and how many potions are left in the stores. For now each member starts at one as
-they're picked, while the stores have any left, and the counts are never saved: leaving
-the board drops them. A played mission has no planning step, so for now its start packs
-one potion for each member from the stores, in the order the party was picked, for as
-long as the stores last. A party with too few still goes in, and the members later in
-the order go without.
+For a dive, the player chooses how many of each kind the party packs while planning it,
+and going in or re-entering packs exactly that pile from the stores; healing potions
+short of the plan go in with what the stores hold. The pile never holds more of a kind
+than the stores do. For now the pile holds at most the party's carrying slots added
+together, a Porter's extra ones too, every kind counted and no limit on any one member,
+and a dive asked to pack more is refused before anything is spent. For now each member
+adds one healing potion to the pile as they're picked, while the stores have one left
+and the pile has room, and taking a member off gives one back while the pile has one; if
+the smaller party's limit is then under the pile, the pile is cut to it, buffs before
+any healing potion, the last kind the Alchemist's list names first. The counts are never
+saved: leaving the board drops them. A played mission has no planning step, so for now
+its start packs a pile of its own, one healing potion for each member sent for as long
+as the stores last.
 
-For now a member drinks only from the potions in their own slots, one at a time, so one
-member's potions never reach another, and a member who still holds one after drinking
-can drink again. When the raid ends, every potion left undrunk goes back to the stores —
-a dead member's too — and one drunk stays gone. If the whole party falls on a dive, every
-potion packed for it is lost.
+Any living member of the party can drink from the pile while it holds a healing potion.
+When the raid ends, every potion left undrunk goes back to the stores, and one drunk
+stays gone. If the whole party falls on a dive, the pile is lost.
 ```
 
-**Why:** The game is built this way. The original says potions take capacity and are
-added at the start of the raid, but not which raids, how many each member takes, whose a
-member drinks from, or where the undrunk ones go. Its "the choice is how much healing to
-pay for in treasure" is why the player picks the count for a dive. Handing a potion to a
-member in the Dorms went away with slots, since nobody holds one between raids. Every
-"for now" here is a default the build chose, not yet the user's word: drinking from
-one's own slots, and what a played mission packs, are proposed as questions in
-"Questions on carrying"; whether an undrunk potion goes back to the stores, and what
-happens to a dead member's, are already asked in Equipment's change "Questions on
-shields and potions". Each member starting at one, and the counts not being saved, are
-cheap to change.
+**Why:** The user, 2026-12-03: "One shared pile no longer slotted item." — so a raid's
+potions are one pile for the party, and no member holds one. The game is built this way.
+The original says potions take capacity and are added at the start of the raid, but not
+which raids, how many are packed, or where the undrunk ones go. Its "the choice is how
+many potions to pay for in treasure" is why the player picks the count for a dive. Every
+"for now" here is a default the build chose, not yet the user's word: the pile's limit
+being the party's slots added together, a member taken off giving a potion back, and
+what a played mission packs are proposed as questions in "Questions on carrying";
+whether an undrunk potion goes back to the stores is already asked in Equipment's change
+"Questions on shields and potions". The pile taking none of the room counted at the
+dive's end, in "For now a dive drops ore, herb and healing potions, and gear on set
+floors", departs from the original's `## The Dungeon`, "A potion takes 1 slot, and so
+does an item of loot — they cost the same, because if loot were free a party would
+simply fill every slot with potions", so it stays a question. Each member adding one as
+they're picked, and the counts not being saved, are cheap to change.
 
 ## Change: Buff potions are packed for a dive and come back at its end, for now
 
@@ -656,21 +661,21 @@ the raid.
 Potions take up the party's carrying capacity, and they're added to it at the start of
 the raid.
 
-A buff potion takes one slot, the same as a healing potion, and counts as a potion
-everywhere slots are counted, the room counted at the dive's end included. For a dive,
-the player chooses how many of each buff kind each member packs while planning the party,
-and going in or re-entering packs exactly those from the stores. Every kind starts at none
-for each member. A member's potions of every kind together never pass their slots, and the
-party's total of a kind never passes what the stores hold of it; while choosing, the
-player sees what's left of each kind in the stores and how many of the member's slots are
-still free. For now a played mission packs no buffs, and no buff drops as loot on a dive.
+Buff potions go in the raid's pile with the healing ones, and count as potions wherever
+the pile is counted, its limit included. For a dive, the player chooses how many of each
+buff kind the party packs while planning it, and going in or re-entering packs exactly
+those from the stores. Every kind starts at none. The pile never holds more of a kind
+than the stores hold of it, and a dive whose plan asks for more of a buff kind than the
+stores now hold is refused before anything is spent. While choosing, the player sees how
+many of each kind the stores hold and how many the party has packed out of its limit.
+For now a played mission packs no buffs, and no buff drops as loot on a dive.
 
-When the raid ends, every buff left unused goes back to the stores, a dead member's too,
-and one used stays gone. If the whole party falls on a dive, every buff packed for it is
-lost.
+When the raid ends, every buff left unused goes back to the stores, and one used stays
+gone. If the whole party falls on a dive, every buff packed for it is lost.
 ```
 
-**Why:** The game is built this way, carrying buffs the way it carries healing potions.
+**Why:** The game is built this way, carrying buffs in the same pile as healing potions,
+the user's "One shared pile no longer slotted item." (2026-12-03).
 The original's "A potion takes 1 slot" doesn't say whether a buff counts as one, and
 nothing says how buffs are packed or where the unused ones go. A played mission packing
 none, and no buff dropping as loot, are defaults the build chose, not yet the user's word,
@@ -793,19 +798,24 @@ above are unchanged.
 
 ```
 - How far can a training mission level a member?
-- During a raid, does each member drink only from the potions in their own slots, or does
-  the party share them?
 - Does a played mission pack healing potions into slots the way a dive does?
 - Do potions and loot compete for slots during the dive, or only on the way out?
+- How many potions can a party pack, now that they're one pile for the party?
+- When a member is taken off the party while it's planned, does the healing potion
+  picking them added go back to the stores?
 ```
 
-**Why:** The game is built with a default for now on the first two, in "Healing potions
-are packed at the start of a raid and come back at its end, for now": each member
-drinking from their own, and a played mission, which has no planning step, packing one
-each in pick order while the stores last, where a dive packs what the player chose. The
-last has a default too, in "For now a dive drops ore, herb and healing potions, and gear
-on set floors": loot takes room only on the way out, counted as the dive ends. The
-pending changes to this list above are unchanged.
+**Why:** Answered 2026-12-03: "One shared pile no longer slotted item." — the party
+shares one pile, which settles whether each member drinks only from their own slots. The
+game is built with a default for now on the rest, in "Healing potions are packed at the
+start of a raid and come back at its end, for now": a played mission, which has no
+planning step, packing one healing potion for each member sent while the stores last,
+where a dive packs what the player chose; the pile holding at most the party's carrying
+slots added together; and a member taken off giving one healing potion back. The
+question on potions and loot has a default too, in "For now a dive drops ore, herb and
+healing potions, and gear on set floors": they never compete, since loot takes room only
+on the way out, counted as the dive ends, and the potions take none of it. The pending
+changes to this list above are unchanged.
 
 ## Change: Questions on loot
 
@@ -969,8 +979,9 @@ only when every member in it is available — still in the guild, not injured an
 on a mission; one that isn't shows but can't be picked. A party is saved into a team on
 the second planning step, where it's arranged on the grid: the player can save it into
 any of the three, over whatever it held, with the members picked on the spots they stand
-on. A team is never saved during a dive. A saved team holds no potions, so each member
-starts at one, as anyone picked does.
+on. A team is never saved during a dive. A saved team holds no potions, so picking it
+adds one healing potion to the party's pile for each member, in saved order, as picking
+anyone does.
 ```
 
 **Why:** The user, 2026-11-18: "I also what a place where i can save team formations.

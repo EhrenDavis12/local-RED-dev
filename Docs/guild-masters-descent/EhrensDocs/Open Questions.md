@@ -10,7 +10,9 @@ Reply under each question, or by number (e.g. "1: 110, 3: A"). Skip any you want
 
 ### Loot and carrying
 
-Capacity is counted in slots: every member carries 5, and a healing potion, a buff potion or an item of loot takes 1 slot each.
+Capacity is counted in slots: every member carries 5, and an item of loot takes 1 slot.
+Potions are one pile for the whole party, holding at most the party's slots added
+together.
 
 3. **A dead member's gear.** When a member dies in the dungeon, how does their gear get
    home? Going ahead with B, one slot a piece. (Fairly easy to change.)
@@ -194,12 +196,6 @@ for the rest of that fight.
     2 extra ones. Going ahead with: when a True is drawn, an extra one is used up first, so
     the member's own Trues are kept for later fights. Or should it be either one at
     random? (Cheap to change.)
-
-    **Answer:**
-
-33. **Whose buff gets used.** When several members carry the buff being used, going ahead
-    with: it comes from whoever was picked first for the party. That decides whose slot is
-    free for loot at the end of the dive. Fine? (Cheap to change.)
 
     **Answer:**
 

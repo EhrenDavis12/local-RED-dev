@@ -280,9 +280,11 @@ carries no gear, since there's no floor for the chance to come from, and its kil
 its rank's value in full. Neither the monsters nor the variance shows
 before the fight.
 
-The battle plays by every rule any battle has. Gear wears as it's used, and a member
-drinks from the potions packed for it as in any battle; the wear and the potions drunk
-stay that way after the mission, and every potion left undrunk goes back to the stores.
+The battle plays by every rule any battle has. Gear wears as it's used, and the party
+drinks from a pile packed for the mission alone, as in any battle: for now one healing
+potion for each member sent, while the stores last, and no buffs. The wear and the
+potions drunk stay that way after the mission, and every potion left undrunk goes back
+to the stores.
 Kills pay experience as in any combat, to the members still standing when it ends; a
 retreat pays none.
 
@@ -312,7 +314,9 @@ covers only a mission that's sent. Having no timer departs from the original's "
 are timed", so it stays a question. Every "for now" here is a default the build chose, not
 yet the user's word, and each one is proposed as a question in "Questions on played
 missions". Answered 2026-11-24: the pause is only in a development build, so in the game
-as released a played mission is left with the Retreat button.
+as released a played mission is left with the Retreat button. What a played mission
+packs is a default too, proposed as a question in The Dungeon's change "Questions on
+carrying".
 
 ## Change: Questions on played missions
 
