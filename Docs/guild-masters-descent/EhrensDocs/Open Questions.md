@@ -11,8 +11,8 @@ Reply under each question, or by number (e.g. "1: 110, 3: A"). Skip any you want
 ### Loot and carrying
 
 Capacity is counted in slots: every member carries 5, and an item of loot takes 1 slot.
-Potions are one pile for the whole party, holding at most the party's slots added
-together.
+Potions are one pile for the whole party, holding at most 1 for each member, plus 10 for
+each Porter.
 
 3. **A dead member's gear.** When a member dies in the dungeon, how does their gear get
    home? Going ahead with B, one slot a piece. (Fairly easy to change.)

@@ -144,11 +144,12 @@ For now:
   dive holding more potions in all than their slots take is cut to their slots, the buffs
   going back to the stores before any healing potion, the last kind the Alchemist's list
   names first.
-- A saved dive's pile holding more potions in all than the saved party's slots added
-  together is cut to them as it loads, the extra going back to the stores, buffs before
-  any healing potion, the last kind the Alchemist's list names first. A member who fell on
-  the dive still counts, since a death mid-dive never shrinks the pile. A pile saved with
-  no dive goes back to the stores, quietly. The save loads.
+- A saved dive's pile holding more potions in all than the saved party can pack — 1 for
+  each member, plus 10 for each Porter — is cut to that as it loads, the extra going
+  back to the stores, buffs before any healing potion, the last kind the Alchemist's
+  list names first. A member who fell on the dive still counts, since a death mid-dive
+  never shrinks the pile. A pile saved with no dive goes back to the stores, quietly. The
+  save loads.
 - A saved battle's buffs that can't be true are fixed as it loads: a raise below none
   goes to none, and a member's unspent God's Wish Trues are held between none and the
   smaller of 2 and the Trues left in their bag. The save loads.

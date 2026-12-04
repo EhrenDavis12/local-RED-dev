@@ -385,8 +385,8 @@ item #104). Measurements and the mock sheet:
 **The Potions pop-up.** On the Arrange step the team's Potions pop-up has one card for
 each kind, the healing potion and the five buffs, each with a stepper of the team's own
 count of that kind and how many the stores hold, and a gold "n of max packed" chip under
-the title: the pile's total out of the most the team can pack, for now the picked
-members' carrying slots added together. No text says the potions are shared out among
+the title: the pile's total out of the most the team can pack, 1 for each picked member
+plus 10 for each Porter among them. No text says the potions are shared out among
 the members or held by one, since the team packs one pile. For now the line under the
 title keeps the approved redesign's words, "Members drink them by themselves in battle".
 
