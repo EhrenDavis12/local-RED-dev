@@ -537,7 +537,7 @@ floor for the deepest floor reached. Both are proposed as questions for
 > Proposed 2026-11-12 · for review
 
 **Where:** `## Entering the Dungeon`, the paragraph beginning "The player re-enters at the
-last rest area reached" (new paragraphs after it)
+last rest area reached" (its first sentence reworded, and new paragraphs after it)
 
 **Now says:**
 
@@ -551,16 +551,16 @@ and rearranging the party with no penalty.
 **Proposed:**
 
 ```
-The player re-enters at the last rest area reached, and must pay the entry fee again plus
+The player re-enters at any rest area reached so far, and must pay the entry fee again plus
 a teleportation fee, reckoned from the floor being returned to: 1 gold a floor in an
 F-rank dungeon, rising 1 a rank. This stops the player exploring five floors, returning,
 and rearranging the party with no penalty.
 
-For now the last rest area reached is the deepest one the most recent dive reached, and
-a dive that re-entered counts the rest area it started at. So the re-entry point can move
-back up, from floor 10 to floor 5, and a dive that reaches no rest area leaves none. Any
-party can re-enter, not only the one that got there, and its first battle is on the floor
-after the rest area. There's no re-entering at a rest area with no floor past it.
+When a dive starts, the player picks where: floor 1, or any rest area reached so far in
+that dungeon — every rest area no deeper than the deepest floor reached. A later dive
+that gets less far takes none of them away. For now any party can re-enter, not only the
+one that got there, and its first battle is on the floor after the rest area. There's no
+re-entering at a rest area with no floor past it.
 
 For now the teleport fee is the rest area's own floor times the gold a floor, and it's
 the gold a floor that rises 1 a rank: 1 at F, 2 at E, and on up to 9 at SSS. So
@@ -571,10 +571,11 @@ For now, once a party is in, the guild hall can't be reached until the dive ends
 hiring, shopping or changing gear partway through a dive and then carrying on with it.
 ```
 
-**Why:** The dive is built this way. "The last rest area reached" reads two ways — the
-deepest one ever reached, or the one the most recent dive reached — and nothing said
-whether the player can leave a dive for the guild hall and come back to it. Both are
-proposed as questions for `## Open Questions`. The teleport fee's "1 gold a floor in an
+**Why:** Where a dive can start is the user's word, 2026-12-03, asked whether it's floor
+1 or the last rest area reached, or every rest area reached so far: "offer every rest
+area". The rest is how the dive is built. Nothing said whether the player can leave a
+dive for the guild hall and come back to it, so that's proposed as a question for
+`## Open Questions`. The teleport fee's "1 gold a floor in an
 F-rank dungeon, rising 1 a rank" reads two ways too — the gold a floor rising 1 a rank,
 or the whole fee — and doesn't say whether the floor returned to is the rest area's own
 or the first one fought after it. Both are defaults the build chose, not yet the user's
@@ -737,8 +738,6 @@ lose all the gold found since the last rest area, and the two may not agree.
   end-of-dive screen say which pieces were lost?
 - Is a floor's set of monsters the same every dive, or new each time?
 - When does a floor count as reached, for the deepest floor reached?
-- "The last rest area reached": is that the deepest rest area ever reached, or the one the
-  most recent dive reached?
 - While a dive is in progress, can the player leave it for the guild hall — hire, shop,
   change gear — and come back to it?
 - If a dungeon is deeper than its last rest area, what happens when the bottom floor is
@@ -956,7 +955,7 @@ unchanged.
 > Proposed 2026-11-20 · for review
 
 **Where:** `## The Dungeon Board`, the paragraph beginning "The dungeon board is also
-where the player enters a dungeon" (a new paragraph after it)
+where the player enters a dungeon" (its last words reworded, and a new paragraph after it)
 
 **Now says:**
 
@@ -969,7 +968,7 @@ the last rest area reached.
 
 ```
 The dungeon board is also where the player enters a dungeon, and where they re-enter at
-the last rest area reached.
+any rest area reached so far.
 
 The guild keeps three saved teams, Team 1, Team 2 and Team 3, saved with the guild. A
 saved team is who goes and the spot each one stands on. While planning a party, the
