@@ -143,3 +143,41 @@ the whole F band.
 rank, and its amount is rolled when it's used, for now": the amount rolled as it's used,
 and the lowest rank first. The pending changes to this list above are unchanged; these go
 at the end of the list, after them.
+
+## Change: The Alchemist is recruited from the start and has no ability yet, for now
+
+> Proposed 2026-12-04 · for review
+
+**Where:** `## Recruiting`, after the list of unlocks (a new paragraph before "The guild
+can hold more than one of a specialist type.")
+
+**Now says:**
+
+```
+- F — the Cook and the Porter
+- E — the Scout, the Herbalist and the Miner
+- D — the Armourer, the Alchemist and the Blacksmith
+
+The guild can hold more than one of a specialist type.
+```
+
+**Proposed:**
+
+```
+- F — the Cook and the Porter
+- E — the Scout, the Herbalist and the Miner
+- D — the Armourer, the Alchemist and the Blacksmith
+
+For now, until the guild has a rank in the game, the Alchemist can be recruited from a
+new guild onward, offered on the recruiting board like any other type. For now, too, it
+has no ability and brews nothing.
+
+The guild can hold more than one of a specialist type.
+```
+
+**Why:** The user, queue item #230: the Alchemist is "recruited from the start until
+guild ranks exist". Guild rank isn't built, so nothing is gated by it yet; once it is,
+the Alchemist unlocks at D as the list says. Brewing is a later item, so for now the
+Alchemist fights as a specialist and adds nothing else to a party. Its starting stats
+are in Guild Members' change "Starting stats by type", and until it has art it draws the
+missing-art stand-in, in Look and Feel.

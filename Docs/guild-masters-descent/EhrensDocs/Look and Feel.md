@@ -226,7 +226,9 @@ the best". Asset:
 - Porter, design 4 (animation item #117), "for now".
 - Blacksmith, design 2 with the hammer fix (animation item #176):
   `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/blacksmith/basekey_v1/`.
-- Alchemist, design 3 (animation item #120).
+- Alchemist, design 3 (animation item #120). Not in the game yet, so the Alchemist draws
+  the missing-art stand-in wherever it's drawn — in battle, its portraits and the lists'
+  round avatars.
 - Cleric, design 1 with healing stance 4 (animation items #178 and #183).
 - Scout, Pathfinder column 2, spyglass off (animation item #207):
   `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/scout/design_v5/`.
@@ -280,8 +282,9 @@ and
 `/Users/ehrendavis/work/local-RED-dev/src/unity-side-scroler/sideScrollerBattles/Assets/Annie/KnifeFx/`.
 
 **Enemy death dissolve.** The hurt pose dissolves into particles from the head down. It is
-used for any character with no death animation of its own. The user: "Enemy death is good
-approved". (animation item #81). Assets:
+used for any character with no death animation of its own; a figure drawn as the
+missing-art stand-in has no pose to dissolve, so it dims instead. The user: "Enemy death
+is good approved". (animation item #81). Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/unity-side-scroler/sideScrollerBattles/Assets/Annie/EnemyDeath/`.
 
 **Mage fire arrow, v1.** The user, 2026-11-12: "can be approved for now". (animation item

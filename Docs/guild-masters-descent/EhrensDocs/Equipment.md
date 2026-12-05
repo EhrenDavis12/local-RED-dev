@@ -439,7 +439,8 @@ health points, and a stat buff raises its stat by 2 to 5.
 
 **Why:** The originals say how a healing potion goes into a dive, how a member drinks one
 and how much it heals, and what the five buffs do, but not where a guild gets a potion
-before it holds an Alchemist, who unlocks at guild rank D; for now the shop sells them.
+before its Alchemist brews; for now the shop sells them, and holding an Alchemist, who
+brews nothing yet, changes nothing there.
 The user, 2026-11-24, on the buffs: "build them now if nothing is blocking". The prices
 are kept in the game's tuning file with the other placeholders. Selling one back is a
 default the build chose, not yet the user's word, and it's proposed as a question in
@@ -448,8 +449,8 @@ default, 2026-11-18. A shop potion rolling its amount in the F band as it's used
 user's, 2026-12-04, approving potion ranks: "If you have the docs to support it yes!";
 how a potion rolls is in Specialists' change "Every potion carries a rank, and its
 amount is rolled when it's used, for now". The Alchemist's Intelligence and Luck place a
-potion inside its band; with no Alchemist, nothing places a shop potion, so each rolls
-across the whole F band. The shop selling the buffs and their prices are defaults the
+brewed potion inside its band; nothing brews yet, so each shop potion rolls across the
+whole F band. The shop selling the buffs and their prices are defaults the
 build chose, not yet the user's word, proposed as a question in Open Questions. Using a
 buff is in Combat's change "Using a buff potion mid-fight, for
 now", and carrying one in The Dungeon's change "Buff potions are packed for a dive and

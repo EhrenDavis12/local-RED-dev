@@ -211,6 +211,7 @@ The dungeon board, finding and entering dungeons, and training missions.
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
   open questions on the Cook, every potion carrying a rank and its amount rolled when
-  it's used for now, and questions on potion ranks).
+  it's used for now, questions on potion ranks, and the Alchemist recruited from the
+  start with no ability yet for now).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.

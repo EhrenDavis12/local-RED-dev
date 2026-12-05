@@ -946,7 +946,7 @@ For now:
   keeps for the member's next one.
 - Nothing is drunk without an order. With Auto on in a dive, any party member below 30%
   of their maximum health has a drink ordered for them while the pile holds a healing
-  potion, a Cook or a Porter too, and it's used at their next cooldown like any other
+  potion, a specialist too, and it's used at their next cooldown like any other
   order. When two are low at once, the one whose cooldown comes first drinks first, and
   the other drinks only if a potion is left. The 30% is a placeholder. Auto never takes
   a drink order back. If the player takes back the drink while the member is still below
@@ -958,9 +958,9 @@ For now:
   just the number when the battle starts with 10 or more, and an "x" before it, as "x3",
   when it starts with
   fewer; pressing it orders the drink or takes it
-  back. The Cooks and Porters share one drink button, at the end of that row, which
-  starts on the first of them in the party and follows whichever one the player last
-  taps. An order stands when its member leaves the button. A drink button can't be
+  back. The specialists share one drink button, at the end of that row, which starts
+  on the first of them in the party and follows whichever one the player last taps. An
+  order stands when its member leaves the button. A drink button can't be
   pressed while the fight is paused, for a fallen member, or while the pile has none.
 ```
 
@@ -976,8 +976,8 @@ are defaults the build chose, not yet the user's word, proposed as questions in
 "Questions on drinking a potion". The battle screen's drink buttons and drinking under
 Auto are built this way too. Nothing in the docs says Auto drinks at all; drinking below
 30%, and Auto ordering the drink again over the player's own tap, are defaults the build
-chose, not yet the user's word, proposed as questions there as well. The Cooks' and
-Porters' shared button is a default too, and cheap to change. Drinking from the party's
+chose, not yet the user's word, proposed as questions there as well. The specialists'
+shared button is a default too, and cheap to change. Drinking from the party's
 one pile is the user's, 2026-12-03: "One shared pile no longer slotted item." Every
 standing order ending with the pile's last healing potion, Auto drinking from the pile
 with the first cooldown first, and the count showing just the number from 10 up are

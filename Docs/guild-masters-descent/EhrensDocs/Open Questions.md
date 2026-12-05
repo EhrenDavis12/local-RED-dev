@@ -178,7 +178,7 @@ The five buff potions — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and 
 are in the game. The player uses one from the battle screen and it helps the whole party
 for the rest of that fight.
 
-30. **Buffs at the shop.** Buffs come from the Alchemist, who isn't in the game yet.
+30. **Buffs at the shop.** Buffs come from the Alchemist, who brews nothing yet.
     Going ahead with: the shop sells all five from the start, 30 gold each and God's Wish
     40, every one F rank, raising its stat by 2 to 5, rolled when it's used (God's Wish
     turns 2 Falses into Trues). Fine? (Cheap to change.)
