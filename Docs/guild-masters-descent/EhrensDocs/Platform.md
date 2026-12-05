@@ -80,7 +80,9 @@ piece. A save from before buff potions loads with none in the stores, none in a 
 pile, and none running in a saved battle. A save from before the shared pile, when each
 member held their own potions, sums what each member on the saved dive held, after the
 fixes below, into the dive's pile, and puts anyone else's in the stores quietly, so no
-potion is made or lost. A saved battle is never judged against a
+potion is made or lost. A save from before potion ranks loads every potion as F, in the
+stores and in a saved dive's pile, so none is made or lost. A saved battle is never
+judged against a
 placeholder number — a fighter left
 waiting longer than its own cooldown is accepted — so rebalancing a placeholder can't
 turn a good save into one the game can't read.
@@ -130,8 +132,9 @@ For now:
   loads: the gear comes off and goes back to the stores, and the save loads. A piece on
   two members stays with the one hired first, and a piece in two of one member's slots
   stays in the first of them: the weapon slot, then accessory slots 1, 2 and 3.
-- A save holding fewer than no potions in the stores, or a dive's pile holding fewer than
-  no healing potions, is fixed as it loads: that count goes to none, and the save loads.
+- A save holding fewer than no potions of a kind and rank in the stores or in a dive's
+  pile, or a potion of a rank that doesn't exist, is fixed as it loads: that count goes
+  to none, and the save loads.
   So, in a save from before the shared pile, is a member holding fewer than none, who
   goes to none, and a member on the saved dive holding more than their slots take, whose
   extra goes to the stores.
@@ -146,8 +149,9 @@ For now:
   names first.
 - A saved dive's pile holding more potions in all than the saved party can pack — 1 for
   each member, plus 10 for each Porter — is cut to that as it loads, the extra going
-  back to the stores, buffs before any healing potion, the last kind the Alchemist's
-  list names first. A member who fell on the dive still counts, since a death mid-dive
+  back to the stores at its rank, buffs before any healing potion, the last kind the
+  Alchemist's list names first, and within a kind the lowest rank first. A member who
+  fell on the dive still counts, since a death mid-dive
   never shrinks the pile. A pile saved with no dive goes back to the stores, quietly. The
   save loads.
 - A saved battle's buffs that can't be true are fixed as it loads: a raise below none

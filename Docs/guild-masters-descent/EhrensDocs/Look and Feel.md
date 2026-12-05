@@ -382,13 +382,16 @@ item #104). Measurements and the mock sheet:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/ui_review/242/`
 (REPORT.md, sheet.png).
 
-**The Potions pop-up.** On the Arrange step the team's Potions pop-up has one card for
-each kind, the healing potion and the five buffs, each with a stepper of the team's own
-count of that kind and how many the stores hold, and a gold "n of max packed" chip under
-the title: the pile's total out of the most the team can pack, 1 for each picked member
-plus 10 for each Porter among them. No text says the potions are shared out among
-the members or held by one, since the team packs one pile. For now the line under the
-title keeps the approved redesign's words, "Members drink them by themselves in battle".
+**The Potions pop-up.** On the Arrange step the team's Potions pop-up has a card for each
+kind, the healing potion and the five buffs, at F, and after each a card for every higher
+rank of that kind the stores or the team's plan hold. Each card has a stepper of the
+team's own count of that kind at that rank and how many of it the stores hold. A card
+above F says its rank after the name, as "Healing potion (E)"; an F card says no rank. A
+gold "n of max packed" chip sits under the title: the pile's total, every kind and rank
+counted, out of the most the team can pack, 1 for each picked member plus 10 for each
+Porter among them. No text says the potions are shared out among the members or held by
+one, since the team packs one pile. For now the line under the title keeps the approved
+redesign's words, "Members drink them by themselves in battle".
 
 ## Map
 
@@ -489,3 +492,7 @@ fill-in buckets of animation item #185 are unheard and not approved.
 - The Potions pop-up's line under the title says "Members drink them by themselves in
   battle", but the whole team drinks from one pile, and a member drinks on their own only
   with Auto on. Keep it, or change it?
+- The Potions pop-up names a card above F with its rank, as "Healing potion (E)", and an
+  F card with no rank. Should the F cards say "(F)" too?
+- The battle screen's drink and buff buttons each show one count, every rank of the kind
+  together. Should they show a count for each rank instead?

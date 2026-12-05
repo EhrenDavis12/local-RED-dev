@@ -46,8 +46,9 @@ drop a weapon or a piece of armour on certain floors.
 Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
 drop a weapon or a piece of armour on certain floors. For now the materials and items are
 ore, herb and the healing potion. When a floor is cleared, each enemy on it has its own
-one-in-four chance to drop something: half the time one healing potion, the same as a
-bought one, and otherwise one ore or one herb, at even odds. The loot drops with the
+one-in-four chance to drop something: half the time one healing potion, F rank whatever
+the dungeon's rank, the same as a bought one, and otherwise one ore or one herb, at even
+odds. The loot drops with the
 floor's gold, and only once every battle on the floor is won, so a floor the party leaves
 early drops nothing, and neither does a rest area. A floor's drops are rolled again each
 time it is cleared, from the dive's own saved rolls, so saving and loading can't roll them
@@ -603,14 +604,15 @@ the raid.
 A raid starts when a party goes into a dive, re-enters one at a rest area, or plays a
 mission as a battle. A mission that's sent packs nothing, and a raid that's refused packs
 nothing and changes nothing. No member holds a potion, on a raid or off it: a raid's
-potions are one pile that belongs to the party as a whole, a count of each kind, and
-every potion waits in the stores until a raid packs it.
+potions are one pile that belongs to the party as a whole, a count of each kind at each
+rank, and every potion waits in the stores until a raid packs it.
 
-For a dive, the player chooses how many of each kind the party packs while planning it,
-and going in or re-entering packs exactly that pile from the stores; healing potions
-short of the plan go in with what the stores hold. The pile never holds more of a kind
-than the stores do. The pile holds at most 1 potion for each member of the party, plus
-10 for each Porter in it, whatever the Porter's tier, every kind counted and no limit on
+For a dive, the player chooses how many of each kind at each rank the party packs while
+planning it, and going in or re-entering packs exactly that pile from the stores;
+healing potions short of the plan go in with what the stores hold. The pile never holds
+more of a kind at a rank than the stores do. The pile holds at most 1 potion for each
+member of the party, plus 10 for each Porter in it, whatever the Porter's tier, every
+kind and rank counted and no limit on
 any one member, and a dive asked to pack more is refused before anything is spent. For
 now each member adds one healing potion to the pile as they're picked, while the stores
 have one left and the pile has room, and taking a member off never changes the pile.
@@ -671,11 +673,12 @@ the raid.
 
 Buff potions go in the raid's pile with the healing ones, and count as potions wherever
 the pile is counted, its limit included. For a dive, the player chooses how many of each
-buff kind the party packs while planning it, and going in or re-entering packs exactly
-those from the stores. Every kind starts at none. The pile never holds more of a kind
-than the stores hold of it, and a dive whose plan asks for more of a buff kind than the
-stores now hold is refused before anything is spent. While choosing, the player sees how
-many of each kind the stores hold and how many the party has packed out of its limit.
+buff kind at each rank the party packs while planning it, and going in or re-entering
+packs exactly those from the stores. Every kind starts at none. The pile never holds
+more of a kind at a rank than the stores hold of it, and a dive whose plan asks for more
+of a buff kind at a rank than the stores now hold is refused before anything is spent.
+While choosing, the player sees how many of each kind at each rank the stores hold and
+how many the party has packed out of its limit.
 For now a played mission packs no buffs, and no buff drops as loot on a dive.
 
 When the raid ends, every buff left unused goes back to the stores, and one used stays

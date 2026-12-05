@@ -432,10 +432,9 @@ For now the shop sells every potion the guild can get: healing potions, and the 
 buffs — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and God's Wish. A healing
 potion costs 20 gold, each of the four stat buffs 30 and God's Wish 40, placeholders to be
 balanced later, and every potion bought goes into the guild's stores. A potion can't be
-sold back to the shop. Every potion the shop sells is F rank, and for now none rolls an
-amount of its own: each healing potion heals the same 18 health points, a placeholder
-inside the F band of 10 to 25, and each stat buff raises its stat by the same 3, a
-placeholder inside the F band of 2 to 5.
+sold back to the shop. Every potion the shop sells is F rank, and rolls its amount in
+the F band when it's used, like any other F potion: a healing potion heals 10 to 25
+health points, and a stat buff raises its stat by 2 to 5.
 ```
 
 **Why:** The originals say how a healing potion goes into a dive, how a member drinks one
@@ -444,14 +443,15 @@ before it holds an Alchemist, who unlocks at guild rank D; for now the shop sell
 The user, 2026-11-24, on the buffs: "build them now if nothing is blocking". The prices
 are kept in the game's tuning file with the other placeholders. Selling one back is a
 default the build chose, not yet the user's word, and it's proposed as a question in
-"Questions on shields and potions". The shop selling F rank, and every shop healing
-potion healing a fixed 18, are the user's going-ahead defaults, 2026-11-18: "every shop
-potion heals a fixed 18, a placeholder in the tuning file". The Alchemist's bands set a
-potion's strength by its rank, and the Alchemist's Intelligence and Luck place it inside
-its band; with no Alchemist, nothing places a shop potion, so every one of a kind is the
-same, inside the F band. The shop selling the buffs, their prices, and each stat buff's
-fixed 3 are defaults the build chose, not yet the user's word, proposed as a question in
-Open Questions. Using a buff is in Combat's change "Using a buff potion mid-fight, for
+"Questions on shields and potions". The shop selling F rank is the user's going-ahead
+default, 2026-11-18. A shop potion rolling its amount in the F band as it's used is the
+user's, 2026-12-04, approving potion ranks: "If you have the docs to support it yes!";
+how a potion rolls is in Specialists' change "Every potion carries a rank, and its
+amount is rolled when it's used, for now". The Alchemist's Intelligence and Luck place a
+potion inside its band; with no Alchemist, nothing places a shop potion, so each rolls
+across the whole F band. The shop selling the buffs and their prices are defaults the
+build chose, not yet the user's word, proposed as a question in Open Questions. Using a
+buff is in Combat's change "Using a buff potion mid-fight, for
 now", and carrying one in The Dungeon's change "Buff potions are packed for a dive and
 come back at its end, for now". The paragraph's sentence on the Brute's tanned hide goes,
 as in "Each member carries one weapon and three accessory slots".

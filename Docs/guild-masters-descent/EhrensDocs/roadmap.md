@@ -135,7 +135,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   member's gear takes slots for now, the shop sells class F only for now, one weapon and
   three accessory slots with the five accessories, a broken piece adding nothing, each
   hit wearing one piece of armour picked at random, the shop selling healing potions and
-  the five buffs, F rank and fixed, for now, a member's gear locked for a dive for now, a
+  the five buffs, F rank and rolled when used, for now, a member's gear locked for a dive for now, a
   piece's stats showing only when picking it, questions on shields and potions, a
   question on what each armour type adds, and a span counted in whole figures, ends
   included).
@@ -210,6 +210,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   finds).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
-  open questions on the Cook).
+  open questions on the Cook, every potion carrying a rank and its amount rolled when
+  it's used for now, and questions on potion ranks).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.

@@ -927,9 +927,10 @@ is drunk.
 Drinking costs the attack and nothing else. The member strikes no one and stays on their
 own spot, wears no weapon, charges no bar, and pulls no Luck token, so no free attack
 follows; their next cooldown then starts as it would after an attack. A drink is one of
-the member's own cooldown cycles for any lasting effect they cast. A drink never takes a
-member past their maximum health, and a member at full health can still be ordered to
-drink: the potion and the attack are used up and nothing is healed.
+the member's own cooldown cycles for any lasting effect they cast. A drink heals a number
+rolled in its potion's band as it's drunk, never past the member's maximum health. A
+member at full health can still be ordered to drink: the potion and the attack are used
+up and nothing is healed.
 
 For now:
 
@@ -953,8 +954,9 @@ For now:
 - A drink that's ordered but not yet drunk isn't saved, so it's lost if the game closes.
 - On the battle screen each fighter's skill button — up to four, the fourth following
   whichever fighter the player last tapped — has a drink button under it for the same
-  member, showing how many healing potions the pile holds — for now just the number when
-  the battle starts with 10 or more, and an "x" before it, as "x3", when it starts with
+  member, showing how many healing potions the pile holds, every rank together — for now
+  just the number when the battle starts with 10 or more, and an "x" before it, as "x3",
+  when it starts with
   fewer; pressing it orders the drink or takes it
   back. The Cooks and Porters share one drink button, at the end of that row, which
   starts on the first of them in the party and follows whichever one the player last
@@ -980,7 +982,10 @@ one pile is the user's, 2026-12-03: "One shared pile no longer slotted item." Ev
 standing order ending with the pile's last healing potion, Auto drinking from the pile
 with the first cooldown first, and the count showing just the number from 10 up are
 defaults the build chose, not yet the user's word, proposed as questions in "Questions
-on drinking a potion"; the count's look is cheap to change.
+on drinking a potion"; the count's look is cheap to change. The heal rolled in the
+potion's band is in Specialists' change "Every potion carries a rank, and its amount is
+rolled when it's used, for now"; the count taking every rank together is a going-ahead
+default, cheap to change, proposed as a question in Look and Feel.
 
 ## Change: Questions on drinking a potion
 
@@ -1262,7 +1267,10 @@ in progress has resolved; if the battle ends first, nothing is used. It takes on
 of its kind from the party's pile, and reaches every party member alive at that moment,
 a specialist too, for the rest of that battle. No one is reached later, and no monster
 is reached at all. A use can be taken only while the pile holds one of its kind that no
-use still waiting has spoken for.
+use still waiting has spoken for. A stat buff's raise is rolled once, in its potion's
+band, as the use takes effect, and every member it reaches gets that same raise. Using
+a kind that's already running replaces the running raise with the new roll, even a
+lower one.
 
 A buff's raise counts everywhere the battle reads that stat: damage, defence, each
 cooldown wait, the support ring's help, which of two attacks ready on the same tick goes
@@ -1274,9 +1282,10 @@ keeps its place in the order.
 For now:
 
 - Auto never uses a buff. Only the player does.
-- On the battle screen there's one button for each buff kind the pile still holds,
-  showing how many are left less the uses still waiting. Pressing it uses one. A buff
-  button can't be pressed while the fight is paused.
+- On the battle screen there's one button for each buff kind the pile still holds at
+  any rank, showing how many are left, every rank together, less the uses still
+  waiting. Pressing it uses one. A buff button can't be pressed while the fight is
+  paused.
 ```
 
 **Why:** The original says the player uses a buff while the fight runs, that it costs no
@@ -1289,7 +1298,11 @@ ring's help, the same-tick order and Shields Up are defaults the build chose, no
 user's word, proposed as questions in "Questions on buff potions". Rock Skin never
 reaching health is the original's own, in Specialists' `## The Alchemist`. The buttons are
 cheap to change; where they sit, and how a running buff is shown, are left to the look of
-the game.
+the game. The raise being rolled once for every member it reaches, and a new roll
+replacing a running one even when it's lower, follow Specialists' `## The Alchemist`:
+"raises its stat by a number rolled" and "Using the same buff again replaces what's
+already running". The count taking every rank together is a going-ahead default, cheap
+to change, proposed as a question in Look and Feel.
 
 ## Change: A God's Wish's Trues are drawn first and turn back when the battle ends, for now
 
