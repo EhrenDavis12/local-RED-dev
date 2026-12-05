@@ -28,8 +28,10 @@ runs out, and starts again by itself when there is gold.
 
 1. The guild hall has a mead hall, a room reached by a door on the hall map. Until annie
    has approved art for it, the door draws the missing-art stand-in, a bright yellow shape
-   with its name on it. — `Core Concept.md` § The Mead Hall ("a room in the hall");
-   `EhrensDocs/Look and Feel.md` § Icons (the stand-in).
+   with its name on it. — `Core Concept.md` § The Mead Hall ("a room in the hall"); the
+   door on the map and its yellow placeholder are the user's brief for queue item #189, not
+   a design doc (no doc says whether a station is a map building or a room inside the
+   hall); `EhrensDocs/Look and Feel.md` § Icons describes the stand-in itself.
 2. The mead hall is the Cook's station. The player assigns one of the guild's Cooks to it,
    and only the assigned Cook's work counts; any other Cook adds nothing to it. —
    `Core Concept.md` § The Dorms and the Stations.
@@ -48,7 +50,10 @@ runs out, and starts again by itself when there is gold.
 
 5. Paid healing is *running* while the switch is on, a Cook is assigned and at home
    (requirement 3), and the guild's gold covers the Cook's price. While it runs, every
-   member at home who is short of health is healed, all at once, not one at a time. —
+   member at home who is short of health is healed, all at once, not one at a time. "All
+   at once" means every hurt member is healed over the same minute, not on the same
+   second: each member's heal lands on that member's own minute (requirement 6), so two
+   members' heals usually land at different moments. —
    `Core Concept.md` § The Mead Hall ("works on every member that needs healing at once");
    `EhrensDocs/Core Concept.md`, change "The mead hall's paid healing has a switch".
 6. A heal lands once a minute, on the same beat as the free point: each member's own count
@@ -89,10 +94,12 @@ runs out, and starts again by itself when there is gold.
 **Time**
 
 13. Paid healing runs and charges by the same count as all time: open, in the background or
-    closed, every second counts once. A player who comes back after hours finds the healing
-    done and the gold spent, as if the game had been open. A stretch of any length settles
-    without overflow and without hanging. — `EhrensDocs/Core Concept.md`, changes "The mead
-    hall's paid healing has a switch" and "How time away is counted".
+    closed, every second counts once. A player who comes back after hours finds the minutes
+    healed and charged, worked out from how things stood when time was last brought up to
+    now (D9). A stretch of any length settles without overflow: a year away, with the
+    switch on, a Cook home and enough gold, settles inside one test's time limit. —
+    `EhrensDocs/Core Concept.md`, changes "The mead hall's paid healing has a switch" and
+    "How time away is counted".
 14. A member in a dive that hasn't ended, or in a played mission whose battle isn't
     decided, is neither healed nor charged for. — `EhrensDocs/Core Concept.md`, change "Lost
     health heals at home, for now" ("Only time at home counts").
@@ -139,12 +146,18 @@ pinned by tests so the build is not guessing; none is the user's word yet.
 - **D9 — One settle, one state.** Within one stretch of time being brought up to now, the
   gold, who is home and whether the Cook is home are as they stood at its start. Gold a
   mission pays during the stretch, or a Cook or member coming home from a sent mission
-  during it, counts from the next stretch. (With the game open the stretches are short;
-  after a long time away this can leave paid healing idle where it could have run.)
-- **D10 — Time comes first.** Time is brought up to now before the switch is changed, before
-  the assigned Cook is changed, and before any gold is spent anywhere in the game, so the
-  minutes already gone are charged as things stood, and a purchase never uses gold those
-  minutes took.
+  during it, counts from the next stretch. Nothing brings time up to now on a timer: it
+  happens when a screen opens or is tapped, when the game comes back from the background,
+  on loading, and as a dive or a played mission begins and ends. So a stretch can be long
+  even with the game open — a player sitting on one screen — and after a long time away
+  this can leave paid healing idle where it could have run. No timed catch-up is added.
+- **D10 — When time is brought up to now first.** Only before the switch is changed, before
+  the mead hall's Cook is changed, and before a Cook is dismissed, so the minutes already
+  gone are charged as things stood. Every other place gold is spent stays exactly as it is
+  today — a buy, a repair, a promotion or a dive's fee doesn't bring time up to now first —
+  and no existing rule is replaced. The mead hall charges its minutes from whatever gold
+  the guild holds when the catch-up runs: gold spent before then simply isn't there to pay
+  with, and D1's shortfall rule applies.
 - **D11 — Losing the Cook.** An assigned Cook who is dismissed or dies empties the station;
   the switch is left as it is. A save whose assigned Cook isn't a Cook on the roster loads
   with the station empty, quietly.
@@ -155,8 +168,13 @@ pinned by tests so the build is not guessing; none is the user's word yet.
   for gold, or waiting on a Cook. Built on the redesigned menu kit and looked at, not
   specified further.
 
-The code today brings time up to now in `Guild.Settle` with no random number generator;
-requirement 9's pull needs one there.
+- **D14 — Where the Luck pull's randomness comes from.** `Guild.Settle` has no random
+  number generator today, and requirement 9's pull needs one. It is attached to the guild
+  where the clock is, in `SaveManager.Load` and `SaveManager.NewGame`, before the Settle
+  `Load` runs right after `AttachClock` — so a load after a long time away makes its Luck
+  pulls there. Like the clock it isn't saved. A guild given a clock but no generator (the
+  existing tests and screenshot tools) still settles, using a fresh one; tests of the
+  mead hall attach a seeded one.
 
 ## Out of Scope
 
