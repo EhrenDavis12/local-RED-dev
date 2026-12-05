@@ -62,9 +62,13 @@ dive heal is not settled. That and what a second Cook adds are proposed as quest
   no matter who brewed it?
 - Do two Cooks both heal?
 - Should a Cook's heal on a dive also grow as the Cook levels up between promotions?
+- Should gear that raises a Cook's stat make its mead hall heal bigger?
 ```
 
-**Why:** None of the docs answers either. The Cook's healing above is a default for now.
+**Why:** None of the docs answers these. The Cook's heal on a dive is a default for now, in
+"Two Cooks heal twice as much, a dead Cook adds nothing, and a Cook's dive heal grows with
+its tier, for now", and so is its mead hall heal leaving out gear, in "The Cook's mead hall
+heal leaves out gear, for now".
 
 ## Change: Every potion carries a rank, and its amount is rolled when it's used, for now
 
@@ -181,3 +185,34 @@ the Alchemist unlocks at D as the list says. Brewing is a later item, so for now
 Alchemist fights as a specialist and adds nothing else to a party. Its starting stats
 are in Guild Members' change "Starting stats by type", and until it has art it draws the
 missing-art stand-in, in Look and Feel.
+
+## Change: The Cook's mead hall heal leaves out gear, for now
+
+> Proposed 2026-12-05 · for review
+
+**Where:** `## The Cook`, after the paragraph "Each heal also makes a Luck check" (a new
+paragraph after it)
+
+**Now says:**
+
+```
+Each heal also makes a Luck check, a pull from the Cook's own Luck bag — see the Combat
+doc for how a Luck check and its bag of fifty work. A True fully heals that member and
+costs no gold at all.
+```
+
+**Proposed:**
+
+```
+Each heal also makes a Luck check, a pull from the Cook's own Luck bag — see the Combat
+doc for how a Luck check and its bag of fifty work. A True fully heals that member and
+costs no gold at all.
+
+For now the mead hall's heal is the Cook's highest stat without its gear: gear that
+raises a stat doesn't make the Cook heal more.
+```
+
+**Why:** The game is built this way (queue item #189). The original says a heal is the
+Cook's own highest stat, but not whether gear that raises a stat counts. Leaving gear out
+is a default the build chose, not yet the user's word, and it's proposed as a question in
+"Questions on the Cook".

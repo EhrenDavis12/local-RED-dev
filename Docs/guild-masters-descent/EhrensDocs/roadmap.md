@@ -127,7 +127,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   questions on missions' defaults, a member on a dive can't be dismissed for now, and a
   question on dismissing a member on a dive, a mission can be played as a battle for
   now (its monsters not built from a floor's power), questions on played missions, a guild with no members and no way to hire gets
-  nothing, for now, and lost health heals at home, for now).
+  nothing, for now, lost health heals at home, for now, the mead hall's paid healing has
+  a switch, how the mead hall runs for now, and questions on the mead hall's defaults).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
   and a dropped piece is the dungeon's rank for now, selling gear back, repair costs gold
   only for now,
@@ -212,6 +213,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
   open questions on the Cook, every potion carrying a rank and its amount rolled when
   it's used for now, questions on potion ranks, and the Alchemist recruited from the
-  start with no ability yet for now).
+  start with no ability yet for now, and the Cook's mead hall heal leaving out gear for
+  now).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.

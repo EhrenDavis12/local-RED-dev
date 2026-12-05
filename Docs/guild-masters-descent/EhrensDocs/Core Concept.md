@@ -438,11 +438,11 @@ played mission whose battle isn't decided, heals them nothing, whether the game 
 or closed. A member out on a sent mission keeps healing, the same as one in the hall.
 Once a played mission's battle is decided, everyone sent is back at full health anyway.
 
-For now there is no mead hall to pay at, so every member heals at 1 point a minute,
-whether or not the guild has a Cook. For now, too, lost health holds no one back: a
-member short of health isn't injured, and can still be sent on a dive or a mission or
-picked into a saved team. Lost health and an injury heal on their own counts, and neither
-pauses or speeds up the other.
+A member heals at 1 point a minute whenever the mead hall isn't healing them. For now
+lost health holds no one back: a member short of health isn't injured, and can still be
+sent on a dive or a mission or picked into a saved team. Lost health and an injury heal
+on their own counts, and neither pauses or speeds up the other; the mead hall heals lost
+health only.
 ```
 
 **Why:** The game is built this way. The original says lost health comes back at 1 point
@@ -497,3 +497,114 @@ counted". The last sentence, that the free 1 point a minute still comes back whi
 healing is stopped or switched off, is a reading, not the user's words: it follows the
 original's "recovery happens on its own given time, and gold buys it sooner". The
 existing paragraph is unchanged.
+
+## Change: How the mead hall runs, for now
+
+> Proposed 2026-12-05 · for review
+
+**Where:** `## The Mead Hall`, after the paragraph that "The mead hall's paid healing has a
+switch" adds
+
+**Now says:**
+
+```
+The mead hall works on every member that needs healing at once, not one at a time. Each
+member being healed is charged for each minute, so what a minute costs is the Cook's
+price multiplied by however many members it's healing at once — a whole party is put
+right in the time a single member alone would take.
+```
+
+**Proposed:**
+
+```
+The mead hall works on every member that needs healing at once, not one at a time. Each
+member being healed is charged for each minute, so what a minute costs is the Cook's
+price multiplied by however many members it's healing at once — a whole party is put
+right in the time a single member alone would take.
+
+Paid healing has a switch, and the player turns it on and off as they wish. The switch
+is saved, so it stays where the player left it. While it's on, the mead hall keeps
+healing and charging while the game is closed, the same as while it's open. When the
+gold runs out the paid healing stops, but the switch stays on: once there is gold again
+it starts back up on its own, unless the player has switched it off. While paid healing
+is stopped or switched off, health still comes back on its own at 1 point a minute.
+
+The mead hall's door stands on the guild hall's map, drawn as the missing-art stand-in
+until its art is approved. For now a new guild starts with the switch off and the
+station empty, and hiring a Cook doesn't put it there: the player picks the Cook at the
+mead hall, or No Cook to leave the station empty. A Cook away on a dive or a mission can
+be picked, but it heals no one until it's home. An injured Cook at home still works its
+station. If the assigned Cook is dismissed or dies, the station is left empty and the
+switch stays where it was.
+
+For now a member the mead hall heals gets the Cook's heal that minute in place of the
+free point, not on top of it, and is charged the full price even when they need fewer
+points than it restores. The Cook heals itself the same way. A member out on a sent
+mission isn't in the hall, so the mead hall doesn't heal them; they keep the free point.
+
+Each member is healed on their own minute, so when the gold can't cover everyone, the
+members whose minute comes first are healed and the rest get the free point. Paid
+healing runs again as soon as the gold covers one member's heal. The Cook's Luck check
+is made only on a heal the gold covers, so while paid healing is stopped or switched
+off no member is healed in full for free. The check pulls from the bag the Cook fights
+with, so a token spent at the mead hall is gone from its next battle.
+
+For now the mead hall's minutes are counted whenever the game catches up on time, the
+same as everything else time moves. Each catch-up is charged from the gold, and heals the
+members and the Cook at home, as they stood when it began: gold a mission pays during
+it, or a member coming home, counts from the next one. So after a long time away, paid
+healing can sit idle where it could have run. Changing the switch or the Cook, or
+dismissing any Cook, catches up first, so the minutes already gone are charged as things
+stood; a pick or a dismissal that's refused catches up nothing. Spending gold anywhere
+else doesn't catch up first, so those minutes are charged from whatever gold is left
+when they're next counted. Coming back says nothing about what the mead hall healed or
+spent while away.
+```
+
+**Why:** The game is built this way (queue item #189). The original says the mead hall is
+a room, that the assigned Cook's work counts, what a heal restores and costs, and that
+every hurt member is healed at once; "The mead hall's paid healing has a switch" says when
+paid healing runs. None of it says where the room is, where the switch and the station
+start, what happens when the gold covers some members but not all, whether the Cook's free
+full heal needs gold, or when a minute's gold is taken. The door on the map is the user's
+brief for #189. Every "for now" is a default the build chose, not yet the user's word, and
+the ones most likely to matter are proposed as questions in "Questions on the mead hall's
+defaults". The pending switch paragraph is unchanged.
+
+## Change: Questions on the mead hall's defaults
+
+> Proposed 2026-12-05 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries that "Questions on
+played missions" adds
+
+**Now says:**
+
+```
+- What changes at each rank from F to SSS?
+```
+
+**Proposed:**
+
+```
+- What changes at each rank from F to SSS?
+- Should the mead hall start switched on, or put the first Cook hired at the station by
+  itself? The default is off and empty, until the player picks.
+- Should a heal cost less when the member needs fewer points than it restores? The
+  default is the full price.
+- When the gold can't cover every hurt member, who is healed first? The default is
+  whoever's minute comes first.
+- Does the mead hall heal a member out on a sent mission? The default is no; they get the
+  free point.
+- Can the Cook's Luck check heal a member in full while paid healing is stopped for gold?
+  The default is no.
+- Gold a mission pays while the player is away only reaches the mead hall at the next
+  catch-up, so paid healing can sit idle after a long time away. Should it start the
+  moment the gold arrives instead? The default is it waits.
+- Should coming back after time away say what the mead hall healed and spent? The default
+  says nothing.
+```
+
+**Why:** The game is built with a default for now on each of these, in "How the mead hall
+runs, for now", and none of the docs settles them. The pending changes to this list above
+are unchanged.
