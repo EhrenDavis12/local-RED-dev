@@ -454,3 +454,46 @@ healing, and a played mission still sending everyone home at full, are the user'
 2026-11-24. The "for now" rules are defaults the build chose, not yet the user's word.
 Whether a member short of health may be sent stays a question, as the original's
 `## Open Questions` already asks it.
+
+## Change: The mead hall's paid healing has a switch
+
+> Proposed 2026-12-04 · for review
+
+**Where:** `## The Mead Hall`, last paragraph (new paragraph after it)
+
+**Now says:**
+
+```
+The mead hall works on every member that needs healing at once, not one at a time. Each
+member being healed is charged for each minute, so what a minute costs is the Cook's
+price multiplied by however many members it's healing at once — a whole party is put
+right in the time a single member alone would take.
+```
+
+**Proposed:**
+
+```
+The mead hall works on every member that needs healing at once, not one at a time. Each
+member being healed is charged for each minute, so what a minute costs is the Cook's
+price multiplied by however many members it's healing at once — a whole party is put
+right in the time a single member alone would take.
+
+Paid healing has a switch, and the player turns it on and off as they wish. The switch
+is saved, so it stays where the player left it. While it's on, the mead hall keeps
+healing and charging while the game is closed, the same as while it's open. When the
+gold runs out the paid healing stops, but the switch stays on: once there is gold again
+it starts back up on its own, unless the player has switched it off. While paid healing
+is stopped or switched off, health still comes back on its own at 1 point a minute.
+```
+
+**Why:** The user, 2026-12-04: "Yes it should keep going while the game is closed" and
+"Im thinking the user can turn it off and on as they wish when goal runs out the healing
+stops but the switch stays on. so once their is more gold it resumes on its own unless
+its switched off". The original says the player pays gold at the mead hall to heal
+sooner, and what a minute costs, but not whether the player switches paying on or it
+happens on its own, what happens when the gold runs out, or whether it runs while the
+game is closed. Time closed counts the way all time away does, in "How time away is
+counted". The last sentence, that the free 1 point a minute still comes back while paid
+healing is stopped or switched off, is a reading, not the user's words: it follows the
+original's "recovery happens on its own given time, and gold buys it sooner". The
+existing paragraph is unchanged.
