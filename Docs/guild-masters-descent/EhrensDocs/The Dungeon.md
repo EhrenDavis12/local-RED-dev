@@ -613,10 +613,12 @@ than the stores do. The pile holds at most 1 potion for each member of the party
 10 for each Porter in it, whatever the Porter's tier, every kind counted and no limit on
 any one member, and a dive asked to pack more is refused before anything is spent. For
 now each member adds one healing potion to the pile as they're picked, while the stores
-have one left and the pile has room, and taking a member off gives one back while the
-pile has one; if the smaller party's limit is then under the pile, the pile is cut to
-it, buffs before any healing potion, the last kind the Alchemist's list names first. The
-counts are never saved: leaving the board drops them. A played mission has no planning
+have one left and the pile has room, and taking a member off never changes the pile.
+When the pile is over the party's limit, after a member or a Porter is taken off,
+planning shows a warning, "<n> picked, can carry <m>", on the Potions control and in the
+Potions pop-up; the count can be lowered but not raised, and the party can't go in until
+the pile fits. Nothing is ever removed from the pile for the player. The counts are
+never saved: leaving the board drops them. A played mission has no planning
 step, so for now its start packs a pile of its own, one healing potion for each member
 sent for as long as the stores last.
 
@@ -632,10 +634,13 @@ which raids, how many are packed, or where the undrunk ones go. Its "the choice 
 many potions to pay for in treasure" is why the player picks the count for a dive. The
 pile's limit is the user's, 2026-12-04: "I think 5 per member is to much. Maybe 1 per
 member where the porter gives a large advantage with +10 potions or something like
-that." Every "for now" here is a default the build chose, not yet the user's word: a
-member taken off giving a potion back, and what a played mission packs, are proposed as
-questions in "Questions on carrying"; whether an undrunk potion goes back to the stores
-is already asked in Equipment's change "Questions on shields and potions". The pile
+that." The pile is never cut for the player, because of the user, 2026-12-04: "If the
+selected potions is over the limit of what the team can carry, then flag a warning on
+the potions showing they have more potions selected than they can carry. We can't just
+remove potions because later versions add more potions." Every "for now" here is a
+default the build chose, not yet the user's word: what a played mission packs is
+proposed as a question in "Questions on carrying"; whether an undrunk potion goes back to
+the stores is already asked in Equipment's change "Questions on shields and potions". The pile
 taking none of the room counted at the dive's end, in "For now a dive drops ore, herb
 and healing potions, and gear on set floors", departs from the original's
 `## The Dungeon`, "A potion takes 1 slot, and so does an item of loot — they cost the
