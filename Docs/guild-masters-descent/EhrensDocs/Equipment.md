@@ -323,6 +323,10 @@ it adds:
 - Tower shield
 - Boots
 
+A shield is armour like the rest: the Shield and the Tower shield come in the quality
+classes, and each piece rolls its Defence and Durability from the bands for its type and
+class when it's made, the same as any other armour.
+
 Rings, amulets and other accessories go in the accessory slots too. There are only a few
 of them, and each raises one stat by a set amount for its class: 2 at class F, doubling
 with each class up, so 4 at E, 8 at D, and so on to 512 at SSS.
@@ -382,6 +386,8 @@ waits on what each armour type adds. For the owner to reconcile: Individual Type
 `## The Brute` has the Brute wearing tanned hide and pushing the Tank's shield aside,
 Guild Members' `## Combat Types` has type advantages coming partly from "how much defence
 each kind of armour adds", and Battle Test's teams each wear their own type's armour.
+Shields coming in the quality classes with rolled numbers, like all armour, is the
+user's answer of 2026-12-06: "yes".
 
 ## Change: A broken piece adds nothing, and the rest of what a member wears still counts
 
@@ -484,9 +490,10 @@ weapon only wears from ordinary attacks, armour wears from everything.
 
 A member can wear up to three pieces of armour, and each hit wears only one of them: of
 the pieces that hadn't broken when the hit was defended, one, picked at random, spends
-the hit's use and the others spend none. A member wearing one piece wears that one, and
-Shields Up wears nothing. A ring, an amulet or a charm has no durability, so it never
-wears down or breaks.
+the hit's use and the others spend none. A shield is armour like the rest, so a Shield
+or a Tower shield is one of the pieces a hit can wear. A member wearing one piece wears
+that one, and Shields Up wears nothing, the Tank's shield included. A ring, an amulet or
+a charm has no durability, so it never wears down or breaks.
 ```
 
 **Why:** Answered 2026-12-03, asked how wear works across the three pieces in a member's
@@ -495,7 +502,8 @@ this way. Even odds among the pieces, and picking only among the pieces still wo
 when the hit was defended, are defaults the build chose, not yet the user's word. A hit
 whose damage defence takes entirely still wears a piece, as in "A hit that does nothing
 still wears gear". Accessories never wearing follows "Each member carries one weapon and
-three accessory slots".
+three accessory slots". A shield wearing like any other piece of armour, and Shields Up
+spending none of it, is the user's answer of 2026-12-06: "yes".
 
 ## Change: A member's gear can't change during a dive, for now
 
@@ -550,8 +558,9 @@ Gear sits in the guild's stores rather than belonging to any one member. The pla
 assigns weapons and armour to members in the Dorms, a part of the guild hall where they
 hand gear to members. A piece's stats show only while the player is picking a piece for
 one of a member's slots: the slots themselves show what each holds, its class and its
-condition, and none of its numbers. A member's own stats show with what their
-accessories add.
+condition, and none of its numbers. The picker shows each piece's exact numbers, like
+Def 13–17, not a rough impression the way the recruiting board shows a candidate's
+strengths. A member's own stats show with what their accessories add.
 ```
 
 **Why:** Answered 2026-12-03: "A gera pieces stats only show when picking the item." That
@@ -559,8 +568,9 @@ narrows "see a piece's stats" to the picker. The Dorms is built this way: a memb
 slots show a piece's name, class and condition, and the picker a slot opens shows each
 piece's range or raise and what the change does to the member's figures. A member's
 stats showing with their accessories' raise is a default the build chose, not yet the
-user's word. The original's question on whether the player sees a piece's exact range or
-a rough impression is left as it is.
+user's word. The picker showing a piece's exact numbers rather than a rough impression
+is the user's answer of 2026-12-06: "Stay exact." That answers the original's last open
+question, which "A question on what each armour type adds" replaces.
 
 ## Change: Questions on shields and potions
 
@@ -584,10 +594,6 @@ questions on stores and condition" adds
   herbs — the Dungeon doc covers where they come from — and it isn't said how much of
   either goes into which.
 - When a Tank has no shield equipped, can it still use Shields Up?
-- What wears a Tank's shield down — every time the Tank is hit, the same as armour; only
-  when the Tank uses Shields Up; or both?
-- Do shields come in quality classes with rolled numbers, the way weapons and armour do,
-  or is every shield the same apart from its picture?
 - When a Brute hits the Tank, should it halve the Tank's whole defence, armour and shield
   together, or ignore the shield's part completely and leave the armour's part whole?
 - On a dive, who fixes a Tank's shield in the field — the Armourer, the Blacksmith, or
@@ -601,11 +607,9 @@ questions on stores and condition" adds
 **Why:** None of the docs answers these, and the answers on shields and potions leave them
 open. The game is built with a default for now on selling a potion back, in "For now the
 shop sells healing potions and the five buffs", and on each shield question: a Tank
-with no shield equipped can still use Shields Up; a shield is armour like the rest, worn
-in an accessory slot, so a hit on its wearer can wear it as it can any piece they wear,
-and Shields Up spends none of it; shields have classes and rolled numbers, built the way
-armour is; a Brute's hit quarters the Tank's whole defence, every piece he wears
-included; and nobody repairs a shield on a dive, because field repair isn't built yet.
+with no shield equipped can still use Shields Up; a Brute's hit quarters the Tank's
+whole defence, every piece he wears included; and nobody repairs a shield on a dive,
+because field repair isn't built yet.
 On potions, answered 2026-12-03: "One shared pile no longer slotted item." A raid's
 potions are one pile for the party and no member holds one, on a dive or off it, which
 settles whether a potion behaves like gear in the guild hall and whether one can be
@@ -620,7 +624,7 @@ unchanged.
 
 > Proposed 2026-12-03 · for review
 
-**Where:** `## Open Questions`, at the end of the list, after the original's last entry
+**Where:** `## Open Questions`, the original's last entry, which this replaces
 
 **Now says:**
 
@@ -632,8 +636,6 @@ unchanged.
 **Proposed:**
 
 ```
-- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
-  rough impression the way the recruiting board shows a candidate's strengths?
 - What does each of the eight armour types add — its Defence band at each class — and
   what do Boots give?
 ```
@@ -646,7 +648,9 @@ like the old armour's, the F-class Defence band doubling with each class up and 
 piece's range rolled inside it, and Durability 60–120 at every class. The F-class Defence
 bands are 1–6 for Rags and for Robes, 3–10 for Leather armour, 2–8 for Boots, 5–16 for
 Chainmail, 6–18 for Platemail, 4–12 for the Shield and 5–16 for the Tower shield; Boots
-add defence like any other type. The pending changes to this list above are unchanged.
+add defence like any other type. The entry it replaces, on whether the Dorms show a
+piece's exact numbers or a rough impression, is answered in "A piece's stats show only
+when picking it". The pending changes to this list above are unchanged.
 
 ## Change: A span is counted in whole figures, ends included
 

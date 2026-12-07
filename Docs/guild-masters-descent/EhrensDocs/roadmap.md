@@ -137,7 +137,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   three accessory slots with the five accessories, a broken piece adding nothing, each
   hit wearing one piece of armour picked at random, the shop selling healing potions and
   the five buffs, F rank and rolled when used, for now, a member's gear locked for a dive for now, a
-  piece's stats showing only when picking it, questions on shields and potions, a
+  piece's exact stats showing only when picking it, questions on shields and potions, a
   question on what each armour type adds, and a span counted in whole figures, ends
   included).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
