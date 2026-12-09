@@ -450,3 +450,204 @@ healing, and a played mission still sending everyone home at full, are the user'
 2026-11-24. The "for now" rules are defaults the build chose, not yet the user's word.
 Whether a member short of health may be sent stays a question, as the original's
 `## Open Questions` already asks it.
+
+## Change: The Dorms is the Barracks
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Dorms and the Stations`, the heading and its first paragraph
+
+**Now says:**
+
+```
+## The Dorms and the Stations
+
+The Dorms are where the player sees members' stats and assigns their weapons and armour.
+```
+
+**Proposed:**
+
+```
+## The Barracks and the Stations
+
+The Barracks are where the player sees members' stats, assigns their weapons and armour,
+and pays for a member's promotion.
+```
+
+**Why:** Asked whether the Barracks is a new room or the Dorms renamed, the user,
+2026-12-09, said the same room, renamed. So stats, gear and promotion are all in the one
+room, and the Dorms is gone from the docs rather than standing beside a new room. What a
+promotion costs is in the Guild Members doc's `## Promotion`. The heading changes with the
+room, so the roadmap's index of this doc's headings changes with it once this is approved.
+Two other places in the originals name the Dorms and change with it, both in Equipment —
+`## Assignment` and an entry in `## Open Questions` — each covered by its own change note.
+Three pending change notes also say "the Dorms": `EhrensDocs/Equipment.md`'s "Questions on
+shields and potions", in the entry beginning "In the guild hall, does a member's potion
+behave like their gear"; `EhrensDocs/The Dungeon.md`'s "Healing potions are packed at the
+start of a raid and come back at its end, for now", in "there's no handing one to a member
+in the Dorms"; and that same note's Why. Those three are left as they are, since they are
+still under review and rewriting them would change text being reviewed; if both they and
+this are approved, each reads "the Barracks".
+
+## Change: Soul gems are the second currency
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Economy`, first paragraph
+
+**Now says:**
+
+```
+Gold is the money in the game.
+```
+
+**Proposed:**
+
+```
+Gold is the money in the game, and soul gems are the second. The guild can't go into
+debt: its gold and its soul gems never drop below zero, and a payment the guild can't
+cover doesn't happen — nothing changes.
+
+Soul gems come two ways: they drop in dungeons past E rank, covered in the Dungeon doc,
+and they can be bought with real money. They're spent on raising a member's rank, from D
+rank up, and on hiring a recruit at the higher ranks. The Guild Members doc has what a
+promotion costs, and the Recruiting Board above has what a recruit costs.
+```
+
+**Why:** The user, 2026-12-09: "soul gems will be drops found in the dungons or can be
+purchesed with reall cash", and "soul gems should be spendable on recruiting too at higher
+ranks". The original's one line makes gold the only money; it now has a second beside it.
+The pending change "The guild can't go into debt" edits this same paragraph, and its
+sentence is reproduced here with soul gems added — that the guild can't go into gem debt
+either is the reading its own "a payment the guild can't cover doesn't happen" already
+implies for any payment, not the user's word. The pending change "A guild with no members
+and no way to hire gets nothing, for now" adds its paragraphs after this paragraph and is
+unchanged. What a gem buys beyond these two things, what one costs in real money, and
+whether a bought gem is the same as a dropped one are proposed as questions in "Questions
+on soul gems". Nothing of this is built.
+
+## Change: Recruiting costs soul gems from C rank up
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Recruiting Board`, first paragraph
+
+**Now says:**
+
+```
+The recruiting board is where new members are hired — divers and specialists alike.
+Recruiting costs gold. A recruit's rank or tier caps out at the guild's own: an A-rank
+guild can hire up to A-rank members.
+```
+
+**Proposed:**
+
+```
+The recruiting board is where new members are hired — divers and specialists alike.
+Recruiting costs gold, and from C rank up it costs soul gems as well, on top of the
+gold. A recruit's rank or tier caps out at the guild's own: an A-rank guild can hire up
+to A-rank members, so the gem cost sits inside that cap rather than reaching past it.
+
+For now what a recruit costs in soul gems matches what promoting into that rank costs:
+10 gems for a C-rank recruit, 20 for B, 40 for A, 80 for S, 160 for SS and 320 for SSS,
+and none at F, E or D. A specialist pays on the matching tier, the two ladders lining up
+rung for rung — so an Adept costs 10 and a Novice, Apprentice or Journeyman none. The
+Specialists doc covers the tiers, and the Guild Members doc what a promotion costs.
+```
+
+**Why:** The user, 2026-12-09: "soul gems should be spendable on recruiting too at higher
+ranks." His word is that gems reach recruiting at the higher ranks, and nothing more.
+Where "higher" starts, and the six figures, are a placeholder: gems enter recruiting at
+the rung they enter promotion, so a C-rank member costs gems whichever way the guild gets
+one — raised into the rank or hired at it. The rank cap is the original's own gate and is
+untouched. A specialist paying on the matching tier is what `Specialists.md:26-28`
+requires. **No doc has ever said what recruiting costs in gold, at any rank** — that gap
+is older than this change and is not filled here. Where the gems start, whether hiring
+should be dearer than promoting given this section's own "a member raised up through the
+ranks ends up stronger than one hired at that rank" (`Core Concept.md:122-123`), and the
+gold gap are all proposed as questions in "Questions on soul gems". Nothing of this is
+built. The pending change "A member on a dive can't be dismissed, for now" anchors on a
+later paragraph of this section and is unchanged. The dismissal sentence at
+`Core Concept.md:119-120` is not touched by this note — "A dismissed member's soul gems
+are lost too" is the note that edits it.
+
+## Change: A dismissed member's soul gems are lost too
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Recruiting Board`, the paragraph beginning "A member can be dismissed"
+
+**Now says:**
+
+```
+A member can be dismissed to make room on the roster. The gold spent recruiting and
+promoting that member is lost.
+```
+
+**Proposed:**
+
+```
+A member can be dismissed to make room on the roster. The gold and the soul gems spent
+recruiting and promoting that member are lost.
+```
+
+**Why:**
+
+The user, 2026-12-09: "gems are lost when a member is dismissed." His word, and it needs
+no paragraph of its own — the gem half joins the gold half in the sentence that already
+says it, so the sentence states the whole rule in the present tense as it did before. The
+pending change "A member on a dive can't be dismissed, for now" appends its paragraph
+after this paragraph and is unchanged; it shares the anchor and does not touch this
+sentence.
+
+Then, plainly, the consequence his four answers together produce: nothing anywhere gives
+a soul gem back. A gem is lost on dismissal. The shop doesn't buy one — the pending
+Equipment change "Gear can be sold back to the shop" holds the shop to buying back gear
+only, with ore, herb and potions unsellable, and a gem is no more sellable than they are.
+And turning back between rest areas loses the gems found since the last one, in the
+Dungeon's change "A soul gem takes no slots, and comes out the way gold does". So a gem
+bought with real money and spent on a member who is later dismissed is simply gone; soul
+gems only move one way.
+
+Then the tension, flagged and not resolved: that sits against this same section's standing
+intent at `Core Concept.md:122-123` — "The intent is that a member raised up through the
+ranks ends up stronger than one hired at that rank, because it keeps the stats earned at
+every level climbed along the way." Raising a member through C rank and above now spends a
+currency that can be bought with real money and that dismissing them destroys, so the
+route the docs call the stronger one is also the one a mistake costs the most on. That
+raises the price of a mistake considerably. It is flagged for the owner, not settled here,
+and nothing in these notes softens the rule.
+
+## Change: Questions on soul gems
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries the pending
+changes above add
+
+**Now says:**
+
+```
+- What changes at each rank from F to SSS?
+```
+
+**Proposed:**
+
+```
+- What changes at each rank from F to SSS?
+- Can soul gems be spent on anything beyond raising a member's rank and hiring one?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- Is a soul gem bought with real money the same gem as one that drops in a dungeon?
+- At what rank should a recruit start costing soul gems? The figures start them at C,
+  the rank the first gem-costing promotion reaches.
+- Should a recruit's soul gem cost match what promoting into that rank costs, or should
+  hiring be dearer, since a member raised up through the ranks ends up stronger than one
+  hired at that rank?
+- What does recruiting cost in gold, at any rank? No doc says.
+```
+
+**Why:** The soul gem changes go ahead with a reading on each of these, in "Soul gems are
+the second currency" and "Recruiting costs soul gems from C rank up", and none of the docs
+settles them. The gold a recruit costs has never been in any doc, and the new gem figures
+sit on top of a gold figure that doesn't exist. The pending changes to this list above are
+unchanged; these go after the entries they add.

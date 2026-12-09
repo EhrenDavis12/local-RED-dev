@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20 and 2026-11-25, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Nothing in "Soul gems and rank up" is built, so its questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -298,5 +298,86 @@ say.
     later dive drops a piece again, the same as its gold and loot. Or should each floor
     drop a piece only once a dungeon, so it can't be farmed? (Moderate to change — the
     dungeon would have to remember which floors have dropped.)
+
+    **Answer:**
+
+### Soul gems and rank up
+
+A member's rank up is paid for in the Barracks — the Dorms renamed, the same room — and
+costs gold, plus soul gems from D rank up: 50 gold at F, 100 at E, and 500 gold with 10
+soul gems at D, all your own figures. Soul gems are a second currency. They drop in
+dungeons past E rank, one enemy in ten; they can be bought with real money; they're spent
+on promoting a member and on hiring one at the higher ranks; they take no carrying
+capacity; and they're lost when the member they were spent on is dismissed. Those are
+settled, and nothing below asks about them. None of this is built yet, so each question
+says what the proposal is rather than what the game does.
+
+47. **The rest of the rank-up ladder.** Your figures are 50 gold at F, 100 at E, and 500
+    gold plus 10 soul gems at D. The proposal carries them on, the gold multiplying by
+    five and the gems doubling: 2,500 and 20 at C, 12,500 and 40 at B, 62,500 and 80 at
+    A, 312,500 and 160 at S, and 1,562,500 and 320 at SS. Fine, or different? (Cheap to
+    change.)
+
+    **Answer:**
+
+48. **What else a gem buys.** The proposal spends gems on two things only: promoting a
+    member, and hiring one at the higher ranks. Should a gem buy anything else — gear,
+    potions, repairs, healing at the mead hall, speeding up an injury? (Cheap to change.)
+
+    **Answer:**
+
+49. **How many gems a drop.** The proposal is one gem each time, whatever the dungeon's
+    rank and however deep the floor; your one in ten stands either way. Every other
+    dungeon figure grows with rank or depth, so this would be the odd one out. Fine, or
+    should a deeper or higher-ranked dungeon drop more at a time? (Cheap to change.)
+
+    **Answer:**
+
+50. **Whether the gem roll is its own.** Already, when a floor is cleared, each enemy
+    has a one-in-four chance to drop ore, a herb or a healing potion. The proposal gives
+    the gem a separate one-in-ten roll, so an enemy can drop a gem and a material both.
+    Should the gem instead come out of that same one-in-four, competing with the rest?
+    (Cheap to change.)
+
+    **Answer:**
+
+51. **What a gem costs in real money.** No figure is proposed. What does a gem cost, and
+    are gems sold in bundles — say 10, 50, 100 at a discount? (Moderate to change later
+    — the prices go into the phone's store.)
+
+    **Answer:**
+
+52. **A bought gem and a found gem.** The proposal is that they're the same gem, counted
+    together, so a bought one pays for a promotion exactly as a found one does. Fine, or
+    should they be kept apart? (Moderate to change — keeping them apart means two counts
+    to save.)
+
+    **Answer:**
+
+53. **Where gems start being needed to hire.** You said gems reach recruiting at the
+    higher ranks. The proposal starts them at C rank, the rank the first gem-costing
+    promotion reaches, so a C-rank member costs gems whichever way the guild gets one. Is
+    C the right place, or should it be higher or lower? (Cheap to change.)
+
+    **Answer:**
+
+54. **Hiring against promoting.** The proposal has a recruit's gem cost match what
+    promoting into that rank costs — 10 at C, 20 at B, and so on. But the docs' own
+    intent is that a member raised up through the ranks ends up stronger than one hired
+    at that rank. Should hiring be dearer in gems than promoting, then? (Cheap to
+    change.)
+
+    **Answer:**
+
+55. **What recruiting costs in gold.** No doc has ever said what hiring a member costs
+    in gold, at any rank. The gem figures above sit on top of a gold figure that doesn't
+    exist. What should it be? (Cheap to change.)
+
+    **Answer:**
+
+56. **The soul gem's picture.** A violet crystal icon was approved as a currency icon
+    "for now", then the crystal was among the 21 pictures removed from the game and the
+    shop. Soul gems now need a picture. Bring the crystal back for them, draw something
+    new, or leave them as the yellow stand-in? (Cheap to change.)
 
     **Answer:**

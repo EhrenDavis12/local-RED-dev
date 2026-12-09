@@ -1002,3 +1002,132 @@ defaults the build chose, not yet the user's word, and cheap to change.
 enemies, for now": stats that add up to the enemy's points with none below 1, and a half
 rounding up. A half can only come up on the first and last fighting floors, where the
 floor's power is a whole number. The pending changes to this list above are unchanged.
+
+## Change: Soul gems drop one enemy in ten, past E rank
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Dungeon`, the list after the paragraph beginning "Dungeon diving
+yields materials or items", its first bullet (a new bullet after it)
+
+**Now says:**
+
+```
+- One enemy in four drops materials or an item.
+```
+
+**Proposed:**
+
+```
+- One enemy in four drops materials or an item.
+- One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
+  F-rank or E-rank dungeon drops none at all. A gem drops when the floor is cleared,
+  with the floor's gold and its loot, so a floor the party leaves early drops none and
+  neither does a rest area. For now the gem roll is its own, separate from the
+  one-in-four, so an enemy can drop a gem and materials both, or a gem and nothing
+  else; and for now a drop is one gem, whatever the dungeon's rank and however deep the
+  floor.
+```
+
+**Why:** The user, 2026-12-09: "soul gems should drop one in ten enemies in the dungeon
+after rank E." The ladder runs F → E → D → C → B → A → S → SS → SSS (`Core Concept.md:26`),
+so "after E" is D rank and deeper, and the two shallowest dungeon ranks drop no gems. His
+word is the rate and the rank gate. Dropping when the floor is cleared, with the floor's
+gold and loot, is the timing the pending change "For now a dive drops ore, herb and
+healing potions, and gear on set floors" already uses, and that note names exactly what a
+dive drops, so the gem is added to it rather than standing against it. Two readings in
+this bullet are not his word and are proposed as questions in "Questions on soul gem
+drops": the roll being its own rather than coming out of the same one-in-four, competing
+with ore, herb and potions; and one gem a drop, which would be the only dungeon figure in
+this doc that scales with neither the dungeon's rank nor the floor's depth.
+
+Then, worth seeing written down: gems begin dropping in D-rank dungeons, and the first
+thing that costs gems is raising a D-rank member to C — and, with the recruiting change,
+hiring a C-rank member. So a guild can first earn gems exactly when it first needs them;
+his three figures and his drop rank fit without anything being bent to make them.
+
+Then, as a figure to check rather than a rule: a full clear of a D-rank dungeon works out
+at roughly 170 to 265 enemies, so about 17 to 26 gems at one in ten — two D-to-C
+promotions' worth. That is derived from this doc's own numbers: a D dungeon's first floor
+at 400 power tripling to 1,200 at the deepest, a D enemy's 120-point baseline falling to a
+third (40) at the deepest floor, a floor's enemies coming out as its power divided by what
+one enemy costs, rest areas holding no power, and a D dungeon's depth of 17 to 27 floors,
+which leaves 14 to 22 fighting floors at an average of about 12 enemies each. It is rough:
+the fifteen-an-enemy cap on a battle trims the deepest one-battle floors, and the
+half-to-twice roll on an enemy's cost averages out rather than landing exactly. Nothing of
+this is built.
+
+## Change: A soul gem takes no slots, and comes out the way gold does
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Dungeon`, the paragraph beginning "Capacity is counted in slots"
+
+**Now says:**
+
+```
+Capacity is counted in slots, and every member carries 5 slots. Some members carry extra
+slots restricted to a particular kind of thing — the Specialists doc covers which ones.
+A potion takes 1 slot, and so does an item of loot — they cost the same, because if loot
+were free a party would simply fill every slot with potions. At one slot each, the
+choice is how many potions to pay for in treasure.
+```
+
+**Proposed:**
+
+```
+Capacity is counted in slots, and every member carries 5 slots. Some members carry extra
+slots restricted to a particular kind of thing — the Specialists doc covers which ones.
+A potion takes 1 slot, and so does an item of loot — they cost the same, because if loot
+were free a party would simply fill every slot with potions. At one slot each, the
+choice is how many potions to pay for in treasure.
+
+A soul gem takes no slots. Carrying capacity never limits how many gems a party brings
+out, so a gem never competes with loot for room, is never thrown over for a find, and is
+never among what's left behind when the slots run out at the end of a dive. The two
+rules that aren't about room still reach gems: turning back between rest areas loses the
+gems found since the last rest area, as it loses the gold and the loot, and only the
+living carry, so a party with no one left alive brings no gems out.
+```
+
+**Why:** The user, 2026-12-09: "gems do not take a slot." That puts a gem on gold's side
+of the line rather than loot's. The original counts capacity in slots and has a potion and
+an item of loot take one each, but says nothing about gold or gems; the pending change "A
+party can turn back anywhere, and gold takes no slots for now" is the matching rule for
+gold, and a gem reads as the same kind of thing — with the difference that gold's rule is
+still marked "for now" while this one is the user's word. Losing what was found since the
+last rest area is the original's "Retreating always costs the loot gathered since the last
+safe floor" (`The Dungeon.md:72-74`), and "only the living carry" is that pending change's
+own rule. Because nothing about a gem is rationed, the end-of-dive order the pending change
+"For now a dive drops ore, herb and healing potions, and gear on set floors" sets — a
+fallen member's gear, then the pieces found, then the loot — never mentions gems, and is
+unchanged. Nothing of this is built.
+
+## Change: Questions on soul gem drops
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- How far can a training mission level a member?
+```
+
+**Proposed:**
+
+```
+- How far can a training mission level a member?
+- Is the one-in-ten soul gem roll its own, independent of the one-in-four for materials
+  and an item, or do the two share the one roll, so a gem comes instead of ore, a herb
+  or a potion?
+- Does a soul gem drop scale with anything — more than one gem a drop in a deeper-ranked
+  dungeon, or deeper down a dungeon, the way an enemy's cost and a floor's gold do?
+```
+
+**Why:** The soul gem drop goes ahead with a reading on both of these, in "Soul gems drop
+one enemy in ten, past E rank", and neither is the user's word: his word is one enemy in
+ten, in a dungeon past E rank. One gem a drop would be the only dungeon figure in this doc
+that scales with neither rank nor depth. The pending changes to this list above are
+unchanged; these go after the entries they add.

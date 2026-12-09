@@ -520,3 +520,55 @@ ends, 2–4 is 2 against the knife band's 10, under a quarter, so this doc's own
 of an F knife coming out 2–4 or 10–12 would break the rule; counted in whole figures,
 ends included, it holds. Armour's range is measured the same way, and so is a shield's,
 built the way armour is.
+
+## Change: Gear is assigned in the Barracks
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Assignment`, first paragraph
+
+**Now says:**
+
+```
+Gear sits in the guild's stores rather than belonging to any one member. The player
+assigns weapons and armour to members in the Dorms, a part of the guild hall where they
+see a piece's stats and hand gear to members.
+```
+
+**Proposed:**
+
+```
+Gear sits in the guild's stores rather than belonging to any one member. The player
+assigns weapons and armour to members in the Barracks, a part of the guild hall where
+they see a piece's stats, hand gear to members and pay for a promotion.
+```
+
+**Why:** The Dorms is the Barracks — the same room renamed, the user's word on 2026-12-09,
+in Core Concept's change "The Dorms is the Barracks". Nothing about assignment changes;
+the room's name does, and promotion is now paid for in the same room, which is why this
+sentence names it. What a promotion costs is in the Guild Members doc.
+
+## Change: The question on a piece's numbers names the Barracks
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Open Questions`, the entry beginning "Does the player see a piece's exact
+rolled range"
+
+**Now says:**
+
+```
+- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
+  rough impression the way the recruiting board shows a candidate's strengths?
+```
+
+**Proposed:**
+
+```
+- Does the player see a piece's exact rolled range and durability in the Barracks, or
+  only a rough impression the way the recruiting board shows a candidate's strengths?
+```
+
+**Why:** The Dorms is the Barracks, in Core Concept's change "The Dorms is the Barracks".
+The question itself is untouched and still open — only the room's name changes. The
+pending changes to this list are unchanged.
