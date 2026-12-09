@@ -127,14 +127,6 @@ is built yet; the build waits on these.
 
     **Answer:**
 
-24. **The shop at E rank.** What does the shop sell once the guild is E rank? The
-    equipment doc gives prices only for F-class gear. (Cheap to change.)
-    - A: Keep selling F-class gear until E-class gear gets prices.
-    - B: The shop is empty of gear.
-    - C: E-class gear at placeholder prices.
-
-    **Answer:**
-
 ### Finding dungeons
 
 The docs say dungeons are found through the mission board — a small chance on an

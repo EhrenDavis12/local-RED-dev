@@ -319,8 +319,7 @@ screen's one main action, or Back; gold is whatever is selected, chosen or in us
 parchment scroll is a secondary action. A button that can't be pressed keeps full-strength
 ink and wears a dashed outline. Detail you read and close opens in a drawer from the
 right; anything that changes the game or needs a choice opens in a pop-up that only its
-own button closes. The Shop and the dive screen aren't redesigned yet and stay as they
-are. The user, 2026-12-03: "keep the new menu screens designs." The spec, the screen
+own button closes. The user, 2026-12-03: "keep the new menu screens designs." The spec, the screen
 pictures and the exact sizes and colours:
 `/Users/ehrendavis/work/local-RED-dev-2/.claude/systems/forge/queue/refs/ui-redesign-2026-12/`
 (DESIGN_SPEC.md, SCREENS.md, tokens.json, screens/).
@@ -395,6 +394,18 @@ counted, out of the most the team can pack, 1 for each picked member plus 10 for
 Porter among them. No text says the potions are shared out among the members or held by
 one, since the team packs one pile. For now the line under the title keeps the approved
 redesign's words, "Members drink them by themselves in battle".
+
+**The Shop.** The Shop is built to screen 2 of the menu package of 8 December. The user,
+2026-12-08: "Lets make sure we have each of these and lets move forward creating all the
+tickets for these pages and start working it." (queue item #243). Approved under the
+user's standing approval. The screen pictures:
+`/Users/ehrendavis/work/local-RED-dev-2/.claude/systems/forge/queue/refs/ui-redesign-2026-12b/screens/`.
+For now, as going-ahead defaults the user can still change: once the guild is above rank
+F, each class of an item is its own card, F first, each with a small line naming its
+class, as "Class E"; after a buy the detail panel says "Bought: Axe", and after a sale
+"Sold: Axe for 30 gold"; the Sell side still lists Potions, with a count of 0 and the line
+"Potions can't be sold back"; and when gold is short, a red "Need 80 gold" line stands
+where the gold left after buying would show.
 
 ## Map
 

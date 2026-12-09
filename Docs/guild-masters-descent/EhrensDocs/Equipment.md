@@ -102,7 +102,7 @@ carries one weapon and three accessory slots"; slot 1 first among a dead member'
 accessory-slot pieces is a default the build chose too, left to The Dungeon's question on
 which pieces get left behind.
 
-## Change: Gear can be sold back to the shop
+## Change: The shop pays the same for a piece whatever its condition
 
 > Proposed 2026-11-11 · for review
 
@@ -111,23 +111,39 @@ which pieces get left behind.
 **Now says:**
 
 ```
-The shop is available from rank F, where the player can buy items and equipment.
+The shop is available from rank F, where the player can buy items and equipment. A piece's
+class price is 5 gold at F class, doubling each class, and the shop charges twice the
+class price for a piece at full durability, so a full-durability F-class piece costs 10
+gold to buy. What the shop pays for a piece is that class price reduced by the share of
+its durability that's missing, rounded down the way a hit's damage is — a piece at half
+its durability fetches half the class price, and a broken piece fetches nothing, since
+none of its durability is left. A piece's roll never sets the price — only its class and
+its wear do — a well-rolled piece is worth more to the guild than to the shop, so the good
+ones go on members and the rest are sold for whatever their class and wear leave them.
 ```
 
 **Proposed:**
 
 ```
-The shop is available from rank F, where the player can buy items and equipment. The
-player can sell gear back to the shop too, for a share of its price. The share is a
-placeholder, to be balanced later.
+The shop is available from rank F, where the player can buy items and equipment. A piece's
+class price is 5 gold at F class, doubling each class, and the shop charges twice the
+class price for a piece at full durability, so a full-durability F-class piece costs 10
+gold to buy. What the shop pays for a piece is that class price, half what the shop
+charges, whatever the piece's condition — a worn piece, or a broken one, fetches the same
+as a good one. The share is a placeholder, to be balanced later. A piece's roll never
+sets the price — only its class does — a well-rolled piece is worth more to the guild than
+to the shop, so the good ones go on members and the rest are sold for whatever their class
+leaves them.
 ```
 
-**Why:** Answered: sure, yes — the player can sell gear back to the shop. No doc said gear
-can be sold: `Core Concept.md`'s `## The Economy` has the guild selling items and
-materials at the shop, and that sentence is left as it is. For now the shop buys back
-only gear: ore, herb and potions can't be sold. What a piece's price is — each piece
-is rolled, so two of the same kind and class differ, and crafted or dropped gear was never
-bought — is not settled by this.
+**Why:** Answered: sure, yes — the player can sell gear back to the shop. The user,
+2026-12-08: a piece sells back for the existing share of its class price, in any
+condition. The original has what the shop pays fall with the durability a piece is
+missing, down to nothing for a broken piece; the game pays the same share whatever the
+condition, half of what the shop charges, kept in the game's tuning file as a
+placeholder. For now the shop buys back only gear: ore, herb and potions can't be sold.
+For the owner to reconcile: the game prices each kind at class F with its own
+placeholder, 40 to 90 gold, where this paragraph has 10.
 
 ## Change: For now repair costs gold only
 
@@ -217,7 +233,7 @@ hit came from a special.
 and "each hit the weapon lands" didn't say whether such a hit still counts.
 A special spends none of the weapon's uses, as `## Durability` already says further down.
 
-## Change: For now the shop sells class F only
+## Change: The shop sells every class from F up to the guild's rank
 
 > Proposed 2026-11-13 · for review
 
@@ -237,14 +253,18 @@ crafter in the guild produces better than the shop's baseline.
 The shop sells equipment of a baseline quality, and that baseline rises with guild rank. A
 crafter in the guild produces better than the shop's baseline.
 
-For now, though, the shop's baseline stays at class F. A piece of any class can be made,
-but only class F has a price, so a guild at rank F buys class F gear and the shop has
-nothing for a guild above rank F.
+The shop sells every class from F up to the guild's rank: a guild at rank F buys class F
+gear, and a guild at rank E buys class F or class E. Each class costs double the class
+below it, and the doubling is a placeholder, to be balanced later. Potions are the
+exception: the shop sells them at F rank only.
 ```
 
-**Why:** The game is built this way. What the baseline is above F, and what a piece costs
-there, isn't settled, so the shop doesn't rise with the guild yet. No guild rises above
-rank F yet, so the empty shop above F doesn't come up.
+**Why:** The user, 2026-12-08: the shop sells every class from F up to the guild's rank,
+each class at double the price of the one below, as `## Where Gear Comes From` already
+has it ("doubling each class"), the doubling kept in the game's tuning file as a
+placeholder. Potions stay at F rank, as in "For now the shop sells healing potions and the
+five buffs". The game is built this way. No guild rises above rank F yet, so for now the
+shop sells class F alone.
 
 ## Change: Each member carries one weapon and three accessory slots
 
@@ -340,7 +360,8 @@ with each class up, so 4 at E, 8 at D, and so on to 512 at SSS.
 An accessory's raise counts wherever the game reads that stat, in a fight and in the
 member's health, and a buff potion adds on top of it; it never changes the member's own
 stat, which level-ups raise as before. An accessory never wears down or breaks. The shop
-sells every armour type and all five accessories, at class F.
+sells every armour type and all five accessories, at every class from F up to the guild's
+rank.
 
 Any armour type or accessory can go in any accessory slot, and nothing stops two or three
 slots holding the same type: a member can wear three armours, or three boots, if the
@@ -369,7 +390,7 @@ and the Tower shield are armour types like the rest, worn in an accessory slot b
 combat type. The slots are called accessory slots, the user's own name for them, because
 "free slots" already means the carrying room left in a member's slots. The five
 accessories and what each raises are the user's, 2026-12-03, approving them with their
-stats and class bonuses and the shop selling them at class F: "I can approve of these 5.
+stats and class bonuses: "I can approve of these 5.
 and go ahead ask annie to build it. do the same styleing as our potion icon. Build those
 at the same." The game is built this way. The raise being a set figure for its class
 rather than a rolled range, the raise counting toward health, the shop selling all eight
@@ -450,8 +471,8 @@ brews nothing yet, changes nothing there.
 The user, 2026-11-24, on the buffs: "build them now if nothing is blocking". The prices
 are kept in the game's tuning file with the other placeholders. Selling one back is a
 default the build chose, not yet the user's word, and it's proposed as a question in
-"Questions on shields and potions". The shop selling F rank is the user's going-ahead
-default, 2026-11-18. A shop potion rolling its amount in the F band as it's used is the
+"Questions on shields and potions". The shop selling potions at F rank only is the
+user's, 2026-12-08. A shop potion rolling its amount in the F band as it's used is the
 user's, 2026-12-04, approving potion ranks: "If you have the docs to support it yes!";
 how a potion rolls is in Specialists' change "Every potion carries a rank, and its
 amount is rolled when it's used, for now". The Alchemist's Intelligence and Luck place a
@@ -537,11 +558,11 @@ through a dive; it's a default the build chose, not yet the user's word. A membe
 dive that hasn't ended can't be dismissed either; that's in Core Concept's change "A
 member on a dive can't be dismissed, for now".
 
-## Change: A piece's stats show only when picking it
+## Change: A piece's stats show in the picker and in the shop
 
 > Proposed 2026-12-03 · for review
 
-**Where:** `## Assignment`, first paragraph
+**Where:** `## Assignment`, first paragraph (and a new paragraph after it)
 
 **Now says:**
 
@@ -556,21 +577,29 @@ see a piece's stats and hand gear to members.
 ```
 Gear sits in the guild's stores rather than belonging to any one member. The player
 assigns weapons and armour to members in the Dorms, a part of the guild hall where they
-hand gear to members. A piece's stats show only while the player is picking a piece for
-one of a member's slots: the slots themselves show what each holds, its class and its
-condition, and none of its numbers. The picker shows each piece's exact numbers, like
-Def 13–17, not a rough impression the way the recruiting board shows a candidate's
+hand gear to members. In the Dorms a piece's stats show while the player is picking a
+piece for one of a member's slots: the slots themselves show what each holds, its class
+and its condition, and none of its numbers. The picker shows each piece's exact numbers,
+like Def 13–17, not a rough impression the way the recruiting board shows a candidate's
 strengths. A member's own stats show with what their accessories add.
+
+The shop shows a piece's stats too, before the player buys it. A piece isn't rolled until
+it's bought, so Buy shows the bands its kind and class roll from: a weapon's damage band
+or an armour piece's defence band, and its durability band. An accessory shows the stat
+it raises and by how much, and a potion the band it heals or raises by. Sell shows the
+piece's own numbers.
 ```
 
-**Why:** Answered 2026-12-03: "A gera pieces stats only show when picking the item." That
-narrows "see a piece's stats" to the picker. The Dorms is built this way: a member's
-slots show a piece's name, class and condition, and the picker a slot opens shows each
-piece's range or raise and what the change does to the member's figures. A member's
-stats showing with their accessories' raise is a default the build chose, not yet the
-user's word. The picker showing a piece's exact numbers rather than a rough impression
-is the user's answer of 2026-12-06: "Stay exact." That answers the original's last open
-question, which "A question on what each armour type adds" replaces.
+**Why:** Answered 2026-12-03, on the Dorms: "A gera pieces stats only show when picking
+the item." That narrows the Dorms' "see a piece's stats" to the picker. The Dorms is
+built this way: a member's slots show a piece's name, class and condition, and the picker
+a slot opens shows each piece's range or raise and what the change does to the member's
+figures. A member's stats showing with their accessories' raise is a default the build
+chose, not yet the user's word. The picker showing a piece's exact numbers rather than a
+rough impression is the user's answer of 2026-12-06: "Stay exact." That answers the
+original's last open question, which "A question on what each armour type adds"
+replaces. The shop showing a piece's stats before it's bought, and its own numbers when
+it's sold, is settled 2026-12-08 with the shop's redesign, and the game is built this way.
 
 ## Change: Questions on shields and potions
 
@@ -649,8 +678,8 @@ piece's range rolled inside it, and Durability 60–120 at every class. The F-cl
 bands are 1–6 for Rags and for Robes, 3–10 for Leather armour, 2–8 for Boots, 5–16 for
 Chainmail, 6–18 for Platemail, 4–12 for the Shield and 5–16 for the Tower shield; Boots
 add defence like any other type. The entry it replaces, on whether the Dorms show a
-piece's exact numbers or a rough impression, is answered in "A piece's stats show only
-when picking it". The pending changes to this list above are unchanged.
+piece's exact numbers or a rough impression, is answered in "A piece's stats show in the
+picker and in the shop". The pending changes to this list above are unchanged.
 
 ## Change: A span is counted in whole figures, ends included
 
