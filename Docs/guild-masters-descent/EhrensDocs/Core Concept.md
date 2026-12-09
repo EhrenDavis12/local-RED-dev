@@ -651,3 +651,317 @@ the second currency" and "Recruiting costs soul gems from C rank up", and none o
 settles them. The gold a recruit costs has never been in any doc, and the new gem figures
 sit on top of a gold figure that doesn't exist. The pending changes to this list above are
 unchanged; these go after the entries they add.
+
+## Change: A mission's hidden power decides it, against the team sent
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Missions`, the paragraph beginning "Missions have a stated rank"
+
+**Now says:**
+
+```
+Missions have a stated rank, using the same F–SSS ladder as guild rank — a mission marked
+C is one a C-rank guild is expected to handle. The mission board only offers missions at
+or below the guild's own grade; a guild cannot reach for a mission ranked above itself. A
+milestone quest is the exception: it's deliberately above the guild's grade, and the board
+shows it anyway because it's a test rather than a job. There's backend variance on top of
+that, though: a mission can turn out easier or harder than its stated rank suggests.
+That's deliberate, to give the player a sense of mystery.
+```
+
+**Proposed:**
+
+```
+Missions have a stated rank, using the same F–SSS ladder as guild rank — a mission marked
+C is one a C-rank guild is expected to handle. The mission board only offers missions at
+or below the guild's own grade; a guild cannot reach for a mission ranked above itself. A
+milestone quest is the exception: it's deliberately above the guild's grade, and the board
+shows it anyway because it's a test rather than a job. There's backend variance on top of
+that, though: a mission can turn out easier or harder than its stated rank suggests.
+That's deliberate, to give the player a sense of mystery.
+
+That variance is a hidden power, counted in the same stat points a dungeon floor's power
+is counted in — the Dungeon doc covers them. The stated rank sets roughly where a
+mission's power sits, and the hidden figure sits above or below what the rank suggests, so
+the rank stays the only thing the player reads and the mystery is how far off it the
+mission really is.
+
+The team sent is measured against that power. A team's power is every member's five base
+stats added up, plus what their gear is worth, a piece being worth the middle of its
+rolled range — specialists counted the same as divers. A team at or above the mission's
+hidden power succeeds; a team below it fails. The team's power is read as the mission is
+sent and the outcome is fixed there, so nothing afterwards can change it: taking a
+member's gear off while they're away, saving and loading, and how often the game is opened
+while the mission runs all leave a mission already out exactly as it was sent.
+```
+
+**Why:** The user, 2026-12-09, on the hidden power: "the missions should have a hidden
+dificulty power. if the team that is selected is under the power level then it fails, if
+it is over then it succeeds"; on what counts toward a team's power: "stats plus their
+gear"; and "half the dungeon is fine, equal power succeeds." His word is the hidden power,
+the check, what a team's power counts, and that meeting the bar is enough.
+
+The hidden power is read as the original's own backend variance given a unit, not a
+second mechanism beside it — "There's backend variance on top of that, though: a mission
+can turn out easier or harder than its stated rank suggests" (`Core Concept.md:78-80`).
+That keeps the stated rank as the player's only signal, which is what makes a blind check
+fair rather than arbitrary; two hidden figures would need the doc to say how they
+combined.
+
+Measuring a team in stat points with gear at the middle of its rolled range is the
+measure the Dungeon doc already uses for an enemy: "An enemy's cost is its stat points
+plus what its gear is worth, a piece being worth the middle of its rolled range"
+(`The Dungeon.md:141-142`). So a team's power and an enemy's cost are the same kind of
+figure measured the same way. A team's power can land on a half, since an even range has
+a half in its middle — the same as an enemy's cost, and harmless to a comparison.
+
+What this supersedes is a pending note, not the original. The superseded paragraph, from
+"Missions are in the first version, as F-rank jobs that pay gold"
+(`EhrensDocs/Core Concept.md:122-126`): "For now how a mission goes is decided the moment
+it's sent. When a mission appears on the board it is secretly easier, as stated, or
+harder than its rank, and that sets its chance of failing; who is sent — their stats,
+type, gear or how many — counts for nothing. Because the outcome is fixed at sending,
+saving and loading, or how often the game is opened while it runs, can't change it." The
+whole paragraph is replaced: the team decides it, and the variance is a threshold rather
+than a chance of failing.
+
+The save-proofing that paragraph claimed still holds, for a different reason, with one
+condition. It came from the outcome being fixed at sending and reading nothing; it now
+comes from the team's power being read at sending and the result being kept rather than
+worked out again when the mission comes home. Worked out on return it would not hold,
+because gear can be put on and taken off while a member is away
+(`EhrensDocs/Equipment.md:405-409`).
+
+That pending note's "For now a mission needs exactly its stated number of members, no
+more and no fewer" is unchanged, and it is what stops a player clearing the bar by
+sending bodies. As an observation rather than a rule: with an exact count a mission's bar
+is passed by levels and gear rather than by numbers, so the original's own "How many
+members a mission needs varies by the mission — some want one, some want several"
+(`Core Concept.md:83-84`) sets how hard a mission is as much as its rank does, and a
+mission wanting one member is gated on that one member being good enough. The pending
+question "Does a mission need exactly its stated number of members, or at least that
+many?" carries more weight than it did and is left as it is.
+
+Answered in part: the pending list "Questions on missions' defaults" asks "What decides
+whether a mission succeeds or fails — do the members' stats, types, gear or number count
+— and what does the backend variance move?" (`EhrensDocs/Core Concept.md:175-176`). His
+answers settle it — stats and gear count, the number is fixed by the mission, and the
+variance is the power itself. That entry sits in a note still under review, so it is left
+as it is rather than rewritten.
+
+Every mission is rank F in the first version (`EhrensDocs/Core Concept.md:111-112`), so
+the original's death rule for a member sent below the mission's rank
+(`Core Concept.md:91-94`) still has nothing to bite on.
+
+The pending Equipment note's reason for letting gear change while a member is away is now
+false and is corrected by its own note, "A mission reads gear once, as it's sent".
+
+Whether the player sees anything of the hidden power before sending is proposed as a
+question in "A question on what the player sees of a mission's power". Nothing of this is
+built.
+
+## Change: A mission pays experience, and the notice says what it paid and found
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Missions`, the paragraph beginning "Missions pay, and they also collect
+items and materials"
+
+**Now says:**
+
+```
+Missions pay, and they also collect items and materials the guild can sell; some mission
+rewards can themselves be items. A mission can also bring back gear — a weapon or a piece
+of armour.
+```
+
+**Proposed:**
+
+```
+Missions pay, and they also collect items and materials the guild can sell; some mission
+rewards can themselves be items. A mission can also bring back gear — a weapon or a piece
+of armour.
+
+A mission that succeeds pays experience as well. It pays as if its hidden power were that
+many stat points of enemies at the mission's rank, and then half of that — so at F rank,
+where an enemy at its full baseline cost is 30 points and an F kill is worth 1 experience,
+a mission pays 1 experience for every 60 points of its hidden power. That figure is split
+equally between every member sent, specialists counted the same as divers, and nobody is
+left out of the split since nobody dies on a mission. A mission that's sent and fails pays
+no experience at all.
+
+A mission played as a battle pays for its kills besides, the way any combat does, and a
+played mission that's won pays both — the mission's own figure for winning it, and the
+kills on top. A played mission that's lost pays only what it killed, and one left by
+retreating pays neither. The mission's figure goes to everyone sent, since it's paid for
+succeeding; the kills go to whoever is still standing when the battle ends, since they're
+paid for killing.
+
+The next time the hall is shown after a sent mission ends, a notice says how it went. A
+mission that succeeded reports the gold and the experience it paid, and, when it found a
+dungeon, that the dungeon is there and a claim mission for it is waiting on the board. A
+mission that failed reports who came home injured, and has no gold and no experience to
+report. The notice is for a mission that was sent: a mission played as a battle is
+reported by its own battle result instead, which is where the player sees how that one
+went.
+```
+
+**Why:** The user, 2026-12-09: "experiance should be give when running missions. not as
+much as can be earned in a dungon"; "half the dungeon is fine, equal power succeeds";
+"failed missions pay no experience"; "a won played mission pays both"; and "the notice
+should say both." All five are his word.
+
+The construction is the proposal, not his word. What he approved is the ratio; turning a
+power figure into an experience figure is this note's doing, and it reuses the docs' own
+rate rather than inventing a second ladder: a kill pays its rank's value scaled by what
+the enemy cost (`Guild Members.md:161-163`), an F enemy's full baseline cost is 30 points
+(`The Dungeon.md:110-111`) and an F kill is worth 1 (`Guild Members.md:148`), so 30 points
+of F enemies pay 1 experience. If he wants a different construction the figure moves and
+the ratio stays.
+
+Why the rate transfers at all: a team's power and an enemy's cost are the same kind of
+figure, both stat points plus gear at the middle of its range (`The Dungeon.md:141-142`),
+so a mission's hidden power reads as that many points of enemies.
+
+The four payment cases are stated once, in the third paragraph, and nowhere else: sent
+and succeeded pays the halved figure; sent and failed pays nothing; played and won pays
+the halved figure and its kills; played and lost pays its kills only, and a retreat pays
+neither — the kills by combat's own rule, "Kills pay experience as in any combat, to the
+members still standing when it ends; a retreat pays none" (`EhrensDocs/Core
+Concept.md:286-287`).
+
+One line of consequence, stated and not weighed: a played mission that's won is therefore
+the better-paying route, since it collects both, which gives the player a reason to fight
+a mission rather than send it beyond the gold.
+
+A worked F-rank example he can check. The Battle Test fixture is fully set out: its six
+F-rank level-1 members are 180 base stat points between them (`Battle Test.md:13`), and
+their gear at the middle of each rolled range (`Battle Test.md:45-57`) adds 108 — axe 11
+and tanned hide 5, war hammer 13 and full armour 13, two-handed sword 9.5 and light armour
+13, knife 5.5 and hooded armour 4, staff 8 and robe 3, bow 16.5 and leather 6.5. So that
+team's power is 288. Those tables include the one help bonus the fixture's formation
+gives (`Battle Test.md:36-38`); help is a battle thing, so a member counts 30 before it. A
+mission whose hidden power is 288 is one they exactly meet, and it pays 288 ÷ 30 = 9.6 as
+kills, halved to 4.8 — 0.8 each across six. A level costs about 1.33 at F and crossing to
+E takes 20 (`Guild Members.md:209-211`, `Battle Test.md:120-122`), so about 25 such
+missions carry one of them to the E-rank threshold. A full clear of the hand-set 14-floor
+F dungeon pays 73 experience, 12.17 each (`Battle Test.md:86-87`) — about 15 of those
+missions.
+
+Worked up the ladder. Per point of power the rate is 1 per 60 at F and 1 per 40 at every
+rank above, because his kill ladder is 1, 3, 6, 12 (`Guild Members.md:148-156`) while
+baseline cost doubles from 30 (`The Dungeon.md:110-120`) — F's 1 is below half of E's 3,
+so F pays two-thirds the per-point rate of the ranks above it. That wrinkle is already in
+the docs, not made by the halving: `EhrensDocs/Platform.md:98-101` records it as "a
+thirtieth of a point at F, a twentieth from E up". Against a rank's cost the mission
+shrinks as the ladder climbs: a mission whose power matched a dungeon's first floor pays
+1.67 at F against 20 to cross F (`The Dungeon.md:84-85`), and 10 at D against 500 to cross
+D (`The Dungeon.md:88`, `Guild Members.md:212`) — 8 per cent of a rank down to 2. That is
+the steepening `Guild Members.md:220-221` already intends, and the mission intent at
+`Core Concept.md:100-101`.
+
+A figure for him to check, on the two routes paying from unrelated sources. The halved
+figure is reckoned from the mission's hidden power, but a played mission's monsters are
+not built from that power — "A mission isn't a floor, so its monsters aren't built from a
+floor's power: each has its type's starting stats", and it fields "one fewer than the
+members it needs (never fewer than one) if it turned out easier, the same number if it's
+as stated, one more if it turned out harder" (`EhrensDocs/Core Concept.md:274-281`).
+Worked through, the two agree in direction: a mission that turned out harder has a power
+above its rank, so a bigger figure, and fields one more monster, so more kills. They also
+come out close in size at F, out of his own figures — a level-1 F member is 30 base stat
+points and the Battle Test pieces put a member's gear between 9.5 and 26, 18 on average,
+so a geared fresh F member is about 48 points; a mission pitched near what such a team can
+field pays about 48 ÷ 60 = 0.8 a member for sending, while its monsters pay a full F kill
+each, about 1 a member. So playing and winning pays a member roughly twice what sending
+pays, a little more when the mission turns out harder, and because both halves scale with
+the number sent that ratio holds at any party size: for the six-member fixture, 4.8 for
+sending against 4.8 plus 5 to 7 kills for playing and winning. Above F it cannot be
+checked: reckoning the sent half needs what a team at a rank is worth in stat points, and
+no doc says — the original gives only "the rank or tier sets their magnitude — so a
+C-rank hire starts higher across the board than an F-rank one" (`Guild
+Members.md:131-133`). The kill half is known at every rank. So the two routes can only be
+compared at F today, and that gap is older than these decisions.
+
+One asymmetry he should see: the mission's figure goes to everyone sent while the kills
+go to whoever is still standing, and a played mission does drop members out — "a member
+brought to no health drops out of the fight" (`EhrensDocs/Core Concept.md:294-295`). So a
+won played mission pays a member who dropped out the mission figure and no share of the
+kills.
+
+A figure for the save, to check rather than a rule. At F the half stays exact in the
+save's units: a sixtieth of a point is 360,360 of the 21,621,600 parts to the point, and
+360,360 divides by every party size from 1 to 15 (`EhrensDocs/Platform.md:98-101`). From
+E up it does not — half a twentieth is a fortieth, 540,540 parts, which 8 doesn't divide —
+so an E-rank mission of odd power split eight ways wouldn't come out whole, against that
+doc's "a combat's share is never rounded". Every mission is F in the first version so
+nothing bites yet; if the half stands above F, the parts to the point would have to
+double.
+
+The notice is folded into this note rather than standing alone, because it is how the
+player learns what this note adds. The original's `## Missions` never mentions a notice;
+the sentence superseded is in "Missions are in the first version, as F-rank jobs that pay
+gold" (`EhrensDocs/Core Concept.md:140-141`): "The next time the hall is shown after a
+sent mission ends, a notice says how it went: the gold it paid, or who came home
+injured." The timing is unchanged; what it reports grows by the experience and the find.
+
+The notice's outcome-by-outcome shape is kept rather than a list with blanks: a mission
+that fails pays nothing (`EhrensDocs/Core Concept.md:129`) and pays no experience, so a
+failed mission has no gold and no experience to report. The find is reported on a success
+because the chance is rolled on a success for now, and `EhrensDocs/Open Questions.md`
+question 26 is still unanswered, so that clause widens with his answer there.
+
+The notice is scoped to a sent mission, because a played one has no hall notice: "The
+battle's result says how it went, so the hall's notice adds nothing." (`EhrensDocs/Core
+Concept.md:296`). For a played mission the battle's own result reports the outcome, the
+gold and its kills' experience.
+
+A gap one of the new questions decides, flagged and not resolved: whether a mission
+played as a battle rolls the 1 in 100 is asked and unanswered. If a played mission does
+roll it, a find would have no hall notice to appear in and would need surfacing on the
+battle result, since nothing else would tell the player. That falls to his answer on that
+question; it is not settled here.
+
+The other clauses it supersedes, in that same pending note: "A mission that's sent gives
+no experience, and it doesn't touch health or wear gear." (`:133-134`) — only the
+experience half is reversed, health and gear stand; and "For now a mission that succeeds
+pays gold and nothing else" (`:128-129`), which now reads as gold and experience. That
+note's "A mission that fails pays nothing" (`:129`) now covers experience as well as gold,
+which is why the failure rule is stated once rather than twice.
+
+Who shares it: the original splits a combat's experience "equally between all party
+members, counting specialists" (`Guild Members.md:158-159`), and the pending "Who shares a
+combat's experience, for now" narrows that to the members still alive
+(`EhrensDocs/Guild Members.md:42-47`) — which doesn't reach a sent mission, where nobody
+dies (`EhrensDocs/Core Concept.md:132-133`), so everyone sent shares.
+
+Nothing of this is built.
+
+## Change: A question on what the player sees of a mission's power
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries the pending
+changes above add
+
+**Now says:**
+
+```
+- What changes at each rank from F to SSS?
+```
+
+**Proposed:**
+
+```
+- What changes at each rank from F to SSS?
+- Does the player see anything of a mission's hidden power before sending, or is the
+  stated rank the only signal?
+```
+
+**Why:** This is the one reading the notes above go ahead with that isn't his word. His
+word is the hidden power and the check, that a team's power is stats plus gear, that
+meeting the bar is enough, the half, that a failed mission pays nothing, that a won played
+mission pays both, and that the notice says both. The pending "Questions on missions'
+defaults" entry asking what decides a mission's outcome is answered by his answers and is
+left as it is, since it sits in a note still under review. The pending changes to this
+list above are unchanged; this goes after the entries they add.

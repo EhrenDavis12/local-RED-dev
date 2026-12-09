@@ -572,3 +572,53 @@ rolled range"
 **Why:** The Dorms is the Barracks, in Core Concept's change "The Dorms is the Barracks".
 The question itself is untouched and still open — only the room's name changes. The
 pending changes to this list are unchanged.
+
+## Change: A mission reads gear once, as it's sent
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Assignment`, the paragraph beginning "Nothing stops the player giving a
+member gear" (and the paragraph the pending change "A member's gear can't change during a
+dive, for now" adds after it)
+
+**Now says:**
+
+```
+Nothing stops the player giving a member gear of a higher class than the member's own
+rank — a C-class piece on an F-rank diver is allowed.
+```
+
+**Proposed:**
+
+```
+Nothing stops the player giving a member gear of a higher class than the member's own
+rank — a C-class piece on an F-rank diver is allowed.
+
+For now a member's gear — weapon, armour and shield — can't be put on or taken off from
+the moment the party goes into a dive until that dive ends, even while the player has
+stepped back out to the guild hall. A member away on a mission can still have their gear
+put on and taken off: a mission does read gear, but only once, as it's sent, and the
+outcome is fixed at that moment — so a piece taken off a member already out changes
+nothing about the mission they're on.
+```
+
+**Why:** Lead with this: the rule is unchanged and only its reason changes, because he
+already has the conclusion — a member away on a mission can still have their gear put on
+and taken off.
+
+His word on what counts toward a team's power, "stats plus their gear". That makes a
+mission read gear, which the pending note's stated reason denies. The sentence replaced,
+from `EhrensDocs/Equipment.md:407-409`: "A member away on a mission can still have their
+gear put on and taken off, since a mission's outcome is fixed when it's sent and never
+reads gear."
+
+The corrected reason: a mission reads gear once, as it's sent, and the outcome is fixed
+there, so a change afterwards reaches nothing. It is the same reading that keeps saving
+and loading unable to change a mission, in Core Concept's change "A mission's hidden power
+decides it, against the team sent".
+
+Gear being locked for a dive, the rest of that pending paragraph, is untouched, and so is
+the original paragraph it hangs off. The pending change "Gear is assigned in the
+Barracks" anchors on this section's first paragraph and is unchanged.
+
+Nothing of this is built.

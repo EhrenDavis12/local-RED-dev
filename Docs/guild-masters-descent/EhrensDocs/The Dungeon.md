@@ -1131,3 +1131,296 @@ one enemy in ten, past E rank", and neither is the user's word: his word is one 
 ten, in a dungeon past E rank. One gem a drop would be the only dungeon figure in this doc
 that scales with neither rank nor depth. The pending changes to this list above are
 unchanged; these go after the entries they add.
+
+## Change: A found dungeon brings a claim mission, on both routes
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Finding Dungeons`, the paragraph beginning "There is a small chance of
+finding a dungeon on an ordinary mission"
+
+**Now says:**
+
+```
+There is a small chance of finding a dungeon on an ordinary mission, and a dungeon found
+that way is claimed outright — finding and claiming are one event on this route.
+```
+
+**Proposed:**
+
+```
+There is a 1 in 100 chance of finding a dungeon on an ordinary mission, and the dungeon
+found is of the mission's own rank or below. Finding it isn't claiming it: a claim mission
+for that dungeon appears on the board, and the guild has to play that mission before the
+dungeon joins the dungeon board. So finding and claiming are two events on this route as
+well, and both routes meet at the same claim step. For now the chance is rolled on a
+mission that succeeds, so a mission that fails finds nothing.
+```
+
+**Why:** His words on the 1 in 100, the dungeon being of the mission's rank or below, the
+claim mission appearing, and the player having to play it. The figure, the rank cap, the
+claim mission and its having to be played are his word.
+
+"Claimed outright" is reversed by his word. The clause replaced: "a dungeon found that way
+is claimed outright — finding and claiming are one event on this route" — and the routes
+now converge: the rank-up route already has a reveal and then a claim mission (`The
+Dungeon.md:41-44`), and the ordinary-mission route now does the same, so the doc has one
+claim step rather than two different endings.
+
+Rolling it only on a success is not his word; it is this note's reading, and
+`EhrensDocs/Open Questions.md` question 26, "Can an ordinary mission find a dungeon only
+when it succeeds, or on a failed mission too?", is still unanswered. His 1 in 100 gives
+that question a figure without settling it, and the figure attaches to whichever way he
+settles it.
+
+The mission's rank cap sits inside the guild's own: the board only offers missions at or
+below the guild's grade (`Core Concept.md:76-77`), and the original already holds finding
+to dungeons at or below the guild's rank (`The Dungeon.md:34-36`), so nothing bends. A
+milestone quest is deliberately above the guild's grade (`Core Concept.md:77-78`) but is a
+test rather than routine work (`Core Concept.md:22-23`), so it isn't an ordinary mission
+and doesn't reach past the guild's cap.
+
+Every mission is rank F in the first version (`EhrensDocs/Core Concept.md:111-112`), so
+"the mission's rank or below" finds only F dungeons there — a fact about the first
+version, not a problem.
+
+A pending clause it disturbs: "Missions are in the first version, as F-rank jobs that pay
+gold" says "For now a mission that succeeds pays gold and nothing else — no items, no
+materials, no gear, and it never finds a dungeon." (`EhrensDocs/Core Concept.md:128-129`).
+The find now has a figure, so that clause no longer states the design; whether the first
+version carries the find is a separate matter and isn't settled here.
+
+How the player is told a dungeon was found is stated in Core Concept's change "A mission
+pays experience, and the notice says what it paid and found" — the notice names the
+dungeon and the claim mission waiting for it.
+
+Nothing of this is built.
+
+## Change: A claim mission stays on the board until it's won
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Finding Dungeons`, the paragraph beginning "Ranking up reveals that a
+dungeon is there"
+
+**Now says:**
+
+```
+Ranking up reveals that a dungeon is there, and nothing more about it: the guild knows it
+exists and no more than that. A claim mission then appears on the board, and it requires a
+big group to go and take it. A claim mission can fail, and it stays on the board — the
+dungeon isn't lost, so the guild can try again.
+```
+
+**Proposed:**
+
+```
+Ranking up reveals that a dungeon is there, and nothing more about it: the guild knows it
+exists and no more than that. A claim mission then appears on the board, and it requires a
+big group to go and take it. A claim mission can fail, and it stays on the board — the
+dungeon isn't lost, so the guild can try again.
+
+A claim mission is played rather than sent, and it is the one exception to a played
+mission leaving the board when its battle starts: a claim mission lost stays where it is
+and can be played again as often as the guild needs. Nothing takes it off the board but
+winning it — a restock leaves it alone, the way a restock leaves a mission that is already
+out alone — so a claim mission waits as long as the dungeon does.
+```
+
+**Why:** His word that the player will need to play that mission to add the dungeon. A
+claim mission is played.
+
+The contradiction, with both sides quoted. The original: "A claim mission can fail, and it
+stays on the board — the dungeon isn't lost, so the guild can try again" (`The
+Dungeon.md:43-44`). The pending "A mission can be played as a battle, for now": "The
+mission leaves the board the moment the battle starts, so for now a played mission can't
+be played again, won or lost." (`EhrensDocs/Core Concept.md:269-270`). A claim mission
+that must be played would vanish on a loss and take the dungeon with it — exactly what the
+original forbids.
+
+The tiebreak, cited: `Docs/guild-masters-descent/queue/focus.md:39-41` records his rule,
+"if there is a contradiction, the main documents win we need to convert any changes that
+those main documents decided over what we had in the EhrenDocs." So the original wins and
+the claim mission is the exception; the pending rule stands for every other played
+mission.
+
+A second collision the same tiebreak settles: that pending note also has the board's
+restock "replaces every mission still on it" and "A restock never touches a mission that's
+already out." (`EhrensDocs/Core Concept.md:113-115`). A restock would sweep a waiting claim
+mission off the board and lose the dungeon, which the original forbids too, so a claim
+mission is exempt on the same ground — and it reads like a mission already out rather than
+an offer on the board.
+
+On slots: the original already says anything the guild sends people out on takes one of
+the mission slots, a claim mission included (`Core Concept.md:82-84`), which covers it
+while the group is out, not while it waits. Whether it holds a slot while waiting is
+proposed as a question.
+
+Answered in part: `EhrensDocs/Open Questions.md` question 25 asks how big a "big group" is
+and whether a claim mission is a timed mission or a battle the group plays. His word
+settles the second half — it is played — and the "big group" half is still open, so that
+question is narrowed rather than repeated here.
+
+Nothing of this is built.
+
+## Change: Questions on finding a dungeon and claiming it
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries the pending
+changes above add
+
+**Now says:**
+
+```
+- How far can a training mission level a member?
+```
+
+**Proposed:**
+
+```
+- How far can a training mission level a member?
+- Is the 1 in 100 chance of finding a dungeon rolled on every mission sent, only on one
+  that succeeds, or on a mission played as a battle too?
+- Does a claim mission have a hidden power of its own, the way other missions do, or does
+  its battle decide it on its own?
+- Can a second dungeon be found while a claim mission is still waiting on the board?
+- Does a claim mission take one of the guild's mission slots while it's only waiting on
+  the board, or only while the group is out on it?
+```
+
+**Why:** The two notes above go ahead with a reading on each of these and none is his
+word; his word is the 1 in 100, the dungeon being of the mission's rank or below, and the
+claim mission having to be played. Rolling on a success is the pending reading and
+question 26 in `EhrensDocs/Open Questions.md` is still open. How big a "big group" is, is
+already asked there and isn't repeated. The existing entries, and the pending changes to
+this list above, are unchanged; these go after the entries they add.
+
+## Change: Clearing a dungeon pays what ten kills at its rank pay
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## The Dungeon`, the list after the paragraph beginning "Dungeon diving yields
+materials or items", its bullet beginning "A weapon or a piece of armour drops" (a new
+bullet after it)
+
+**Now says:**
+
+```
+- A weapon or a piece of armour drops on the last fighting floor before each rest area,
+  and on the dungeon's last floor.
+```
+
+**Proposed:**
+
+```
+- A weapon or a piece of armour drops on the last fighting floor before each rest area,
+  and on the dungeon's last floor.
+- Clearing a whole dungeon pays experience once, on top of what its floors paid: what ten
+  kills at the dungeon's own rank are worth, which the Guild Members doc's ladder puts at
+  10 at F, 30 at E, 60 at D, 120 at C, 240 at B, 480 at A, 960 at S, 1,920 at SS and
+  3,840 at SSS. It's split equally between the party, the members still alive taking the
+  shares, and it pays again every time the dungeon is cleared. It's paid the moment that
+  floor is cleared, not held back until the dive ends, so turning back afterwards never
+  loses it. For now the floor that counts is the dungeon's deepest fighting floor — the
+  deepest floor a gear piece drops on — whether that floor is the dungeon's last or a
+  rest area sits below it.
+```
+
+**Why:** His words on the 10 at F scaling with rank; on completing meaning clearing the
+whole dungeon, paid once for going all the way down rather than per floor or per
+rest-area stretch; and "the bonus splits among the party, pays every clear." So the 10 at
+F, the scaling, completion meaning the whole dungeon, the split and paying every clear are
+all his word.
+
+Paying as the floor is cleared is his word too, 2026-12-09: "paid when the floor is
+cleared." It follows experience being paid at the end of a combat (`Guild Members.md:158`)
+rather than carried home the way gold and loot are, which stay the party's until the dive
+ends and can still be lost (`EhrensDocs/Platform.md:47-49`) — the two differ whenever a
+party turns back after the bottom floor.
+
+Both of those last two run with the docs' existing grain rather than being choices.
+Splitting is how every other experience payment works: the original has a combat's total
+"added up at the end of a combat and divided equally between all party members, counting
+specialists" (`Guild Members.md:158-159`), narrowed to the living by the pending "Who
+shares a combat's experience, for now". Paying every clear is how a floor's own yields
+already behave on a later dive: the pending "How a floor's gold count is drawn, for now"
+and "For now a dive drops ore, herb and healing potions, and gear on set floors" both have
+a floor cleared again draw its gold and its loot again.
+
+Whose share is the one part of the split not his word, and an existing rule settles it
+rather than a question: the shares go to the members still alive when the floor is cleared
+(`EhrensDocs/Guild Members.md:42-47`). A whole-party wipe therefore pays nothing, and that
+needs no statement of its own — a floor isn't cleared by a party that died on it.
+
+The ladder is the proposal, not his word. It is scaled on the only experience ladder in
+the docs, the kill values at `Guild Members.md:146-156`, so the rule states as "what ten
+kills at its rank pay" and no second ladder is invented — the same principle the mission
+figure follows. Plain doubling from 10 would not match the kill ladder's own first step, 1
+to 3, so it would need a ladder of its own.
+
+The wrinkle, handled rather than assumed past. The deepest floor is not always fightable:
+every 5th floor is a rest area (`The Dungeon.md:70-71`), rest areas hold no battles and no
+power (`:100`), and an F dungeon's depth is 5 to 15 floors (`:50`) — 5, 10 and 15 are all
+multiples of 5, so an F dungeon ending on a rest area is ordinary rather than a corner
+case. The pending "How a dive finds a weapon or armour piece, for now" already needs this
+and reads the dungeon's last floor as its last fighting floor: "A rest area is never
+fought, so it drops nothing, even as the dungeon's last floor: the starting dungeon, ten
+floors with rest areas on 5 and 10, drops a piece on floors 4 and 9." Completion takes the
+same reading, which is why the bullet names the deepest floor a gear piece drops on —
+floor 9 in the starting dungeon, with nothing left to earn on the rest area below it. That
+trigger is the proposal, not his word.
+
+The unanswered question it attaches to, left alone. The original's `## Open Questions`
+asks what happens when the bottom floor of a dungeon deeper than its last rest area is
+cleared, and `EhrensDocs/Open Questions.md` question 27 asks the same with options. Both
+stay exactly as they are. The bonus is earned as the deepest fighting floor is cleared, so
+it lands before whatever he settles there — the dive ending, the party going home as at a
+rest area, or a boss floor — and the figure attaches to whichever way he answers.
+
+The consequence of paying every clear, stated plainly and then sized, because he answered
+before any caution about it existed. Paying every clear makes the bonus repeatable: a
+party can run the same dungeon again for it. Then the size. The starting dungeon is ten
+floors with rest areas on 5 and 10, so eight fighting floors — 1 to 4 and 6 to 9 — and its
+power runs from 100 on floor 1 to 300 on floor 9, climbing evenly across those eight (the
+pending "How a floor's power becomes its enemies, for now", with the original's "The power
+triples from a dungeon's first fighting floor to its deepest, climbing evenly across
+them", `The Dungeon.md:97-99`). Evenly across eight floors the steps are 200 ÷ 7, about
+28.6, giving 100, 128.6, 157.1, 185.7, 214.3, 242.9, 271.4 and 300 — 1,600 points in all,
+eight floors averaging 200. A battle's experience is set by the power it was given
+(`Guild Members.md:161-166`) at 30 F-rank points to the experience point (`The
+Dungeon.md:110-111`, `Guild Members.md:148`), so a full clear of the starting dungeon
+already pays about 53 experience in kills. The 10 is a little under a fifth of that — a
+topper on the run, not a way round doing the run. Against the one worked dungeon in the
+docs it is smaller still: the hand-set 14-floor F dungeon pays 73 for a full clear
+(`Battle Test.md:86-87`), where 10 is about a seventh. In what it actually shortens: a
+party of six takes about 8.9 each from the starting dungeon's kills and 1.67 each from the
+bonus, so crossing F rank at 20 experience (`Guild Members.md:210`) moves from roughly two
+and a quarter clears to roughly one and nine-tenths. A clear is expensive to repeat
+besides — the entry fee is paid again, 2 gold a member in an F dungeon (`The
+Dungeon.md:186-187`), and death in the dungeon is permanent (`:64-65`).
+
+Where repeating pays best, as the one sharp edge of "every clear": the bonus is flat while
+depth is not. An F dungeon of 5 floors has four fighting floors, about 800 points and so
+about 27 experience, where 10 adds better than a third; one of 15 floors has twelve
+fighting floors, about 2,400 points and about 80 experience, where 10 adds an eighth. So
+the shallowest dungeon of a rank is the one worth running again for it.
+
+Correct the scale of the one figure that looks alarming alone, rather than leaving it to
+mislead: 10 experience is half of the 20 it takes to cross F rank, which to a lone diver is
+about seven and a half levels at about 1.33 experience a level (`Guild
+Members.md:222-226`). But the dive it comes attached to already pays a lone diver about
+53, so a solo clear is enormous with or without the bonus, and what bites there is the
+level cap — a member stops gaining levels at the threshold until the promotion is paid for
+(`Guild Members.md:201-203`), so the overshoot is wasted either way. The bonus is the
+smaller part of that, not the cause of it.
+
+Up the ladder it shrinks against the climb — 10 of 20 at F, 30 of 100 at E, 60 of 500 at
+D, down to 1,920 of 1,562,500 at SS (`Guild Members.md:209-218`) — because the kill ladder
+doubles while a rank's cost multiplies by five, the steepening `Guild Members.md:220-221`
+already intends.
+
+His 10 stands, paying every clear stands, and nothing here caps it, cools it down or
+diminishes it on a repeat.
+
+Nothing of this is built.

@@ -127,7 +127,10 @@ The dungeon board, finding and entering dungeons, and training missions.
   questions on missions' defaults, a member on a dive can't be dismissed for now, and a
   question on dismissing a member on a dive, a mission can be played as a battle for
   now (its monsters not built from a floor's power), questions on played missions, a guild with no members and no way to hire gets
-  nothing, for now, and lost health heals at home, for now, the Dorms renamed the Barracks, soul gems as the second currency and where they come from, recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too, and questions on soul gems).
+  nothing, for now, and lost health heals at home, for now, the Dorms renamed the Barracks, soul gems as the second currency and where they come from, recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too, and questions on soul gems, a mission's hidden
+  power deciding it against the team sent, a mission paying experience at half a
+  dungeon's rate with a won played mission paying both and the hall's notice saying what
+  it paid and found, and a question on what the player sees of a mission's power).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
   and a dropped piece is the dungeon's rank for now, selling gear back, repair costs gold
   only for now,
@@ -136,7 +139,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   swappable shield, the shop selling healing potions and the five buffs, F rank and
   fixed, for now, a member's gear locked for a dive for
   now, a broken shield adding nothing, questions on shields and potions, and a span
-  counted in whole figures, ends included, gear assigned in the Barracks, and the question on a piece's numbers naming the Barracks).
+  counted in whole figures, ends included, gear assigned in the Barracks, and the question on a piece's numbers naming the Barracks, and a mission reading gear
+  once as it's sent).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
   recruits and promotion, who shares a combat's experience and a stand-off's for now, help
   follows the board live, an open question on sharing experience, a specialist's K from
@@ -144,7 +148,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   and what's taken staying taken for now, questions on health, experience as the bar and
   level as the number for now, questions on experience, help coming back to whole points
   once, starting stats by type, and a question on the Cook's and the Porter's starting
-  stats, and a kill paying on the enemy's cost exactly, a rank up paid for in the Barracks in gold and soul gems, and a question on the expanded rank-up costs).
+  stats, and a kill paying on the enemy's cost exactly, a rank up paid for in the Barracks in gold and soul gems, and a question on the expanded rank-up costs, and experience coming from missions and
+  from clearing a dungeon too).
 - `EhrensDocs/Individual Types.md` — proposed changes to Individual Types.md (where the
   Brute's cleaves land, the Tank's taunt, Shields Up and bonus for now, the Fighter's and
   the Rogue's ordinary strikes when the target dies, the Rogue's bonus for now, the
@@ -184,6 +189,7 @@ The dungeon board, finding and entering dungeons, and training missions.
     - Dungeon gold and fees
     - Gear finds
     - Soul gems and rank up
+    - Mission power and claiming a dungeon
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any
@@ -206,7 +212,10 @@ The dungeon board, finding and entering dungeons, and training missions.
   loot, questions on buff potions in the dive, the guild's three saved teams, questions
   on the floor power budget, questions on dungeon gold and fees, and questions on gear
   finds, soul gems dropping one enemy in ten past E rank, a soul gem taking no slots and
-  coming out the way gold does, and questions on soul gem drops).
+  coming out the way gold does, questions on soul gem drops, a found dungeon bringing a
+  claim mission on both routes, a claim mission staying on the board until it's won,
+  questions on finding a dungeon and claiming it, and clearing a dungeon paying what ten
+  kills at its rank pay).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
   open questions on the Cook).

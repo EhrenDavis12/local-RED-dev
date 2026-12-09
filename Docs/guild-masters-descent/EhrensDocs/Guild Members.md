@@ -542,3 +542,52 @@ first promotion is out of the first version.
 are a placeholder carried on from his own steps, in "A rank up is paid for in the Barracks,
 in gold and soul gems", and none of the docs settles them. The pending changes to this list
 above are unchanged; this goes after the entries they add.
+
+## Change: Experience comes from missions and from clearing a dungeon too
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `## Levels and Experience`, the line that introduces the list of what a kill is
+worth
+
+**Now says:**
+
+```
+Experience comes from kills, and what a kill is worth is set by the defeated enemy's rank:
+```
+
+**Proposed:**
+
+```
+Experience comes from kills, from missions, and from clearing a whole dungeon — what a
+mission pays is covered in the Core Concept doc, and what clearing a dungeon pays is
+covered in the Dungeon doc. What a kill is worth is set by the defeated enemy's rank:
+```
+
+**Why:** His words on missions paying experience and on a dungeon completion paying 10 at
+F scaling with rank. This line is the only place the docs say where experience comes
+from, and it says kills: a mission that's sent pays without a kill, and so does clearing a
+dungeon.
+
+One note rather than two, because the line is a single sentence enumerating where
+experience comes from — two notes anchored on it would each reproduce it differently and
+the doc would carry two rival rewrites of one sentence.
+
+Each figure stays in the doc that owns the thing it pays for — a mission's in Core
+Concept's `## Missions`, a dungeon completion's in the Dungeon doc's `## The Dungeon`,
+beside the floor's gold and its gear drops — so no figure is written twice, and the three
+sources read off one sentence here.
+
+This doc's kill ladder does double duty: the completion bonus is scaled on it, ten kills
+at the dungeon's rank, so a change to the ladder moves the completion figure with it.
+
+The pending "Who shares a combat's experience, for now" narrows a combat's share to the
+members still alive. The completion bonus follows that rule and a sent mission does not,
+since nobody dies on a mission; both are stated where their figures are.
+
+The pending "A kill pays on the enemy's cost, exactly" and "Experience is the bar, level
+is the number" are unchanged. A mission's figure and a completion bonus fill the same
+single bar toward the same threshold, and neither is checked or spent on its own
+(`EhrensDocs/Guild Members.md:305-315`).
+
+Nothing of this is built.

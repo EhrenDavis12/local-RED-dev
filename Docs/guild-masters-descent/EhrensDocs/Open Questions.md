@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Nothing in "Soul gems and rank up" is built, so its questions say "the proposal is" instead.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Nothing in "Soul gems and rank up" or "Mission power and claiming a dungeon" is built, so those questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -135,14 +135,14 @@ is built yet; the build waits on these.
 
 ### Finding dungeons
 
-The docs say dungeons are found through the mission board — a small chance on an
-ordinary mission (claimed outright), and a rank-up reveals one with a claim mission that
-"requires a big group" and stays on the board if it fails; only dungeons at or below the
-guild's rank. Not built yet; waits on these and on guild rank.
+The docs say dungeons are found through the mission board — a 1 in 100 chance on an
+ordinary mission, of a dungeon at the mission's rank or below, and a rank-up reveals one
+too; either way a claim mission appears that "requires a big group", has to be played, and
+stays on the board if it's lost; only dungeons at or below the guild's rank. Not built
+yet; waits on these and on guild rank.
 
-25. **How big a "big group" is.** How big is a "big group" for a claim mission? And is a
-    claim mission a timed mission like the others that succeeds or fails, or a battle the
-    group plays? (Moderate to change later.)
+25. **How big a "big group" is.** How big is a "big group" for a claim mission? (It's a
+    battle the group plays — your word, 2026-12-09.) (Moderate to change later.)
     - A: A fixed number, e.g. at least 5.
     - B: More than a normal mission allows.
     - C: Something else.
@@ -379,5 +379,54 @@ says what the proposal is rather than what the game does.
     "for now", then the crystal was among the 21 pictures removed from the game and the
     shop. Soul gems now need a picture. Bring the crystal back for them, draw something
     new, or leave them as the yellow stand-in? (Cheap to change.)
+
+    **Answer:**
+
+### Mission power and claiming a dungeon
+
+A mission has a hidden power in stat points, and the team sent is measured against it: at
+or above it the mission succeeds, below it the mission fails. A team's power is everyone's
+five base stats added up plus what their gear is worth. A mission that succeeds pays
+experience — half what the same stat points of enemies at the mission's rank would pay as
+kills — and one that fails pays none; a mission played as a battle and won pays that
+figure and its kills both. A mission has a 1 in 100 chance of finding a dungeon at its own
+rank or below, and a found dungeon brings a claim mission that has to be played to claim
+it. The hall's notice tells the player the experience a mission paid and the dungeon it
+found. Those are settled, and nothing below asks about them. None of this is built yet, so
+each question says what the proposal is rather than what the game does.
+
+57. **When the 1 in 100 is rolled.** The proposal is that it's rolled on a mission that
+    succeeds, so a failed mission finds nothing — that's question 26 above, still
+    unanswered, and the 1 in 100 attaches to whichever way you settle it. And should a
+    mission played as a battle roll it too? (Cheap to change.)
+
+    **Answer:**
+
+58. **A claim mission's hidden power.** Every other mission has a hidden power the team is
+    measured against. The proposal is that a claim mission has none: it's played, so its
+    battle decides it, and the "big group" it asks for is the only bar. Fine, or should a
+    claim mission have a hidden power as well? (Cheap to change.)
+
+    **Answer:**
+
+59. **Finding a second dungeon while a claim mission waits.** A found dungeon waits for
+    its claim mission to be played. Can another mission find a second dungeon while that
+    one is still waiting, so two claim missions sit on the board at once? (Moderate to
+    change later — it decides how many unclaimed dungeons a save holds.)
+
+    **Answer:**
+
+60. **A claim mission and the mission slots.** The docs already say anything the guild
+    sends people out on takes one of its mission slots, a claim mission included. Does a
+    claim mission take a slot while it's only waiting on the board, before the group goes
+    into its battle? The proposal is no — it takes one only while the group is out on it.
+    (Cheap to change.)
+
+    **Answer:**
+
+61. **What the player sees of the hidden power.** The proposal is that the stated rank is
+    the only signal: the player never sees the hidden figure, or how far off the rank it
+    sits, before sending. Fine, or should something hint at it — the board, a Scout, a
+    guess? (Cheap to change.)
 
     **Answer:**
