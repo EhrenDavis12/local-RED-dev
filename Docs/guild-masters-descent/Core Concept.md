@@ -154,11 +154,12 @@ potions drunk stay that way after the mission, and every potion left undrunk goe
 to the stores.
 
 For now a played mission has no timer: it ends the moment its battle does, and it never
-shows among the missions out. A loss or a retreat pays nothing, and every member sent
-comes home injured, whoever fell; a won mission injures no one. Leaving with the Retreat
-button is a retreat, and once the battle is decided it can't be undone. No one dies on a
-played mission: everyone sent is back at full health and still on the roster after it.
-The battle's result says how it went, so the hall's notice adds nothing.
+shows among the missions out. No one dies on a played mission: a member brought to no
+health drops out of the fight rather than dying, and comes home at 1 health, injured and
+still on the roster. A loss or a retreat pays nothing, and every member sent comes home
+injured; a won mission injures only those who dropped out. Leaving with the Retreat button
+is a retreat, and once the battle is decided it can't be undone. The battle's result says
+how it went, so the hall's notice adds nothing.
 
 A mission that's played pays the fight in full: its kills are worth what any kill at that
 rank is worth, and the mission's own gold is paid in full besides, with the rewards that
@@ -251,19 +252,25 @@ covered in the Equipment doc.
   hiring be dearer, since a member raised up through the ranks ends up stronger than one
   hired at that rank?
 - What does recruiting cost in gold, at any rank? No doc says.
-- Does the player see anything of a mission's hidden power before sending, or is the
-  stated rank the only signal?
-- Does a mission need exactly its stated number of members, or at least that many?
-- On a failed mission, are all the members injured or only some, and is any gold paid?
-- While a member is out on a mission, can the player promote them or dismiss them?
-- Missions are timed; should a played mission resolve the moment its battle ends, or
-  still run out the mission's timer before it pays?
-- How many monsters does a played mission field, and should the mission's hidden variance
-  decide it?
-- Can a played mission be replayed after it's lost?
-- Does a played mission need a free mission slot, even though it never runs on a timer?
-- Should a member drink their potion in a played mission, using it up?
-- In a played mission, is injury per member (whoever fell is injured, win or lose) or per
-  outcome (a loss injures everyone, a win no one)?
-- When the player retreats from a played mission, are the members injured as on a loss,
-  or do they come home fine with no pay?
+- The stated rank is the only signal the player gets before sending a mission. Should the
+  player see something of its hidden power instead?
+- A mission needs exactly its stated number of members. Should it take at least that
+  many instead?
+- A failed mission pays nothing, and every member sent comes home injured. Should a
+  failed mission pay something instead, or should only some members come home injured?
+- A member out on a mission can't be promoted or dismissed until they're back. Should the
+  player be able to do either while they're still out?
+- A played mission has no timer and ends the moment its battle does. Should it still run
+  out the mission's timer before it pays instead?
+- A played mission fields one fewer monster than it needs if easier, the same if as
+  stated, or one more if harder, never fewer than one. Should the hidden variance decide
+  the count some other way?
+- A played mission can't be played again, won or lost. Should it be replayable after a
+  loss instead?
+- Play is refused whenever Send would be, a free mission slot included. Should a played
+  mission skip that requirement instead, since it never runs on a timer?
+- The party drinks from a pile packed for the mission alone, and the potions drunk stay
+  drunk afterwards. Should a played mission skip using up potions instead?
+- A member who drops out of a played mission comes home injured whatever the outcome, and
+  a loss or a retreat injures everyone sent besides. Should a loss instead injure only
+  those who dropped out?

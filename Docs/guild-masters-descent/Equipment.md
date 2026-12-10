@@ -1,16 +1,18 @@
 # Equipment
 
-> **Status:** Early design. Nothing is built yet — the quality ladder, the bands for
-> damage, defence and durability, wear and breaking, and repair are settled, along with a
-> member's one weapon and three accessory slots, but what each armour type adds, how
-> crafting and repair are costed, how a roll is made, and what the player is shown of a
-> piece isn't.
+> **Status:** Early design. Nothing is built yet — the kinds, the quality ladder, the
+> bands for damage, defence and durability, wear and breaking, and repair are settled,
+> along with a member's one weapon and three accessory slots, but how crafting and repair
+> are costed, how a roll is made, and what the player is shown of a piece isn't.
 
 ## What a Member Carries
 
-Each member carries one weapon and has three accessory slots beside it. The weapon's kind
-is fixed by the combat type and never changes over a member's life; what changes is its
+Each combat type carries one kind of weapon and wears one kind of armour, and both kinds
+are fixed by the type — neither changes over a member's life. What changes is their
 quality.
+
+Beside the weapon and the armour a member has three accessory slots, and what goes in
+them is the player's choice rather than the type's.
 
 The six weapon kinds, one per combat type:
 
@@ -23,25 +25,23 @@ The six weapon kinds, one per combat type:
 
 How much damage a weapon adds depends on its kind, so the kinds differ from each other.
 
-Armour comes in eight simple types, and any combat type can wear any of them and get what
-it adds:
+The six armour kinds, one per combat type:
 
-- Robes
-- Chainmail
-- Platemail
-- Rags
-- Leather armour
-- Shield
-- Tower shield
-- Boots
+- Tank — full armour
+- Fighter — light armour
+- Brute — tanned hide
+- Rogue — hooded armour
+- Archer — leather
+- Mage — a robe
 
-A shield is armour like the rest: the Shield and the Tower shield come in the quality
-classes, and each piece rolls its Defence and Durability from the bands for its type and
-class when it's made, the same as any other armour.
+How much defence armour adds depends on its kind too. The Tank's full armour adds more
+defence than the Brute's tanned hide, and the Fighter's light armour sits between the two.
+Each kind of armour can only be worn by its own combat type, so the player never chooses
+between kinds.
 
-Rings, amulets and other accessories go in the accessory slots too. There are only a few
-of them, and each raises one stat by a set amount for its class: 2 at class F, doubling
-with each class up, so 4 at E, 8 at D, and so on to 512 at SSS.
+Rings, amulets and charms go in the accessory slots. There are only a few of them, and
+each raises one stat by a set amount for its class: 2 at class F, doubling with each
+class up, so 4 at E, 8 at D, and so on to 512 at SSS.
 
 - Ring of Might — Strength
 - Ring of Swiftness — Dexterity
@@ -49,28 +49,27 @@ with each class up, so 4 at E, 8 at D, and so on to 512 at SSS.
 - Amulet of Vigour — Constitution
 - Lucky Charm — Luck
 
+Other accessories do something besides raise a stat. A belt raises how much its wearer
+can carry, counted in the slots the Dungeon doc measures carrying capacity in. Boots make
+their wearer faster in battle, shortening the member's cooldown rather than raising
+Dexterity, because Dexterity is the stat the Ring of Swiftness already raises.
+
 An accessory's raise counts wherever the game reads that stat, in a fight and in the
 member's health, and a buff potion adds on top of it; it never changes the member's own
 stat, which level-ups raise as before. An accessory never wears down or breaks. The shop
-sells every armour type and all five accessories.
-
-Any armour type or accessory can go in any accessory slot, and nothing stops two or three
-slots holding the same type: a member can wear three armours, or three boots, if the
-player wants. Every piece in an accessory slot adds what it gives to the member wearing
-it.
+sells armour of every kind and every accessory.
 
 A member's damage comes from whichever of Strength, Dexterity or Intelligence its type
 ranks highest, plus their weapon. A member's defence comes from Constitution plus their
 equipment. Damage is the stat plus what you carry, defence is the stat plus what you wear.
 
-The weapon the Rogue carries adds less damage than the Fighter's.
+Armour is the only thing that adds defence. An accessory raises a stat or gives an effect
+of its own, so an Amulet of Vigour reaches a member's defence through the Constitution it
+raises and nothing else does.
 
-A member can wear up to three pieces of armour, and each hit wears only one of them: of
-the pieces that hadn't broken when the hit was defended, one, picked at random, spends
-the hit's use and the others spend none. A shield is armour like the rest, so a Shield
-or a Tower shield is one of the pieces a hit can wear. A member wearing one piece wears
-that one, and Shields Up wears nothing, the Tank's shield included. A ring, an amulet or
-a charm has no durability, so it never wears down or breaks.
+The weapon the Rogue carries adds less damage than the Fighter's. The Brute wears tanned
+hide, which adds a little defence on top of its Constitution — less than a properly
+armoured type has.
 
 ## Quality
 
@@ -247,12 +246,12 @@ they see a piece's stats, hand gear to members and pay for a promotion.
 Nothing stops the player giving a member gear of a higher class than the member's own
 rank — a C-class piece on an F-rank diver is allowed.
 
-For now a member's gear — their weapon and what is in their accessory slots — can't be
-put on or taken off from the moment the party goes into a dive until that dive ends, even
-while the player has stepped back out to the guild hall. A member away on a mission can
-still have their gear put on and taken off: a mission does read gear, but only once, as
-it's sent, and the outcome is fixed at that moment — so a piece taken off a member
-already out changes nothing about the mission they're on.
+For now a member's gear — their weapon, their armour and what is in their accessory
+slots — can't be put on or taken off from the moment the party goes into a dive until
+that dive ends, even while the player has stepped back out to the guild hall. A member
+away on a mission can still have their gear put on and taken off: a mission does read
+gear, but only once, as it's sent, and the outcome is fixed at that moment — so a piece
+taken off a member already out changes nothing about the mission they're on.
 
 A specialist has no equipment — no weapon and no armour — so a specialist's defence comes
 from Constitution alone.
@@ -282,9 +281,7 @@ adds exactly what a good one of the same kind and class adds. That agrees with t
 above: gear works fully until it reaches zero, with no gradual decline before that, and
 condition just names where a piece sits on the way there.
 
-Broken armour adds nothing: the member's defence falls back to Constitution plus what
-the other pieces they wear add, if those haven't broken. A member whose every piece has
-broken is down to Constitution alone.
+Broken armour means the member's defence falls back to Constitution alone.
 
 A broken weapon stops being added to the attack at all — the member's damage falls back to
 their stat alone. They still attack, and their combat type's attack shape still applies —
@@ -325,5 +322,6 @@ materials.
   either goes into which.
 - Does the player see a piece's exact rolled range and durability in the Barracks, or
   only a rough impression the way the recruiting board shows a candidate's strengths?
-- What does each of the eight armour types add — its Defence band at each class — and
-  what do Boots give?
+- How much does a belt add to what its wearer can carry, and how much do boots take off
+  a cooldown — and does that come off before or after the floor on a type's wait?
+- A specialist has no weapon and no armour. Does a specialist have accessory slots?

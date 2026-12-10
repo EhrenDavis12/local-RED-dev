@@ -171,6 +171,7 @@ The ladder stops at six because there are only six combat types.
 
 Capacity is counted in slots, and every member carries 5 slots. Some members carry extra
 slots restricted to a particular kind of thing — the Specialists doc covers which ones.
+A belt worn in an accessory slot adds slots as well — the Equipment doc covers it.
 A potion takes 1 slot, and so does an item of loot — they cost the same, because if loot
 were free a party would simply fill every slot with potions. At one slot each, the
 choice is how many potions to pay for in treasure.
@@ -259,11 +260,13 @@ What the injured status means is covered in the Core Concept doc.
 - A drop the party has no room for is lost, which is the same rule a dead member's
   gear follows. Should a full party be able to throw something away to make room for
   a find instead?
-- Is the one-in-ten soul gem roll its own, independent of the one-in-four for materials
-  and an item, or do the two share the one roll, so a gem comes instead of ore, a herb
-  or a potion?
-- Does a soul gem drop scale with anything — more than one gem a drop in a deeper-ranked
-  dungeon, or deeper down a dungeon, the way an enemy's cost and a floor's gold do?
+- The one-in-ten soul gem roll is its own, separate from the one-in-four for materials
+  and an item, so an enemy can drop a gem and materials both, or a gem and nothing else.
+  Should the two instead share the one roll, so a gem comes in place of ore, a herb or
+  a potion?
+- A soul gem drop is one gem whatever the dungeon's rank and however deep the floor.
+  Should a drop scale with either instead, the way an enemy's cost and a floor's gold
+  do?
 - Is the 1 in 100 chance of finding a dungeon rolled on every mission sent, only on one
   that succeeds, or on a mission played as a battle too?
 - Does a claim mission have a hidden power of its own, the way other missions do, or does

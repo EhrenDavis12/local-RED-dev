@@ -107,7 +107,9 @@ Constitution already means toughness, so it is the pool and the base of defence 
 health needs no stat of its own.
 
 When a member's health reaches zero, they are dead. What that means in the dungeon is
-covered in the Dungeon doc.
+covered in the Dungeon doc. A mission played as a battle is the one exception: a member
+brought to no health there drops out of the fight instead of dying, and the Core Concept
+doc covers what becomes of them.
 
 Damage is the stat plus what you carry, defence is the stat plus what you wear.
 
