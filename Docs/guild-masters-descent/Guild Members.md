@@ -1,9 +1,10 @@
 # Guild Members
 
 > **Status:** Early design. Nothing is built yet — the help percentages and what they
-> apply to, both member ladders — ranks and tiers — each type's stat weighting, and how
-> a type advantage works are settled, but whether the six advantages are worth the same
-> isn't.
+> apply to, both member ladders — ranks and tiers — each type's stat weighting, how a
+> type advantage works and what a promotion costs are settled, but whether the six
+> advantages are worth the same isn't, and the rank-up costs from C to B up are
+> placeholders.
 
 ## Combat Types
 
@@ -143,7 +144,9 @@ turn out slightly different from each other.
 Specialists gain base stats the same way divers do, and their specialty improves
 alongside.
 
-Experience comes from kills, and what a kill is worth is set by the defeated enemy's rank:
+Experience comes from kills, from missions, and from clearing a whole dungeon — what a
+mission pays is covered in the Core Concept doc, and what clearing a dungeon pays is
+covered in the Dungeon doc. What a kill is worth is set by the defeated enemy's rank:
 
 - F — 1
 - E — 3
@@ -195,12 +198,37 @@ ladder: F → E → D → C → B → A → S → SS → SSS. Specialists don't 
 instead they climb nine tiers of their own, named in the specialists doc.
 
 To promote a member, the member must reach the level threshold, and the player must pay
-gold for the official promotion — both are required. Promotion resets the member's level
-to 1; the stats already earned are kept, and only the level counter resets.
+for the official promotion — both are required. The player pays it in the Barracks, the
+room where members' stats and gear are. Promotion resets the member's level to 1; the
+stats already earned are kept, and only the level counter resets.
 
 A member stops gaining levels once they reach the threshold for their next rank or tier,
-and stays there until the player pays the gold for the official promotion — so neglecting
-a promotion wastes the experience the party keeps earning in the meantime.
+and stays there until the player pays for the official promotion — so neglecting a
+promotion wastes the experience the party keeps earning in the meantime.
+
+What a promotion costs, named by the rank the member is at when it's paid:
+
+- F to E — 50 gold
+- E to D — 100 gold
+- D to C — 500 gold and 10 soul gems
+- C to B — 2,500 gold and 20 soul gems
+- B to A — 12,500 gold and 40 soul gems
+- A to S — 62,500 gold and 80 soul gems
+- S to SS — 312,500 gold and 160 soul gems
+- SS to SSS — 1,562,500 gold and 320 soul gems
+
+From E to D on, the gold multiplies by five at each step — the same step the rank's
+experience cost below takes — and F to E costs 50. Soul gems start at D to C, so the
+first two promotions cost gold alone, and from there the gems double at each step. For
+now the five costs from C to B down to SS to SSS carry those two steps on, and are
+placeholders.
+
+The same eight costs serve both ladders, the way the eight thresholds do: a specialist
+pays F to E's cost to leave Novice, and the first tier that costs soul gems is
+Journeyman to Adept, where D to C sits.
+
+Soul gems are the game's second currency — the Core Concept doc covers where they come
+from and what else they buy.
 
 The level a member needs doubles at each promotion: the first is level 16, the second is
 32, and so on — 16, 32, 64, 128, 256, 512, 1024, 2048. The same eight thresholds serve
@@ -242,3 +270,7 @@ over a third the rate of a party of six. See Levels and Experience for how the s
 works.
 
 ## Open Questions
+
+- Do the expanded rank-up costs stand — 2,500 gold and 20 soul gems from C to B, the
+  gold multiplying by five and the gems doubling from there to 1,562,500 gold and 320
+  soul gems from SS to SSS?

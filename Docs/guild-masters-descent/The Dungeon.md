@@ -1,7 +1,8 @@
 # The Dungeon
 
 > **Status:** Early design. Nothing is built yet — the shape of a dive is settled, floors,
-> rest areas and permanent death, but how far training goes isn't.
+> rest areas and permanent death, along with what a dive yields and how a dungeon is
+> found and claimed, but how far training goes isn't.
 
 ## The Dungeon Board
 
@@ -35,13 +36,23 @@ The player can only find dungeons at or below the guild's rank, so ranking up is
 makes new dungeons findable at all. Finding is the only gate — a dungeon the guild
 already holds needs no rank to enter.
 
-There is a small chance of finding a dungeon on an ordinary mission, and a dungeon found
-that way is claimed outright — finding and claiming are one event on this route.
+There is a 1 in 100 chance of finding a dungeon on an ordinary mission, and the dungeon
+found is of the mission's own rank or below. Finding it isn't claiming it: a claim mission
+for that dungeon appears on the board, and the guild has to play that claim mission before
+the dungeon joins the dungeon board. So finding and claiming are two events on this route
+as well, and both routes meet at the same claim step. For now the chance is rolled on a
+mission that succeeds, so a mission that fails finds nothing.
 
 Ranking up reveals that a dungeon is there, and nothing more about it: the guild knows it
 exists and no more than that. A claim mission then appears on the board, and it requires a
 big group to go and take it. A claim mission can fail, and it stays on the board — the
 dungeon isn't lost, so the guild can try again.
+
+A claim mission is played rather than sent, and it is the one exception to a played
+mission leaving the board when its battle starts: a claim mission lost stays where it is
+and can be played again as often as the guild needs. Nothing takes it off the board but
+winning it — a restock leaves it alone, the way a restock leaves a mission that is already
+out alone — so a claim mission waits as long as the dungeon does.
 
 A dungeon's depth is random when the dungeon is created, and it isn't known until the
 dungeon is claimed. It's rolled from a band set by the dungeon's own rank, starting at F
@@ -164,10 +175,21 @@ A potion takes 1 slot, and so does an item of loot — they cost the same, becau
 were free a party would simply fill every slot with potions. At one slot each, the
 choice is how many potions to pay for in treasure.
 
+A soul gem takes no slots. Carrying capacity never limits how many gems a party brings
+out, so a gem never competes with loot for room, is never thrown over for a find, and is
+never among what's left behind when the slots run out. The one rule that isn't about room
+still reaches gems: turning back between rest areas loses the gems found since the last
+rest area, as it loses the loot.
+
 Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
 drop a weapon or a piece of armour on certain floors.
 
 - One enemy in four drops materials or an item.
+- One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
+  F-rank or E-rank dungeon drops none at all. For now the gem roll is its own, separate
+  from the one-in-four, so an enemy can drop a gem and materials both, or a gem and
+  nothing else; and for now a drop is one gem, whatever the dungeon's rank and however
+  deep the floor.
 - Materials come as ores or herbs, the two kinds the Miner and the Herbalist carry
   restricted slots for.
 - Gold comes by the floor rather than by the enemy. A floor pays a count drawn from its
@@ -176,6 +198,15 @@ drop a weapon or a piece of armour on certain floors.
   gold.
 - A weapon or a piece of armour drops on the last fighting floor before each rest area,
   and on the dungeon's last floor.
+- Clearing a whole dungeon pays experience once, on top of what its floors paid: what ten
+  kills at the dungeon's own rank are worth, which the Guild Members doc's ladder puts at
+  10 at F, 30 at E, 60 at D, 120 at C, 240 at B, 480 at A, 960 at S, 1,920 at SS and
+  3,840 at SSS. It's split equally between the party, the members still alive taking the
+  shares, and it pays again every time the dungeon is cleared. It's paid the moment that
+  floor is cleared, not held back until the dive ends, so turning back afterwards never
+  loses it. For now the floor that counts is the dungeon's deepest fighting floor — the
+  deepest floor a gear piece drops on — whether that floor is the dungeon's last or a
+  rest area sits below it.
 - A drop the party has no room for is lost, the same way a dead member's gear is lost
   when there's no capacity left for it.
 
@@ -228,3 +259,15 @@ What the injured status means is covered in the Core Concept doc.
 - A drop the party has no room for is lost, which is the same rule a dead member's
   gear follows. Should a full party be able to throw something away to make room for
   a find instead?
+- Is the one-in-ten soul gem roll its own, independent of the one-in-four for materials
+  and an item, or do the two share the one roll, so a gem comes instead of ore, a herb
+  or a potion?
+- Does a soul gem drop scale with anything — more than one gem a drop in a deeper-ranked
+  dungeon, or deeper down a dungeon, the way an enemy's cost and a floor's gold do?
+- Is the 1 in 100 chance of finding a dungeon rolled on every mission sent, only on one
+  that succeeds, or on a mission played as a battle too?
+- Does a claim mission have a hidden power of its own, the way other missions do, or does
+  its battle decide it on its own?
+- Can a second dungeon be found while a claim mission is still waiting on the board?
+- Does a claim mission take one of the guild's mission slots while it's only waiting on
+  the board, or only while the group is out on it?

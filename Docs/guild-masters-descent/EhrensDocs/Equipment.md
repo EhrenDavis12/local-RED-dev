@@ -410,32 +410,6 @@ each kind of armour adds", and Battle Test's teams each wear their own type's ar
 Shields coming in the quality classes with rolled numbers, like all armour, is the
 user's answer of 2026-12-06: "yes".
 
-## Change: A broken piece adds nothing, and the rest of what a member wears still counts
-
-> Proposed 2026-12-03 · for review
-
-**Where:** `## Durability`, the paragraph "Broken armour means the member's defence falls
-back to Constitution alone."
-
-**Now says:**
-
-```
-Broken armour means the member's defence falls back to Constitution alone.
-```
-
-**Proposed:**
-
-```
-Broken armour adds nothing: the member's defence falls back to Constitution plus what
-the other pieces they wear add, if those haven't broken. A member whose every piece has
-broken is down to Constitution alone.
-```
-
-**Why:** Follows "Each member carries one weapon and three accessory slots": answered
-2026-12-03, a member wears up to three pieces in their accessory slots and gets what each
-one adds, and `## Durability` already says broken gear contributes nothing. As written,
-a member whose one piece of armour breaks would lose what their other pieces still add.
-
 ## Change: For now the shop sells healing potions and the five buffs
 
 > Proposed 2026-11-25 · for review
@@ -525,38 +499,6 @@ whose damage defence takes entirely still wears a piece, as in "A hit that does 
 still wears gear". Accessories never wearing follows "Each member carries one weapon and
 three accessory slots". A shield wearing like any other piece of armour, and Shields Up
 spending none of it, is the user's answer of 2026-12-06: "yes".
-
-## Change: A member's gear can't change during a dive, for now
-
-> Proposed 2026-11-16 · for review
-
-**Where:** `## Assignment`, the paragraph beginning "Nothing stops the player giving a
-member gear" (a new paragraph after it)
-
-**Now says:**
-
-```
-Nothing stops the player giving a member gear of a higher class than the member's own
-rank — a C-class piece on an F-rank diver is allowed.
-```
-
-**Proposed:**
-
-```
-Nothing stops the player giving a member gear of a higher class than the member's own
-rank — a C-class piece on an F-rank diver is allowed.
-
-For now a member's gear — their weapon and what is in their accessory slots — can't be
-put on or taken off from the moment the party goes into a dive until that dive ends,
-even while the player has stepped back out to the guild hall. A member away on a mission
-can still have their gear put on and taken off, since a mission's outcome is fixed when
-it's sent and never reads gear.
-```
-
-**Why:** The game is built this way. Nothing says whether gear can change partway
-through a dive; it's a default the build chose, not yet the user's word. A member on a
-dive that hasn't ended can't be dismissed either; that's in Core Concept's change "A
-member on a dive can't be dismissed, for now".
 
 ## Change: A piece's stats show in the picker and in the shop
 
@@ -649,38 +591,6 @@ Dungeon's change "Healing potions are packed at the start of a raid and come bac
 end, for now". The existing entries, and the pending changes to this list above, are
 unchanged.
 
-## Change: A question on what each armour type adds
-
-> Proposed 2026-12-03 · for review
-
-**Where:** `## Open Questions`, the original's last entry, which this replaces
-
-**Now says:**
-
-```
-- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
-  rough impression the way the recruiting board shows a candidate's strengths?
-```
-
-**Proposed:**
-
-```
-- What does each of the eight armour types add — its Defence band at each class — and
-  what do Boots give?
-```
-
-**Why:** The answer of 2026-12-03, in "Each member carries one weapon and three accessory
-slots", names the eight armour types but doesn't say what any of them adds, and none of
-the docs answers it. The game is built with a default for now, every figure a placeholder
-kept in the game's tuning file: each type has a Defence band and a Durability band shaped
-like the old armour's, the F-class Defence band doubling with each class up and a
-piece's range rolled inside it, and Durability 60–120 at every class. The F-class Defence
-bands are 1–6 for Rags and for Robes, 3–10 for Leather armour, 2–8 for Boots, 5–16 for
-Chainmail, 6–18 for Platemail, 4–12 for the Shield and 5–16 for the Tower shield; Boots
-add defence like any other type. The entry it replaces, on whether the Dorms show a
-piece's exact numbers or a rough impression, is answered in "A piece's stats show in the
-picker and in the shop". The pending changes to this list above are unchanged.
-
 ## Change: A span is counted in whole figures, ends included
 
 > Proposed 2026-11-24 · for review
@@ -726,104 +636,3 @@ ends, 2–4 is 2 against the knife band's 10, under a quarter, so this doc's own
 of an F knife coming out 2–4 or 10–12 would break the rule; counted in whole figures,
 ends included, it holds. Armour's range is measured the same way.
 
-## Change: Gear is assigned in the Barracks
-
-> Proposed 2026-12-09 · for review
-
-**Where:** `## Assignment`, first paragraph
-
-**Now says:**
-
-```
-Gear sits in the guild's stores rather than belonging to any one member. The player
-assigns weapons and armour to members in the Dorms, a part of the guild hall where they
-see a piece's stats and hand gear to members.
-```
-
-**Proposed:**
-
-```
-Gear sits in the guild's stores rather than belonging to any one member. The player
-assigns weapons and armour to members in the Barracks, a part of the guild hall where
-they see a piece's stats, hand gear to members and pay for a promotion.
-```
-
-**Why:** The Dorms is the Barracks — the same room renamed, the user's word on 2026-12-09,
-in Core Concept's change "The Dorms is the Barracks". Nothing about assignment changes;
-the room's name does, and promotion is now paid for in the same room, which is why this
-sentence names it. What a promotion costs is in the Guild Members doc.
-
-## Change: The question on a piece's numbers names the Barracks
-
-> Proposed 2026-12-09 · for review
-
-**Where:** `## Open Questions`, the entry beginning "Does the player see a piece's exact
-rolled range"
-
-**Now says:**
-
-```
-- Does the player see a piece's exact rolled range and durability in the Dorms, or only a
-  rough impression the way the recruiting board shows a candidate's strengths?
-```
-
-**Proposed:**
-
-```
-- Does the player see a piece's exact rolled range and durability in the Barracks, or
-  only a rough impression the way the recruiting board shows a candidate's strengths?
-```
-
-**Why:** The Dorms is the Barracks, in Core Concept's change "The Dorms is the Barracks".
-The question itself is untouched and still open — only the room's name changes. The
-pending changes to this list are unchanged.
-
-## Change: A mission reads gear once, as it's sent
-
-> Proposed 2026-12-09 · for review
-
-**Where:** `## Assignment`, the paragraph beginning "Nothing stops the player giving a
-member gear" (and the paragraph the pending change "A member's gear can't change during a
-dive, for now" adds after it)
-
-**Now says:**
-
-```
-Nothing stops the player giving a member gear of a higher class than the member's own
-rank — a C-class piece on an F-rank diver is allowed.
-```
-
-**Proposed:**
-
-```
-Nothing stops the player giving a member gear of a higher class than the member's own
-rank — a C-class piece on an F-rank diver is allowed.
-
-For now a member's gear — weapon, armour and shield — can't be put on or taken off from
-the moment the party goes into a dive until that dive ends, even while the player has
-stepped back out to the guild hall. A member away on a mission can still have their gear
-put on and taken off: a mission does read gear, but only once, as it's sent, and the
-outcome is fixed at that moment — so a piece taken off a member already out changes
-nothing about the mission they're on.
-```
-
-**Why:** Lead with this: the rule is unchanged and only its reason changes, because he
-already has the conclusion — a member away on a mission can still have their gear put on
-and taken off.
-
-His word on what counts toward a team's power, "stats plus their gear". That makes a
-mission read gear, which the pending note's stated reason denies. The sentence replaced,
-from `EhrensDocs/Equipment.md:407-409`: "A member away on a mission can still have their
-gear put on and taken off, since a mission's outcome is fixed when it's sent and never
-reads gear."
-
-The corrected reason: a mission reads gear once, as it's sent, and the outcome is fixed
-there, so a change afterwards reaches nothing. It is the same reading that keeps saving
-and loading unable to change a mission, in Core Concept's change "A mission's hidden power
-decides it, against the team sent".
-
-Gear being locked for a dive, the rest of that pending paragraph, is untouched, and so is
-the original paragraph it hangs off. The pending change "Gear is assigned in the
-Barracks" anchors on this section's first paragraph and is unchanged.
-
-Nothing of this is built.

@@ -12,6 +12,5 @@
     "src/guildmasters-descent"
   ],
   "stack": "Unity / C#",
-  "docsReadOnly": true,
-  "docChanges": "Docs/guild-masters-descent/EhrensDocs"
+  "docsReadOnly": false
 }
