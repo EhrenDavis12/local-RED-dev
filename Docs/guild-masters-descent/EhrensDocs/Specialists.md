@@ -110,8 +110,8 @@ cheap to change; the first two and the last are proposed as questions in "Questi
 potion ranks". The original also says the Alchemist's Intelligence and Luck place a
 brewed potion inside its band, which a potion counted only by kind and rank can't hold,
 so brewing will need a brewed potion to carry a figure of its own. Nothing brews yet:
-the shop sells F and a dive drops F, so every potion in the game is F and rolls across
-the whole F band.
+a dive drops F, and the shop sells every rank up to the guild's, which is F while no
+guild rises above it, so every potion in the game is F and rolls across the whole F band.
 
 ## Change: Questions on potion ranks
 

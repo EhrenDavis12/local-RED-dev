@@ -584,3 +584,31 @@ played missions" adds
 **Why:** The game is built with a default for now on each of these, in "How the mead hall
 runs, for now", and none of the docs settles them. The pending changes to this list above
 are unchanged.
+
+## Change: The recruiting board shows exact stat numbers
+
+> Proposed 2026-12-09 · for review
+
+**Where:** `Core Concept.md`, the recruiting board paragraph (the one starting "A candidate
+on the board shows its type and its rank or tier plainly")
+
+**Now says:**
+
+```
+A candidate on the board shows its type and its rank or tier plainly, along with a rough
+impression of where its strengths lie — promising, unremarkable, that kind of thing. There
+are no exact stat numbers.
+```
+
+**Proposed:**
+
+```
+A candidate on the board shows its type and its rank or tier plainly, along with a rough
+impression of where its strengths lie — promising, unremarkable, that kind of thing — and
+its exact stat numbers: Strength, Dexterity, Constitution, Intelligence and Luck, so the
+player can see what they're paying for.
+```
+
+**Why:** The user's call: "I like to see the stats give me the information." The new
+recruiting board draws the exact numbers in the candidate's detail panel, and the game now
+shows them.

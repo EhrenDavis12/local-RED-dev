@@ -465,6 +465,12 @@ potion icons' style and at their size. The user, 2026-12-03: "I can approve of t
 and go ahead ask annie to build it. do the same styleing as our potion icon. Build those
 at the same." Until they're approved, each draws the missing-art stand-in.
 
+**Potion ranks.** Every potion's picture wears its rank in a rank badge on its
+bottom-right corner, the same badge a member's portrait wears, wherever it's drawn: the
+shop, the Potions pop-up, the stores and the battle screen. The user, 2026-12-09: "And i
+would like to show the rank like we do with the character icons with the rank icon in
+the bottom right. DO the same for potions."
+
 ## Palette
 
 The game palette is palette_v4 option 3: red, green and blue plus gold corners, at
