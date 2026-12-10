@@ -127,20 +127,27 @@ The dungeon board, finding and entering dungeons, and training missions.
   questions on missions' defaults, a member on a dive can't be dismissed for now, and a
   question on dismissing a member on a dive, a mission can be played as a battle for
   now (its monsters not built from a floor's power), questions on played missions, a guild with no members and no way to hire gets
-  nothing, for now, and lost health heals at home, for now, the Dorms renamed the Barracks, soul gems as the second currency and where they come from, recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too, and questions on soul gems, a mission's hidden
-  power deciding it against the team sent, a mission paying experience at half a
-  dungeon's rate with a won played mission paying both and the hall's notice saying what
-  it paid and found, and a question on what the player sees of a mission's power).
+  nothing, for now, lost health heals at home, for now, the mead hall's paid healing has
+  a switch, how the mead hall runs for now, questions on the mead hall's defaults, the
+  Dorms renamed the Barracks, soul gems as the second currency and where they come from,
+  recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too,
+  questions on soul gems, a mission's hidden power deciding it against the team sent, a
+  mission paying experience at half a dungeon's rate with a won played mission paying
+  both and the hall's notice saying what it paid and found, and a question on what the
+  player sees of a mission's power).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
-  and a dropped piece is the dungeon's rank for now, selling gear back, repair costs gold
+  and a dropped piece is the dungeon's rank for now, the shop paying the same for a piece whatever its condition, repair costs gold
   only for now,
   open questions on stores and condition, a zero-damage hit still wears gear, a dead
-  member's gear takes slots for now, the shop sells class F only for now, the Tank's
-  swappable shield, the shop selling healing potions and the five buffs, F rank and
-  fixed, for now, a member's gear locked for a dive for
-  now, a broken shield adding nothing, questions on shields and potions, and a span
-  counted in whole figures, ends included, gear assigned in the Barracks, and the question on a piece's numbers naming the Barracks, and a mission reading gear
-  once as it's sent).
+  member's gear takes slots for now, the shop selling every class from F up to the
+  guild's rank, one weapon and three accessory slots with the five accessories, a broken
+  piece adding nothing, each hit wearing one piece of armour picked at random, the shop
+  selling healing potions and the five buffs, F rank and rolled when used, for now, a
+  member's gear locked for a dive for now, a piece's stats showing in the picker and in
+  the shop, questions on shields and potions, a question on what each armour type adds, a
+  span counted in whole figures, ends included, gear assigned in the Barracks, the
+  question on a piece's numbers naming the Barracks, and a mission reading gear once as
+  it's sent).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
   recruits and promotion, who shares a combat's experience and a stand-off's for now, help
   follows the board live, an open question on sharing experience, a specialist's K from
@@ -193,8 +200,9 @@ The dungeon board, finding and entering dungeons, and training missions.
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any
-  special waiting to go off and the three saved teams, and experience saved exactly in
-  whole parts of a point.
+  special waiting to go off and the three saved teams, experience saved exactly in whole
+  parts of a point, and an old save's armour and shields moved into the accessory slots
+  as the new armour types.
   - Orientation
   - Saving
   - Open Questions
@@ -218,6 +226,9 @@ The dungeon board, finding and entering dungeons, and training missions.
   kills at its rank pay).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
-  open questions on the Cook).
+  open questions on the Cook, every potion carrying a rank and its amount rolled when
+  it's used for now, questions on potion ranks, and the Alchemist recruited from the
+  start with no ability yet for now, and the Cook's mead hall heal leaving out gear for
+  now).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.

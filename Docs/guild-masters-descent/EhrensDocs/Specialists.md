@@ -62,6 +62,157 @@ dive heal is not settled. That and what a second Cook adds are proposed as quest
   no matter who brewed it?
 - Do two Cooks both heal?
 - Should a Cook's heal on a dive also grow as the Cook levels up between promotions?
+- Should gear that raises a Cook's stat make its mead hall heal bigger?
 ```
 
-**Why:** None of the docs answers either. The Cook's healing above is a default for now.
+**Why:** None of the docs answers these. The Cook's heal on a dive is a default for now, in
+"Two Cooks heal twice as much, a dead Cook adds nothing, and a Cook's dive heal grows with
+its tier, for now", and so is its mead hall heal leaving out gear, in "The Cook's mead hall
+heal leaves out gear, for now".
+
+## Change: Every potion carries a rank, and its amount is rolled when it's used, for now
+
+> Proposed 2026-12-04 · for review
+
+**Where:** `## The Alchemist`, the paragraph "The band doubles at each rank, the same way
+the buff band above it does." (a new paragraph after it)
+
+**Now says:**
+
+```
+The band doubles at each rank, the same way the buff band above it does.
+```
+
+**Proposed:**
+
+```
+The band doubles at each rank, the same way the buff band above it does.
+
+For now every potion carries a rank, F to SSS, the healing potion and all five buffs
+alike, and the guild counts its potions by kind and rank: the stores, a raid's pile and
+a dive's plan each hold a count of every kind at every rank, and two potions of one kind
+and rank are the same. A potion keeps its rank wherever it goes — into a raid's pile,
+back to the stores when the raid ends, and through a played mission. A potion's amount
+is rolled when it's used, never when it's bought, dropped or packed: a healing potion's
+as it's drunk, a buff's as its use takes effect. The roll is a whole number from the
+bottom of its rank's band to the top, both ends included, every one as likely, and the
+four stat buffs share the one buff band. God's Wish carries a rank like any potion, and
+at any rank it turns 2 Falses into Trues. Wherever the game, not the player, picks which
+potion of a kind to use — a drink, a buff use, the healing potion a newly picked member
+adds to a dive's plan, or a played mission's packing — it takes the lowest rank first.
+```
+
+**Why:** The user, 2026-12-04, approving potion ranks: "If you have the docs to support
+it yes!" `## The Alchemist` gives each rank a band and says a buff "raises its stat by a
+number rolled" from it. Counting potions by kind and rank, rolling the amount as it's
+used, the roll's even odds, and the lowest rank going first are going-ahead defaults,
+cheap to change; the first two and the last are proposed as questions in "Questions on
+potion ranks". The original also says the Alchemist's Intelligence and Luck place a
+brewed potion inside its band, which a potion counted only by kind and rank can't hold,
+so brewing will need a brewed potion to carry a figure of its own. Nothing brews yet:
+the shop sells F and a dive drops F, so every potion in the game is F and rolls across
+the whole F band.
+
+## Change: Questions on potion ranks
+
+> Proposed 2026-12-04 · for review
+
+**Where:** `## Open Questions`, at the end of the list
+
+**Now says:**
+
+```
+- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
+  check places a potion within its band and can raise it — but God's Wish has no band of
+  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
+  no matter who brewed it?
+```
+
+**Proposed:**
+
+```
+- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
+  check places a potion within its band and can raise it — but God's Wish has no band of
+  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
+  no matter who brewed it?
+- The Alchemist's Intelligence and Luck place a brewed potion inside its band. Is a
+  potion's amount then fixed when it's brewed, so each potion carries its own figure, or
+  rolled in its band each time it's used?
+- When the party holds one kind of potion at more than one rank, which is used first —
+  when a member drinks, a buff is used, or a raid packs a healing potion for each member:
+  the lowest rank, the highest, or one the player picks?
+```
+
+**Why:** The game is built with a default for now on both, in "Every potion carries a
+rank, and its amount is rolled when it's used, for now": the amount rolled as it's used,
+and the lowest rank first. The pending changes to this list above are unchanged; these go
+at the end of the list, after them.
+
+## Change: The Alchemist is recruited from the start and has no ability yet, for now
+
+> Proposed 2026-12-04 · for review
+
+**Where:** `## Recruiting`, after the list of unlocks (a new paragraph before "The guild
+can hold more than one of a specialist type.")
+
+**Now says:**
+
+```
+- F — the Cook and the Porter
+- E — the Scout, the Herbalist and the Miner
+- D — the Armourer, the Alchemist and the Blacksmith
+
+The guild can hold more than one of a specialist type.
+```
+
+**Proposed:**
+
+```
+- F — the Cook and the Porter
+- E — the Scout, the Herbalist and the Miner
+- D — the Armourer, the Alchemist and the Blacksmith
+
+For now, until the guild has a rank in the game, the Alchemist can be recruited from a
+new guild onward, offered on the recruiting board like any other type. For now, too, it
+has no ability and brews nothing.
+
+The guild can hold more than one of a specialist type.
+```
+
+**Why:** The user, queue item #230: the Alchemist is "recruited from the start until
+guild ranks exist". Guild rank isn't built, so nothing is gated by it yet; once it is,
+the Alchemist unlocks at D as the list says. Brewing is a later item, so for now the
+Alchemist fights as a specialist and adds nothing else to a party. Its starting stats
+are in Guild Members' change "Starting stats by type", and until it has art it draws the
+missing-art stand-in, in Look and Feel.
+
+## Change: The Cook's mead hall heal leaves out gear, for now
+
+> Proposed 2026-12-05 · for review
+
+**Where:** `## The Cook`, after the paragraph "Each heal also makes a Luck check" (a new
+paragraph after it)
+
+**Now says:**
+
+```
+Each heal also makes a Luck check, a pull from the Cook's own Luck bag — see the Combat
+doc for how a Luck check and its bag of fifty work. A True fully heals that member and
+costs no gold at all.
+```
+
+**Proposed:**
+
+```
+Each heal also makes a Luck check, a pull from the Cook's own Luck bag — see the Combat
+doc for how a Luck check and its bag of fifty work. A True fully heals that member and
+costs no gold at all.
+
+For now the mead hall's heal is the Cook's highest stat without its gear: gear that
+raises a stat doesn't make the Cook heal more.
+```
+
+**Why:** The game is built this way (queue item #189). The original says a heal is the
+Cook's own highest stat, but not whether gear that raises a stat counts. Leaving gear out
+is a default the build chose, not yet the user's word, and it's proposed as a question in
+"Questions on the Cook".

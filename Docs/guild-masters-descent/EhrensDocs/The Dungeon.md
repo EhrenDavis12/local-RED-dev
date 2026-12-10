@@ -46,8 +46,9 @@ drop a weapon or a piece of armour on certain floors.
 Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
 drop a weapon or a piece of armour on certain floors. For now the materials and items are
 ore, herb and the healing potion. When a floor is cleared, each enemy on it has its own
-one-in-four chance to drop something: half the time one healing potion, the same as a
-bought one, and otherwise one ore or one herb, at even odds. The loot drops with the
+one-in-four chance to drop something: half the time one healing potion, F rank whatever
+the dungeon's rank, the same as a bought one, and otherwise one ore or one herb, at even
+odds. The loot drops with the
 floor's gold, and only once every battle on the floor is won, so a floor the party leaves
 early drops nothing, and neither does a rest area. A floor's drops are rolled again each
 time it is cleared, from the dive's own saved rolls, so saving and loading can't roll them
@@ -56,8 +57,8 @@ a second time. Each unit of ore or herb records the rank of the dungeon it came 
 Each unit of loot takes one slot. Until the dive ends the loot is the party's as a whole,
 never one member's: nothing limits what the party gathers on the way down, and a potion
 that drops can't be drunk on the dive it dropped on. The room is counted once, as the
-dive ends — the free slots of the members still alive, a Porter's extra ones too, less
-the potions they still hold — and a fallen member's gear takes its share first, then any
+dive ends — the slots of the members still alive, a Porter's extra ones too, the potions
+for now taking none of it — and a fallen member's gear takes its share first, then any
 weapon or armour the dive found. The loot fills what's left in this order, and the rest
 is lost: healing potions, then ore, then herb, and within a kind a higher rank before a
 lower one. Going home at a rest area brings everything that fits. Turning back between
@@ -75,7 +76,7 @@ Losing what was found since the last rest area on turning back is the original's
 "Retreating always costs the loot gathered since the last safe floor". Half the drops
 being an item is the user's placeholder for the original's open question on how often a
 drop is one rather than the other. The rest are defaults the build chose, not yet the
-user's word: counting the room as the dive ends is asked in "Questions on carrying", a
+user's word: counting the room as the dive ends, with the potions taking none of it, is asked in "Questions on carrying", a
 found piece coming home before loot in "Questions on gear finds", and the others in
 "Questions on loot". How a dropped weapon or armour piece is found and carried is the
 next change, "How a dive finds a weapon or armour piece, for now".
@@ -112,10 +113,12 @@ battle on the floor is won. A floor cleared again on a later dive drops a piece 
 from the dive's own saved rolls, so saving and loading can't roll it a second time, and
 a piece keeps the figures it dropped with.
 
-The piece is a weapon or an armour piece at even odds, never a shield, and its kind is
-the weapon or armour of one of the six combat types, picked at even odds. Its class and
-how it's rolled are in Equipment's change "For now a mission yields only gold, and a
-dropped piece is the dungeon's rank".
+The piece is a weapon or an armour piece at even odds. A weapon is one of the six combat
+types' weapons, and an armour piece one of the six armour types that aren't shields —
+Robes, Chainmail, Platemail, Rags, Leather armour and Boots — each at even odds. A piece
+is never a Shield, a Tower shield or an accessory. Its class and how it's rolled are in
+Equipment's change "For now a mission yields only gold, and a dropped piece is the
+dungeon's rank".
 
 Until the dive ends a dropped piece is the party's as a whole, like the loot: it isn't in
 the stores and can't be put on. It takes one slot. As the dive ends, the room the fallen
@@ -140,10 +143,10 @@ it is, whose kind, how it's carried home or what it comes before. Two of these a
 own open questions — how many pieces drop there, and whether a full party can throw
 something away to make room for a find — and the game goes ahead with one piece, and no
 throwing away. The rest are defaults the build chose, not yet the user's word: a weapon
-or armour at even odds and never a shield, the kind from any of the six types, the
-pieces coming home after the fallen gear and before the loot with the deepest first, and
-a floor cleared again dropping again. They're proposed as questions in "Questions on
-gear finds".
+or armour at even odds and never a shield or an accessory, a weapon of any of the six
+types and armour of the six armour types that aren't shields, the pieces coming home
+after the fallen gear and before the loot with the deepest first, and a floor cleared
+again dropping again. They're proposed as questions in "Questions on gear finds".
 
 ## Change: How a floor's gold count is drawn, for now
 
@@ -380,10 +383,13 @@ means always. Each monster rolls its weapon chance and its armour chance for its
 apart from the other. The starting dungeon is 10 floors deep, so its monsters carry
 weapons only.
 
-A monster's weapon is its type's weapon kind and its armour its type's armour kind, as a
-member's are, and a monster never carries a shield. For now a piece is the class of the
-monster's own rank, and its range and durability are rolled from the same bands, the same
-way, as any member's piece, starting at full durability. Deeper floors give better gear:
+A monster's weapon is its type's weapon kind, as a member's is. Its armour is one piece,
+for now the one armour type its combat type wears: Chainmail for a Fighter, Rags for a
+Brute, Platemail for a Tank, Leather armour for an Archer or a Rogue, and Robes for a
+Mage. A monster never carries a Shield, a Tower shield or an accessory. For now a piece
+is the class of the monster's own rank, and its range and durability are rolled from the
+same bands, the same way, as any member's piece, starting at full durability. Deeper
+floors give better gear:
 once rolled, the piece's range slides toward the top of its band, keeping its width — not
 at all on the dungeon's first fighting floor, all the way to the top on its deepest, and
 evenly between, counting fighting floors only and rounding down to a whole figure. The
@@ -532,7 +538,7 @@ floor for the deepest floor reached. Both are proposed as questions for
 > Proposed 2026-11-12 · for review
 
 **Where:** `## Entering the Dungeon`, the paragraph beginning "The player re-enters at the
-last rest area reached" (new paragraphs after it)
+last rest area reached" (its first sentence reworded, and new paragraphs after it)
 
 **Now says:**
 
@@ -546,16 +552,16 @@ and rearranging the party with no penalty.
 **Proposed:**
 
 ```
-The player re-enters at the last rest area reached, and must pay the entry fee again plus
+The player re-enters at any rest area reached so far, and must pay the entry fee again plus
 a teleportation fee, reckoned from the floor being returned to: 1 gold a floor in an
 F-rank dungeon, rising 1 a rank. This stops the player exploring five floors, returning,
 and rearranging the party with no penalty.
 
-For now the last rest area reached is the deepest one the most recent dive reached, and
-a dive that re-entered counts the rest area it started at. So the re-entry point can move
-back up, from floor 10 to floor 5, and a dive that reaches no rest area leaves none. Any
-party can re-enter, not only the one that got there, and its first battle is on the floor
-after the rest area. There's no re-entering at a rest area with no floor past it.
+When a dive starts, the player picks where: floor 1, or any rest area reached so far in
+that dungeon — every rest area no deeper than the deepest floor reached. A later dive
+that gets less far takes none of them away. For now any party can re-enter, not only the
+one that got there, and its first battle is on the floor after the rest area. There's no
+re-entering at a rest area with no floor past it.
 
 For now the teleport fee is the rest area's own floor times the gold a floor, and it's
 the gold a floor that rises 1 a rank: 1 at F, 2 at E, and on up to 9 at SSS. So
@@ -566,10 +572,11 @@ For now, once a party is in, the guild hall can't be reached until the dive ends
 hiring, shopping or changing gear partway through a dive and then carrying on with it.
 ```
 
-**Why:** The dive is built this way. "The last rest area reached" reads two ways — the
-deepest one ever reached, or the one the most recent dive reached — and nothing said
-whether the player can leave a dive for the guild hall and come back to it. Both are
-proposed as questions for `## Open Questions`. The teleport fee's "1 gold a floor in an
+**Why:** Where a dive can start is the user's word, 2026-12-03, asked whether it's floor
+1 or the last rest area reached, or every rest area reached so far: "offer every rest
+area". The rest is how the dive is built. Nothing said whether the player can leave a
+dive for the guild hall and come back to it, so that's proposed as a question for
+`## Open Questions`. The teleport fee's "1 gold a floor in an
 F-rank dungeon, rising 1 a rank" reads two ways too — the gold a floor rising 1 a rank,
 or the whole fee — and doesn't say whether the floor returned to is the rest area's own
 or the first one fought after it. Both are defaults the build chose, not yet the user's
@@ -596,39 +603,52 @@ the raid.
 
 A raid starts when a party goes into a dive, re-enters one at a rest area, or plays a
 mission as a battle. A mission that's sent packs nothing, and a raid that's refused packs
-nothing and changes nothing. No member holds a potion in the guild hall: there's no
-handing one to a member in the Dorms, and every potion waits in the stores until a raid
-packs it.
+nothing and changes nothing. No member holds a potion, on a raid or off it: a raid's
+potions are one pile that belongs to the party as a whole, a count of each kind at each
+rank, and every potion waits in the stores until a raid packs it.
 
-For a dive, the player chooses how many potions each member packs while planning the
-party, and going in or re-entering packs exactly those from the stores. A member's count
-runs from none up to their slots, and the party's total never passes what the stores
-hold. While choosing, the player sees how many of that member's slots are still free for
-loot and how many potions are left in the stores. For now each member starts at one as
-they're picked, while the stores have any left, and the counts are never saved: leaving
-the board drops them. A played mission has no planning step, so for now its start packs
-one potion for each member from the stores, in the order the party was picked, for as
-long as the stores last. A party with too few still goes in, and the members later in
-the order go without.
+For a dive, the player chooses how many of each kind at each rank the party packs while
+planning it, and going in or re-entering packs exactly that pile from the stores;
+healing potions short of the plan go in with what the stores hold. The pile never holds
+more of a kind at a rank than the stores do. The pile holds at most 1 potion for each
+member of the party, plus 10 for each Porter in it, whatever the Porter's tier, every
+kind and rank counted and no limit on
+any one member, and a dive asked to pack more is refused before anything is spent. For
+now each member adds one healing potion to the pile as they're picked, while the stores
+have one left and the pile has room, and taking a member off never changes the pile.
+When the pile is over the party's limit, after a member or a Porter is taken off,
+planning shows a warning, "<n> picked, can carry <m>", on the Potions control and in the
+Potions pop-up; the count can be lowered but not raised, and the party can't go in until
+the pile fits. Nothing is ever removed from the pile for the player. The counts are
+never saved: leaving the board drops them. A played mission has no planning
+step, so for now its start packs a pile of its own, one healing potion for each member
+sent for as long as the stores last.
 
-For now a member drinks only from the potions in their own slots, one at a time, so one
-member's potions never reach another, and a member who still holds one after drinking
-can drink again. When the raid ends, every potion left undrunk goes back to the stores —
-a dead member's too — and one drunk stays gone. If the whole party falls on a dive, every
-potion packed for it is lost.
+Any living member of the party can drink from the pile while it holds a healing potion.
+When the raid ends, every potion left undrunk goes back to the stores, and one drunk
+stays gone. If the whole party falls on a dive, the pile is lost.
 ```
 
-**Why:** The game is built this way. The original says potions take capacity and are
-added at the start of the raid, but not which raids, how many each member takes, whose a
-member drinks from, or where the undrunk ones go. Its "the choice is how much healing to
-pay for in treasure" is why the player picks the count for a dive. Handing a potion to a
-member in the Dorms went away with slots, since nobody holds one between raids. Every
-"for now" here is a default the build chose, not yet the user's word: drinking from
-one's own slots, and what a played mission packs, are proposed as questions in
-"Questions on carrying"; whether an undrunk potion goes back to the stores, and what
-happens to a dead member's, are already asked in Equipment's change "Questions on
-shields and potions". Each member starting at one, and the counts not being saved, are
-cheap to change.
+**Why:** The user, 2026-12-03: "One shared pile no longer slotted item." — so a raid's
+potions are one pile for the party, and no member holds one. The game is built this way.
+The original says potions take capacity and are added at the start of the raid, but not
+which raids, how many are packed, or where the undrunk ones go. Its "the choice is how
+many potions to pay for in treasure" is why the player picks the count for a dive. The
+pile's limit is the user's, 2026-12-04: "I think 5 per member is to much. Maybe 1 per
+member where the porter gives a large advantage with +10 potions or something like
+that." The pile is never cut for the player, because of the user, 2026-12-04: "If the
+selected potions is over the limit of what the team can carry, then flag a warning on
+the potions showing they have more potions selected than they can carry. We can't just
+remove potions because later versions add more potions." Every "for now" here is a
+default the build chose, not yet the user's word: what a played mission packs is
+proposed as a question in "Questions on carrying"; whether an undrunk potion goes back to
+the stores is already asked in Equipment's change "Questions on shields and potions". The pile
+taking none of the room counted at the dive's end, in "For now a dive drops ore, herb
+and healing potions, and gear on set floors", departs from the original's
+`## The Dungeon`, "A potion takes 1 slot, and so does an item of loot — they cost the
+same, because if loot were free a party would simply fill every slot with potions", so
+it stays a question. Each member adding one as they're picked, and the counts not being
+saved, are cheap to change.
 
 ## Change: Buff potions are packed for a dive and come back at its end, for now
 
@@ -651,21 +671,22 @@ the raid.
 Potions take up the party's carrying capacity, and they're added to it at the start of
 the raid.
 
-A buff potion takes one slot, the same as a healing potion, and counts as a potion
-everywhere slots are counted, the room counted at the dive's end included. For a dive,
-the player chooses how many of each buff kind each member packs while planning the party,
-and going in or re-entering packs exactly those from the stores. Every kind starts at none
-for each member. A member's potions of every kind together never pass their slots, and the
-party's total of a kind never passes what the stores hold of it; while choosing, the
-player sees what's left of each kind in the stores and how many of the member's slots are
-still free. For now a played mission packs no buffs, and no buff drops as loot on a dive.
+Buff potions go in the raid's pile with the healing ones, and count as potions wherever
+the pile is counted, its limit included. For a dive, the player chooses how many of each
+buff kind at each rank the party packs while planning it, and going in or re-entering
+packs exactly those from the stores. Every kind starts at none. The pile never holds
+more of a kind at a rank than the stores hold of it, and a dive whose plan asks for more
+of a buff kind at a rank than the stores now hold is refused before anything is spent.
+While choosing, the player sees how many of each kind at each rank the stores hold and
+how many the party has packed out of its limit.
+For now a played mission packs no buffs, and no buff drops as loot on a dive.
 
-When the raid ends, every buff left unused goes back to the stores, a dead member's too,
-and one used stays gone. If the whole party falls on a dive, every buff packed for it is
-lost.
+When the raid ends, every buff left unused goes back to the stores, and one used stays
+gone. If the whole party falls on a dive, every buff packed for it is lost.
 ```
 
-**Why:** The game is built this way, carrying buffs the way it carries healing potions.
+**Why:** The game is built this way, carrying buffs in the same pile as healing potions,
+the user's "One shared pile no longer slotted item." (2026-12-03).
 The original's "A potion takes 1 slot" doesn't say whether a buff counts as one, and
 nothing says how buffs are packed or where the unused ones go. A played mission packing
 none, and no buff dropping as loot, are defaults the build chose, not yet the user's word,
@@ -727,8 +748,6 @@ lose all the gold found since the last rest area, and the two may not agree.
   end-of-dive screen say which pieces were lost?
 - Is a floor's set of monsters the same every dive, or new each time?
 - When does a floor count as reached, for the deepest floor reached?
-- "The last rest area reached": is that the deepest rest area ever reached, or the one the
-  most recent dive reached?
 - While a dive is in progress, can the player leave it for the guild hall — hire, shop,
   change gear — and come back to it?
 - If a dungeon is deeper than its last rest area, what happens when the bottom floor is
@@ -738,7 +757,8 @@ lose all the gold found since the last rest area, and the two may not agree.
 **Why:** The dive is built with a default for now on each of these but the last, in the
 changes above and, for a dead member's gear, in Equipment's change "A dead member's gear
 takes a slot a piece, for now": one slot a piece, pieces coming home in pick order,
-weapon then armour then shield, the room counted as the dive ends, and no change to the
+weapon then what is in the accessory slots, the room counted as the dive ends, and no
+change to the
 end-of-dive screen. None of the docs settles them. The last is open because nothing
 says; the starting dungeon's depth is set to end on a rest area, so it doesn't come up
 yet. The pending "A question on what gold a retreat keeps" change to this list is
@@ -787,19 +807,25 @@ above are unchanged.
 
 ```
 - How far can a training mission level a member?
-- During a raid, does each member drink only from the potions in their own slots, or does
-  the party share them?
 - Does a played mission pack healing potions into slots the way a dive does?
 - Do potions and loot compete for slots during the dive, or only on the way out?
+- When a member is taken off the party while it's planned, does the healing potion
+  picking them added go back to the stores?
 ```
 
-**Why:** The game is built with a default for now on the first two, in "Healing potions
-are packed at the start of a raid and come back at its end, for now": each member
-drinking from their own, and a played mission, which has no planning step, packing one
-each in pick order while the stores last, where a dive packs what the player chose. The
-last has a default too, in "For now a dive drops ore, herb and healing potions, and gear
-on set floors": loot takes room only on the way out, counted as the dive ends. The
-pending changes to this list above are unchanged.
+**Why:** Answered 2026-12-03: "One shared pile no longer slotted item." — the party
+shares one pile, which settles whether each member drinks only from their own slots.
+Answered 2026-12-04: "I think 5 per member is to much. Maybe 1 per member where the
+porter gives a large advantage with +10 potions or something like that." — the pile
+holds at most 1 potion for each member, plus 10 for each Porter, which settles how many
+a party can pack. The game is built with a default for now on the rest, in "Healing
+potions are packed at the start of a raid and come back at its end, for now": a played
+mission, which has no planning step, packing one healing potion for each member sent
+while the stores last, where a dive packs what the player chose; and a member taken off
+giving one healing potion back. The question on potions and loot has a default too, in
+"For now a dive drops ore, herb and healing potions, and gear on set floors": they never
+compete, since loot takes room only on the way out, counted as the dive ends, and the
+potions take none of it. The pending changes to this list above are unchanged.
 
 ## Change: Questions on loot
 
@@ -927,8 +953,9 @@ them. The pending changes to this list above are unchanged.
 
 **Why:** The game is built with a default for now on each of these, in "How a dive finds a
 weapon or armour piece, for now" and Equipment's change "For now a mission yields only
-gold, and a dropped piece is the dungeon's rank": even odds and never a shield, any of the
-six types at even odds, the dungeon's rank with the range sliding deeper down, the pieces
+gold, and a dropped piece is the dungeon's rank": even odds and never a shield, a weapon
+of any of the six types and armour of any of the six armour types that aren't shields,
+each at even odds, the dungeon's rank with the range sliding deeper down, the pieces
 before the loot and the deepest first, and a piece again each time the floor is cleared.
 None of the docs settles them. The original's own questions on how many pieces drop and
 on throwing something away are unchanged. The pending changes to this list above are
@@ -939,7 +966,7 @@ unchanged.
 > Proposed 2026-11-20 · for review
 
 **Where:** `## The Dungeon Board`, the paragraph beginning "The dungeon board is also
-where the player enters a dungeon" (a new paragraph after it)
+where the player enters a dungeon" (its last words reworded, and a new paragraph after it)
 
 **Now says:**
 
@@ -952,25 +979,27 @@ the last rest area reached.
 
 ```
 The dungeon board is also where the player enters a dungeon, and where they re-enter at
-the last rest area reached.
+any rest area reached so far.
 
 The guild keeps three saved teams, Team 1, Team 2 and Team 3, saved with the guild. A
 saved team is who goes and the spot each one stands on. While planning a party, the
 player can pick a saved team, which fills the grid with its members on their saved spots
 in place of whatever was planned, and the player edits from there. A team can be picked
 only when every member in it is available — still in the guild, not injured and not out
-on a mission; one that isn't shows but can't be picked. During a dive, between battles
-and at a rest area, the player can save the party into any of the three, over whatever
-it held: the members still alive, on the spots they stand on now. A saved team holds no
-potions, so each member starts at one, as anyone picked does.
+on a mission; one that isn't shows but can't be picked. A party is saved into a team on
+the second planning step, where it's arranged on the grid: the player can save it into
+any of the three, over whatever it held, with the members picked on the spots they stand
+on. A team is never saved during a dive. A saved team holds no potions, so picking it
+adds one healing potion to the party's pile for each member, in saved order, as picking
+anyone does.
 ```
 
 **Why:** The user, 2026-11-18: "I also what a place where i can save team formations.
 give me 3 slots to save 3 team formations. a fomratoin is available to select for a
 dongeon if all members in that team are available. clicking the formation auto populates
-those characters for the doungon dive. While in the doungon dive you should be able to
-save a formation to one of the 3 slots. for next time." The game is built this way. No
-doc has saved teams. What "available" means, and a saved team holding no potions, are
+those characters for the doungon dive." Where a team is saved, 2026-12-03: "The Dive
+screen should not have the save formations it should be on the Arragned screen." No doc
+has saved teams. What "available" means, and a saved team holding no potions, are
 defaults the build chose, not yet the user's word, and cheap to change.
 
 ## Change: Questions on the floor power budget

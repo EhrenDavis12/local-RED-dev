@@ -10,7 +10,9 @@ Reply under each question, or by number (e.g. "1: 110, 3: A"). Skip any you want
 
 ### Loot and carrying
 
-Capacity is counted in slots: every member carries 5, and a healing potion, a buff potion or an item of loot takes 1 slot each.
+Capacity is counted in slots: every member carries 5, and an item of loot takes 1 slot.
+Potions are one pile for the whole party, holding at most 1 for each member, plus 10 for
+each Porter.
 
 3. **A dead member's gear.** When a member dies in the dungeon, how does their gear get
    home? Going ahead with B, one slot a piece. (Fairly easy to change.)
@@ -125,14 +127,6 @@ is built yet; the build waits on these.
 
     **Answer:**
 
-24. **The shop at E rank.** What does the shop sell once the guild is E rank? The
-    equipment doc gives prices only for F-class gear. (Cheap to change.)
-    - A: Keep selling F-class gear until E-class gear gets prices.
-    - B: The shop is empty of gear.
-    - C: E-class gear at placeholder prices.
-
-    **Answer:**
-
 ### Finding dungeons
 
 The docs say dungeons are found through the mission board — a 1 in 100 chance on an
@@ -176,10 +170,10 @@ The five buff potions — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and 
 are in the game. The player uses one from the battle screen and it helps the whole party
 for the rest of that fight.
 
-30. **Buffs at the shop.** Buffs come from the Alchemist, who isn't in the game yet.
+30. **Buffs at the shop.** Buffs come from the Alchemist, who brews nothing yet.
     Going ahead with: the shop sells all five from the start, 30 gold each and God's Wish
-    40, and every one raises its stat by a fixed 3 (God's Wish turns 2 Falses into
-    Trues). Fine? (Cheap to change.)
+    40, every one F rank, raising its stat by 2 to 5, rolled when it's used (God's Wish
+    turns 2 Falses into Trues). Fine? (Cheap to change.)
 
     **Answer:**
 
@@ -194,12 +188,6 @@ for the rest of that fight.
     2 extra ones. Going ahead with: when a True is drawn, an extra one is used up first, so
     the member's own Trues are kept for later fights. Or should it be either one at
     random? (Cheap to change.)
-
-    **Answer:**
-
-33. **Whose buff gets used.** When several members carry the buff being used, going ahead
-    with: it comes from whoever was picked first for the party. That decides whose slot is
-    free for loot at the end of the dive. Fine? (Cheap to change.)
 
     **Answer:**
 
@@ -267,8 +255,9 @@ say.
 
     **Answer:**
 
-42. **Whose kind.** A piece is the weapon or armour of one combat type. Going ahead
-    with: any of the six types, at even odds. Or should it be the type of one of the
+42. **Whose kind.** A weapon belongs to one combat type; any diver can wear any armour.
+    Going ahead with: a weapon of any of the six types, or one of the six armour types
+    that aren't shields, at even odds. Or should it be the type of one of the
     floor's own monsters, or of someone in the party, so it's gear the party can use?
     (Cheap to change.)
 

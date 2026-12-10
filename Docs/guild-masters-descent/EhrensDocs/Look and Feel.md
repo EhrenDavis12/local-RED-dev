@@ -226,7 +226,9 @@ the best". Asset:
 - Porter, design 4 (animation item #117), "for now".
 - Blacksmith, design 2 with the hammer fix (animation item #176):
   `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/blacksmith/basekey_v1/`.
-- Alchemist, design 3 (animation item #120).
+- Alchemist, design 3 (animation item #120). Not in the game yet, so the Alchemist draws
+  the missing-art stand-in wherever it's drawn — in battle, its portraits and the lists'
+  round avatars.
 - Cleric, design 1 with healing stance 4 (animation items #178 and #183).
 - Scout, Pathfinder column 2, spyglass off (animation item #207):
   `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/scout/design_v5/`.
@@ -280,8 +282,9 @@ and
 `/Users/ehrendavis/work/local-RED-dev/src/unity-side-scroler/sideScrollerBattles/Assets/Annie/KnifeFx/`.
 
 **Enemy death dissolve.** The hurt pose dissolves into particles from the head down. It is
-used for any character with no death animation of its own. The user: "Enemy death is good
-approved". (animation item #81). Assets:
+used for any character with no death animation of its own; a figure drawn as the
+missing-art stand-in has no pose to dissolve, so it dims instead. The user: "Enemy death
+is good approved". (animation item #81). Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/unity-side-scroler/sideScrollerBattles/Assets/Annie/EnemyDeath/`.
 
 **Mage fire arrow, v1.** The user, 2026-11-12: "can be approved for now". (animation item
@@ -308,10 +311,18 @@ clip:
 
 ## Menus and the scroll
 
-**The One Rod scroll.** R04 One Rod is the house style for every menu and button. The user,
-2026-10-29: "R04 One Rode is our choice for all our menus and buttons… apply it to any
-menue items we create when building in unity" (animation items #38 and #49). Assets:
-`/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/scroll_v3/R04_OneRod/`.
+**The menu screens.** The menus are the UI redesign of 2 December: information blocks
+are flat parchment panels, light parchment cards with a thin inked edge and no rod, and
+only buttons are scrolls, each with a wooden rod on its left edge. Screen titles are large
+ink lettering with a hand-ruled line under them, never a scroll. A red scroll is the
+screen's one main action, or Back; gold is whatever is selected, chosen or in use; a
+parchment scroll is a secondary action. A button that can't be pressed keeps full-strength
+ink and wears a dashed outline. Detail you read and close opens in a drawer from the
+right; anything that changes the game or needs a choice opens in a pop-up that only its
+own button closes. The user, 2026-12-03: "keep the new menu screens designs." The spec, the screen
+pictures and the exact sizes and colours:
+`/Users/ehrendavis/work/local-RED-dev-2/.claude/systems/forge/queue/refs/ui-redesign-2026-12/`
+(DESIGN_SPEC.md, SCREENS.md, tokens.json, screens/).
 
 **Scroll animation.** Made by code: the rod rolls across while the writing stays still,
 0.8 seconds each way, and closing is opening reversed. The user: "The scroll animation is
@@ -320,7 +331,7 @@ amazing approved" (animation item #74). Assets:
 and
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/unity/scroll_unroll/take_A/`.
 
-**Screens.** The map is the main menu, and each building opens its own scroll page. There
+**Screens.** The map is the main menu, and each building opens its own screen. There
 is no title screen; the user: "No not needed for now" (animation item #113). The picks are
 settings 4, about 6, character select 8 and shop 10. Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/screens_v1/`.
@@ -338,12 +349,15 @@ in normal, pressed and selected states (animation item #223). Still in review, n
 approved:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/game_ready_v1/`.
 
-**Readable text and spacing.** One global minimum text size that every text in the game
-obeys, no exceptions: cap height 32 px on a 2340x1080 phone for any text, 36 for button and
-tab labels, 44 for titles (provisional; not yet checked on a device). Text never shrinks to
-fit below it: a label that doesn't fit gets a wider scroll or shorter words. There is no
-faded or 0.6-alpha ink, and disabled words keep at least 3:1 contrast. A scroll holds only a
-page, a title, a one-action button (two words at most) or an icon pick. Status, stats,
+**Readable text and spacing.** On the redesigned menu screens no text is smaller than
+42 px (14 pt) on a 2532x1170 phone, and a badge or tag goes down to 34 to 38 px only
+inside a pill. Every other text in the game obeys one minimum text size, no exceptions:
+cap height 32 px on a 2340x1080 phone for any text, 36 for button and tab labels, 44 for
+titles (provisional; not yet checked on a device). Text never shrinks to fit below its
+minimum: a label that doesn't fit gets a wider scroll or shorter words. There is no
+faded or 0.6-alpha ink, and disabled words keep at least 3:1 contrast. On the redesigned
+screens a scroll is only ever a button; elsewhere a scroll holds only a page, a title, a
+one-action button (two words at most) or an icon pick. Status, stats,
 prices, reasons and long text go on the page paper: Buy, Hire and Send say only the action,
 the price sits on the paper above, and a red "Need 80 gold" line sits on the paper when
 gold is short. Every text and every image on a scroll is padded on all four sides inside
@@ -369,6 +383,29 @@ global min text value so we stop displaying unreadable text." (animation item #2
 item #104). Measurements and the mock sheet:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/ui_review/242/`
 (REPORT.md, sheet.png).
+
+**The Potions pop-up.** On the Arrange step the team's Potions pop-up has a card for each
+kind, the healing potion and the five buffs, at F, and after each a card for every higher
+rank of that kind the stores or the team's plan hold. Each card has a stepper of the
+team's own count of that kind at that rank and how many of it the stores hold. A card
+above F says its rank after the name, as "Healing potion (E)"; an F card says no rank. A
+gold "n of max packed" chip sits under the title: the pile's total, every kind and rank
+counted, out of the most the team can pack, 1 for each picked member plus 10 for each
+Porter among them. No text says the potions are shared out among the members or held by
+one, since the team packs one pile. For now the line under the title keeps the approved
+redesign's words, "Members drink them by themselves in battle".
+
+**The Shop.** The Shop is built to screen 2 of the menu package of 8 December. The user,
+2026-12-08: "Lets make sure we have each of these and lets move forward creating all the
+tickets for these pages and start working it." (queue item #243). Approved under the
+user's standing approval. The screen pictures:
+`/Users/ehrendavis/work/local-RED-dev-2/.claude/systems/forge/queue/refs/ui-redesign-2026-12b/screens/`.
+For now, as going-ahead defaults the user can still change: once the guild is above rank
+F, each class of an item is its own card, F first, each with a small line naming its
+class, as "Class E"; after a buy the detail panel says "Bought: Axe", and after a sale
+"Sold: Axe for 30 gold"; the Sell side still lists Potions, with a count of 0 and the line
+"Potions can't be sold back"; and when gold is short, a red "Need 80 gold" line stands
+where the gold left after buying would show.
 
 ## Map
 
@@ -405,14 +442,28 @@ Assets:
 and
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/icons_currency/crystal/`.
 
-**What the game carries.** Only the pictures the game draws: the gear icons, the shields
-for the Tank's shields, and the red round flask, which is the health potion. The rest are
-left out of the game and out of the shop — the food and the jug, the ring, the amulet,
-the key, the chest, the scroll, the boot, the curved sword, the arrows, the crystal and
+**What the game carries.** Only the pictures the game draws: the gear icons, the shield
+for the Shield, the boot for Boots, and the red round flask, which is the health potion.
+The rest are left out of the game and out of the shop — the food and the jug, the ring,
+the amulet, the key, the chest, the scroll, the curved sword, the arrows, the crystal and
 the other two flasks. The user, 2026-11-14: "remove the 21 pictures that nobody uses we
 don't need them them from the shop too". Ore, herb and the five buff potions have no
 picture yet, so the victory list, the shop and the battle screen draw each as the
 missing-art stand-in, a bright yellow shape with its name on it.
+
+**Shield and armour pictures.** The Shield wears the purple shield with the gold cross,
+and Platemail wears a picture of armour, never a shield. The user, 2026-11-30: "move the
+nights shield to represent his shield and not his armor" (queue item #135). Every armour
+type wears a picture already made: the old armour kinds' pictures for the armours, and
+boot B1 for Boots. The user, 2026-12-03: "we can do there armor types and pull them from
+what we already created". The Tower shield has no picture yet and draws the missing-art
+stand-in.
+
+**Accessory pictures.** The five accessories — Ring of Might, Ring of Swiftness, Ring of
+Insight, Amulet of Vigour and Lucky Charm — get pictures of their own from annie, in the
+potion icons' style and at their size. The user, 2026-12-03: "I can approve of these 5.
+and go ahead ask annie to build it. do the same styleing as our potion icon. Build those
+at the same." Until they're approved, each draws the missing-art stand-in.
 
 ## Palette
 
@@ -452,3 +503,10 @@ fill-in buckets of animation item #185 are unheard and not approved.
 - How tall is the bush in front of the front row?
 - What vertical bar size do the back rows get? (The approved data is in pixels at scene
   scale.)
+- The Potions pop-up's line under the title says "Members drink them by themselves in
+  battle", but the whole team drinks from one pile, and a member drinks on their own only
+  with Auto on. Keep it, or change it?
+- The Potions pop-up names a card above F with its rank, as "Healing potion (E)", and an
+  F card with no rank. Should the F cards say "(F)" too?
+- The battle screen's drink and buff buttons each show one count, every rank of the kind
+  together. Should they show a count for each rank instead?

@@ -917,23 +917,26 @@ When a member's cooldown comes up, the player can have it drink a healing potion
 instead of attacking — drinking costs that attack.
 
 The player has a member drink by ordering it while the fight runs: any living party
-member holding a potion can be ordered to, a specialist too, and the order can be taken
-back until it's used. It's used at the member's next cooldown, in place of the attack
-that cooldown brings, and the member drinks one potion from their own slots. An order
-ends when it's used or taken back, when the member dies, or when the battle ends.
+member can be ordered to while the party's pile holds a healing potion, a specialist too,
+and the order can be taken back until it's used. It's used at the member's next
+cooldown, in place of the attack that cooldown brings, and the member drinks one potion
+from the pile. An order sets no potion aside. It ends when it's used or taken back, when
+the member dies, when the battle ends, or, for now, when the pile's last healing potion
+is drunk.
 
 Drinking costs the attack and nothing else. The member strikes no one and stays on their
 own spot, wears no weapon, charges no bar, and pulls no Luck token, so no free attack
 follows; their next cooldown then starts as it would after an attack. A drink is one of
-the member's own cooldown cycles for any lasting effect they cast. A drink never takes a
-member past their maximum health, and a member at full health can still be ordered to
-drink: the potion and the attack are used up and nothing is healed.
+the member's own cooldown cycles for any lasting effect they cast. A drink heals a number
+rolled in its potion's band as it's drunk, never past the member's maximum health. A
+member at full health can still be ordered to drink: the potion and the attack are used
+up and nothing is healed.
 
 For now:
 
 - A member standing in a Mage's field takes the field's hit first, as it would before an
-  attack, and drinks after it. If the field kills them, they drink nothing and keep the
-  potion.
+  attack, and drinks after it. If the field kills them, they drink nothing and the potion
+  stays in the pile.
 - A close-range member whose attack is already waiting when the drink is ordered drinks
   as soon as they're back on their own spot, in the place the waiting attack had. Only
   their own absence holds a drink, never their target's.
@@ -942,19 +945,23 @@ For now:
 - A drink never spends a taunt. A taunt is spent only by an attack that's made, so it
   keeps for the member's next one.
 - Nothing is drunk without an order. With Auto on in a dive, any party member below 30%
-  of their maximum health who still holds a potion has a drink ordered for them, a Cook
-  or a Porter too, and it's used at their next cooldown like any other order. The 30% is
-  a placeholder. Auto never takes a drink order back. If the player takes back the drink
-  while the member is still below 30% and holds a potion, Auto orders the drink again
-  straight away.
+  of their maximum health has a drink ordered for them while the pile holds a healing
+  potion, a specialist too, and it's used at their next cooldown like any other
+  order. When two are low at once, the one whose cooldown comes first drinks first, and
+  the other drinks only if a potion is left. The 30% is a placeholder. Auto never takes
+  a drink order back. If the player takes back the drink while the member is still below
+  30% and the pile holds a healing potion, Auto orders the drink again straight away.
 - A drink that's ordered but not yet drunk isn't saved, so it's lost if the game closes.
 - On the battle screen each fighter's skill button — up to four, the fourth following
   whichever fighter the player last tapped — has a drink button under it for the same
-  member, showing how many potions they hold; pressing it orders the drink or takes it
-  back. The Cooks and Porters share one drink button, at the end of that row, which
-  starts on the first of them in the party and follows whichever one the player last
-  taps. An order stands when its member leaves the button. A drink button can't be
-  pressed while the fight is paused, for a fallen member, or for one with no potion left.
+  member, showing how many healing potions the pile holds, every rank together — for now
+  just the number when the battle starts with 10 or more, and an "x" before it, as "x3",
+  when it starts with
+  fewer; pressing it orders the drink or takes it
+  back. The specialists share one drink button, at the end of that row, which starts
+  on the first of them in the party and follows whichever one the player last taps. An
+  order stands when its member leaves the button. A drink button can't be
+  pressed while the fight is paused, for a fallen member, or while the pile has none.
 ```
 
 **Why:** The original says the player can have a member drink instead of attacking when
@@ -969,8 +976,16 @@ are defaults the build chose, not yet the user's word, proposed as questions in
 "Questions on drinking a potion". The battle screen's drink buttons and drinking under
 Auto are built this way too. Nothing in the docs says Auto drinks at all; drinking below
 30%, and Auto ordering the drink again over the player's own tap, are defaults the build
-chose, not yet the user's word, proposed as questions there as well. The Cooks' and
-Porters' shared button is a default too, and cheap to change.
+chose, not yet the user's word, proposed as questions there as well. The specialists'
+shared button is a default too, and cheap to change. Drinking from the party's
+one pile is the user's, 2026-12-03: "One shared pile no longer slotted item." Every
+standing order ending with the pile's last healing potion, Auto drinking from the pile
+with the first cooldown first, and the count showing just the number from 10 up are
+defaults the build chose, not yet the user's word, proposed as questions in "Questions
+on drinking a potion"; the count's look is cheap to change. The heal rolled in the
+potion's band is in Specialists' change "Every potion carries a rank, and its amount is
+rolled when it's used, for now"; the count taking every rank together is a going-ahead
+default, cheap to change, proposed as a question in Look and Feel.
 
 ## Change: Questions on drinking a potion
 
@@ -1000,12 +1015,22 @@ Mage's field damages a character"
 - With Auto on, below what share of their health does a member drink a potion?
 - With Auto on, when the player takes back a drink Auto ordered, does the player's choice
   hold, or does Auto order the drink again?
+- When the party's pile is down to its last healing potion and two members have a drink
+  ordered, should the first to drink end the other's order, or should an order set a
+  potion aside as it's placed?
+- With Auto on, when two members are low and the pile holds one healing potion, which of
+  them drinks it?
+- Every drink button shows the party's pile, which can pass 20. Should the count show
+  just the number when the battle starts with 10 or more, always just the number, or
+  once somewhere on the battle screen with bare flasks on the buttons?
 ```
 
 **Why:** The game is built with a default for now on each of these, in "Drinking a
 potion is an order used at the next cooldown, for now": a member can drink at full
-health, a drink leaves the taunt standing, Auto drinks below 30%, and Auto orders the
-drink again over the player's tap. The pending changes to this list above are unchanged;
+health, a drink leaves the taunt standing, Auto drinks below 30%, Auto orders the drink
+again over the player's tap, the pile's last potion ending every other order, Auto's
+first cooldown drinking first, and the count showing just the number from 10 up. The
+pending changes to this list above are unchanged;
 these go at the end of the list, after the original's last entry.
 
 ## Change: A new Rogue's worked cooldown is 71 ticks
@@ -1239,9 +1264,13 @@ The player can use a buff at any moment the fight is running. Like a formation c
 use takes no fight time: it costs no one an attack or a cooldown, charges no bar and
 pulls no Luck token. It takes effect between two ticks, once whatever is due on the tick
 in progress has resolved; if the battle ends first, nothing is used. It takes one potion
-of its kind from a living member holding one, and reaches every party member alive at
-that moment, a specialist too, for the rest of that battle. No one is reached later, no
-monster is reached at all, and a fallen member's buffs can't be used.
+of its kind from the party's pile, and reaches every party member alive at that moment,
+a specialist too, for the rest of that battle. No one is reached later, and no monster
+is reached at all. A use can be taken only while the pile holds one of its kind that no
+use still waiting has spoken for. A stat buff's raise is rolled once, in its potion's
+band, as the use takes effect, and every member it reaches gets that same raise. Using
+a kind that's already running replaces the running raise with the new roll, even a
+lower one.
 
 A buff's raise counts everywhere the battle reads that stat: damage, defence, each
 cooldown wait, the support ring's help, which of two attacks ready on the same tick goes
@@ -1253,23 +1282,27 @@ keeps its place in the order.
 For now:
 
 - Auto never uses a buff. Only the player does.
-- When more than one living member holds the kind being used, it comes out of the first
-  of them in the order the party was picked, so theirs is the slot freed for loot.
-- On the battle screen there's one button for each buff kind the living party still
-  holds, showing how many are left. Pressing it uses one. A buff button can't be pressed
-  while the fight is paused.
+- On the battle screen there's one button for each buff kind the pile still holds at
+  any rank, showing how many are left, every rank together, less the uses still
+  waiting. Pressing it uses one. A buff button can't be pressed while the fight is
+  paused.
 ```
 
 **Why:** The original says the player uses a buff while the fight runs, that it costs no
 member an attack, and that it reaches every member of the party, but not when in the
 fight it lands, whether the fallen or the monsters are reached, whose potion it uses, or
 which of the battle's uses of a stat its raise counts in. The combat engine is built this
-way. Auto never using a buff, whose potion is used, and the raise counting in the support
+way. A use coming out of the party's one pile is the user's, 2026-12-03: "One shared pile
+no longer slotted item." Auto never using a buff, and the raise counting in the support
 ring's help, the same-tick order and Shields Up are defaults the build chose, not yet the
 user's word, proposed as questions in "Questions on buff potions". Rock Skin never
 reaching health is the original's own, in Specialists' `## The Alchemist`. The buttons are
 cheap to change; where they sit, and how a running buff is shown, are left to the look of
-the game.
+the game. The raise being rolled once for every member it reaches, and a new roll
+replacing a running one even when it's lower, follow Specialists' `## The Alchemist`:
+"raises its stat by a number rolled" and "Using the same buff again replaces what's
+already running". The count taking every rank together is a going-ahead default, cheap
+to change, proposed as a question in Look and Feel.
 
 ## Change: A God's Wish's Trues are drawn first and turn back when the battle ends, for now
 
@@ -1338,8 +1371,6 @@ what's already running".
 - The Tank's Shields Up figure is his Constitution plus a roll of his armour, given to the
   allies behind him as defence. Rock Skin reaches defence only — does it reach that
   figure?
-- When several living members hold the kind being used, whose slot does it come out of?
-  It decides whose slot is free for loot at the dive's end.
 - After God's Wish, a member's bag holds its own Trues and up to 2 converted ones. When a
   True is drawn, which is spent — a converted one first, or either at random?
 - Does Auto ever use a buff potion, and if so, when?
@@ -1348,6 +1379,6 @@ what's already running".
 **Why:** The game is built with a default for now on each of these, in "Using a buff
 potion mid-fight, for now" and "A God's Wish's Trues are drawn first and turn back when
 the battle ends, for now": the help, the same-tick order and Shields Up all read the
-raised stat, the first holder in pick order gives up the potion, a converted True is
+raised stat, a converted True is
 spent first, and Auto never uses a buff. The pending changes to this list above are
 unchanged; these go at the end of the list, after them.
