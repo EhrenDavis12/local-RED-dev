@@ -255,16 +255,18 @@ crafter in the guild produces better than the shop's baseline.
 
 The shop sells every class from F up to the guild's rank: a guild at rank F buys class F
 gear, and a guild at rank E buys class F or class E. Each class costs double the class
-below it, and the doubling is a placeholder, to be balanced later. Potions are the
-exception: the shop sells them at F rank only.
+below it, and the doubling is a placeholder, to be balanced later. Potions are sold the
+same way: every rank from F up to the guild's rank, each rank at double the rank below.
 ```
 
 **Why:** The user, 2026-12-08: the shop sells every class from F up to the guild's rank,
 each class at double the price of the one below, as `## Where Gear Comes From` already
 has it ("doubling each class"), the doubling kept in the game's tuning file as a
-placeholder. Potions stay at F rank, as in "For now the shop sells healing potions and the
-five buffs". The game is built this way. No guild rises above rank F yet, so for now the
-shop sells class F alone.
+placeholder. The game is built this way. No guild rises above rank F yet, so for now the
+shop sells class F alone. Potions are sold the same way, the user's answer of 2026-12-09,
+"I think its C.Both": the shop sells every rank up to the guild's, and the Alchemist
+brews them too; their prices at F are in "For now the shop sells healing potions and the
+five buffs".
 
 ## Change: Each member carries one weapon and three accessory slots
 
@@ -456,28 +458,31 @@ armoured type has.
 The weapon the Rogue carries adds less damage than the Fighter's.
 
 For now the shop sells every potion the guild can get: healing potions, and the five
-buffs — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and God's Wish. A healing
+buffs — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and God's Wish. At F a healing
 potion costs 20 gold, each of the four stat buffs 30 and God's Wish 40, placeholders to be
 balanced later, and every potion bought goes into the guild's stores. A potion can't be
-sold back to the shop. Every potion the shop sells is F rank, and rolls its amount in
-the F band when it's used, like any other F potion: a healing potion heals 10 to 25
-health points, and a stat buff raises its stat by 2 to 5.
+sold back to the shop. The shop sells every rank of each from F up to the guild's rank,
+each rank at double the price of the rank below, and a shop potion rolls its amount in its
+rank's band when it's used, like any other potion of that rank: an F healing potion heals
+10 to 25 health points, and an F stat buff raises its stat by 2 to 5.
 ```
 
 **Why:** The originals say how a healing potion goes into a dive, how a member drinks one
 and how much it heals, and what the five buffs do, but not where a guild gets a potion
-before its Alchemist brews; for now the shop sells them, and holding an Alchemist, who
+besides its Alchemist's brewing; the shop sells them, and holding an Alchemist, who
 brews nothing yet, changes nothing there.
 The user, 2026-11-24, on the buffs: "build them now if nothing is blocking". The prices
 are kept in the game's tuning file with the other placeholders. Selling one back is a
 default the build chose, not yet the user's word, and it's proposed as a question in
-"Questions on shields and potions". The shop selling potions at F rank only is the
-user's, 2026-12-08. A shop potion rolling its amount in the F band as it's used is the
-user's, 2026-12-04, approving potion ranks: "If you have the docs to support it yes!";
-how a potion rolls is in Specialists' change "Every potion carries a rank, and its
-amount is rolled when it's used, for now". The Alchemist's Intelligence and Luck place a
-brewed potion inside its band; nothing brews yet, so each shop potion rolls across the
-whole F band. The shop selling the buffs and their prices are defaults the
+"Questions on shields and potions". The shop selling every potion rank up to the guild's,
+each at double the one below, and the Alchemist brewing them too, is the user's,
+2026-12-09: "I think its C.Both". A shop potion rolling its amount in its rank's band as
+it's used is the user's, 2026-12-04, approving potion ranks: "If you have the docs to
+support it yes!"; how a potion rolls is in Specialists' change "Every potion carries a
+rank, and its amount is rolled when it's used, for now". The Alchemist's Intelligence and
+Luck place a brewed potion inside its band; nothing brews yet, so each shop potion rolls
+across its rank's whole band. No guild rises above rank F yet, so for now the shop sells
+F potions alone. The shop selling the buffs and their prices are defaults the
 build chose, not yet the user's word, proposed as a question in Open Questions. Using a
 buff is in Combat's change "Using a buff potion mid-fight, for
 now", and carrying one in The Dungeon's change "Buff potions are packed for a dive and
