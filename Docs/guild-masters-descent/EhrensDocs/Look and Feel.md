@@ -337,9 +337,12 @@ settings 4, about 6, character select 8 and shop 10. Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/screens_v1/`.
 
 **Victory and Defeat pop-ups.** Victory 2 is a tall scroll with the loot as a written
-list. Defeat 9 is brown ink with hand-lettered Retry and Exit. Exit is red on a win and
-Retry is red on a loss; there is no loot on a loss. The user: "I'm picking two and nine"
-(animation items #77 and #83). Assets:
+list. It stays a scroll pop-up for now, and the scroll's width grows to fit the longest
+loot name in the list plus the margins, so a loot name never wraps; the user, 2026-12-11:
+"we could just control the width of the scroll depending on the items name". Defeat 9 is
+brown ink with hand-lettered Retry and Exit. Exit is red on a win and Retry is red on a
+loss; there is no loot on a loss. The user: "I'm picking two and nine" (animation items
+#77 and #83). Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/victory_v1/`,
 re-lettered in
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/font_v1/`.
@@ -375,9 +378,10 @@ even transparent margin, that margin is lowered rather than added to. When words
 fit, the scroll grows, wider or taller, and words never shrink below the floor; the one
 exception is a shop item name whose single word is too wide for its title size, which
 drops to body size. Stacked lines keep a clear
-gap between their ink, and nothing is drawn over a portrait. The font has no "#" and no
-middle dot, so menu text uses neither ("F-rank Fighter 2", "-" as the separator). Shop
-tiles show the icon and price only; the name is in the detail panel. The user approved the
+gap between their ink, and nothing is drawn over a portrait but its rank badge. The font
+has no "#" and no middle dot, so menu text uses neither ("F-rank Fighter 2", "-" as the
+separator). Shop tiles show the icon, its rank badge and the price only; the name is in
+the detail panel. The user approved the
 mocks 2026-11-15: "The mocks do look cleaner. Lets implament them." and "We should have a
 global min text value so we stop displaying unreadable text." (animation item #242, queue
 item #104). Measurements and the mock sheet:
@@ -484,11 +488,16 @@ potion icons' style and at their size. The user, 2026-12-03: "I can approve of t
 and go ahead ask annie to build it. do the same styleing as our potion icon. Build those
 at the same." Until they're approved, each draws the missing-art stand-in.
 
-**Potion ranks.** Every potion's picture wears its rank in a rank badge on its
-bottom-right corner, the same badge a member's portrait wears, wherever it's drawn: the
-shop, the Potions pop-up, the stores and the battle screen. The user, 2026-12-09: "And i
-would like to show the rank like we do with the character icons with the rank icon in
-the bottom right. DO the same for potions."
+**Rank badges.** One rule everywhere in the game. On a full picture, like a member's
+portrait or an item's art, the rank badge sits on the picture's bottom-right corner and
+overlaps it only a little. With a small icon, like a member's small round icon or a small
+item icon, the badge and the icon sit side by side, and the badge never covers the icon.
+Every potion wears its rank this way wherever it's drawn: the shop, the Potions pop-up,
+the stores and the battle screen's potion buttons. So do the Shop's other products and the
+loot in the victory list. The user, 2026-12-11: "The picture that the icon ranking is
+going over is a picture, then attach the icon image to the corner of that picture if the
+icon ranking is being attached to another icon like a players smaller round icon, then it
+should be put side-by-side." and "make that the standard rule throughout the application."
 
 ## Palette
 
