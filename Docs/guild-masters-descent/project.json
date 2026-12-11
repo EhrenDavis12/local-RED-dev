@@ -12,5 +12,12 @@
     "src/guildmasters-descent"
   ],
   "stack": "Unity / C#",
-  "docsReadOnly": false
+  "docsReadOnly": false,
+  "testing": {
+    "command": "src/guildmasters-descent/runtests.sh"
+  },
+  "forge": {
+    "docsReadOnly": true,
+    "docChanges": "Docs/guild-masters-descent/EhrensDocs"
+  }
 }

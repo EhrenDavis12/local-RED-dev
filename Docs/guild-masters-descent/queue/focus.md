@@ -54,6 +54,17 @@ injuries heal while the player is away.
 - **Weapons beat the new docs too.** User (2026-11-24): "weapons: Brute and tank now carry an
   axe and warhammer. This is tied to animations so im going to stick with it and I will let the
   other dev know to update his docs." So: the Brute's axe and the Tank's warhammer stay.
+- **Recruit stats beat the new docs too.** User (2026-12-09), on the recruiting board showing
+  exact stats where the originals say impression only: "I like to see the stats give me the
+  information."
+- **Armour stays as we built it.** User (2026-12-10), on the new docs putting armour back to
+  one kind per member type: "dont do this just yet lets keep what we have." So: any member
+  wears any armour in the three free slots, shields included, until the user says otherwise.
+- **Forge writes docs only in EhrensDocs.** User (2026-12-10): "If your in FORGE then the docs
+  you right go into "EhrenDocs" folder If you any other system then the docs go into the main
+  folder this. Is because the other Dev Roy is using his own system and our push to do this
+  affected him. ... But we as FORGE still want to only work in the EhrenDocs folder for any doc
+  edits."
 - **TestFlight deploys.** User (2026-11-24): "once you hit a good spot to deploy run the deploy
   to testflight." So: the desk runs `deploy-ios.sh beta` whenever main is at a good spot (new
   work merged, tests green, nothing half-done), without asking first.
@@ -92,6 +103,8 @@ design docs describe them.
 - Timed missions — out of the MVP for now (user, 2026-11-11).
 - Training missions — "will reintroduce that later" (user, 2026-11-11).
 - Battle framing with more ground and less sky — "hold off on making more ground and less sky just for now" (user, 2026-11-13).
+- More gear slots — "Eventaly we are going to build out equipment for more then just armor and wepon. We are going to build out Chests, pants, Gloves, Shoes, weapon, helmit. And provide stats to each of those." (user, 2026-11-30, agreed with the other dev).
+- A Blacksmith who runs the shop — "Im sure we should incorporate a blacksmith to realy do the shopping and a blacksmith level that will realy determin the quality of the items." (user, 2026-12-08).
 
 <!-- Ideas to keep, not to build yet. The mastermind never queues these; the user moves one
 to the queue by saying so. -->
