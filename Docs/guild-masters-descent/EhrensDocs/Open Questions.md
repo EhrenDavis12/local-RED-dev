@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Nothing in "Mission power and claiming a dungeon" is built, and neither is buying soul gems with real money, so those questions say "the proposal is" instead.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Finding a dungeon and claiming it aren't built, and neither is buying soul gems with real money, so those questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -380,14 +380,15 @@ so the two questions on it say what the proposal is rather than what the game do
 
 A mission has a hidden power in stat points, and the team sent is measured against it: at
 or above it the mission succeeds, below it the mission fails. A team's power is everyone's
-five base stats added up plus what their gear is worth. A mission that succeeds pays
-experience — half what the same stat points of enemies at the mission's rank would pay as
-kills — and one that fails pays none; a mission played as a battle and won pays that
-figure and its kills both. A mission has a 1 in 100 chance of finding a dungeon at its own
-rank or below, and a found dungeon brings a claim mission that has to be played to claim
-it. The hall's notice tells the player the experience a mission paid and the dungeon it
-found. Those are settled, and nothing below asks about them. None of this is built yet, so
-each question says what the proposal is rather than what the game does.
+five base stats added up plus what their gear is worth. A mission that's sent and
+succeeds pays experience — half what the same stat points of enemies at the mission's
+rank would pay as kills — and one that fails pays none; a mission played as a battle
+pays its kills and its gold, not that figure. A mission has a 1 in 100 chance of finding
+a dungeon at its own rank or below, and a found dungeon brings a claim mission that has
+to be played to claim it. The hall's notice tells the player the experience a mission
+paid and the dungeon it found. Those are settled, and nothing below asks about them. The
+hidden power and the experience are built; finding a dungeon and claiming it aren't, so
+those questions say what the proposal is rather than what the game does.
 
 57. **When the 1 in 100 is rolled.** The proposal is that it's rolled on a mission that
     succeeds, so a failed mission finds nothing — that's question 26 above, still
@@ -418,8 +419,8 @@ each question says what the proposal is rather than what the game does.
 
     **Answer:**
 
-61. **What the player sees of the hidden power.** The proposal is that the stated rank is
-    the only signal: the player never sees the hidden figure, or how far off the rank it
+61. **What the player sees of the hidden power.** Going ahead with the stated rank as the
+    only signal: the player never sees the hidden figure, or how far off the rank it
     sits, before sending. Fine, or should something hint at it — the board, a Scout, a
     guess? (Cheap to change.)
 

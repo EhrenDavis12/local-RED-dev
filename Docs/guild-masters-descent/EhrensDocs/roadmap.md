@@ -132,9 +132,10 @@ The dungeon board, finding and entering dungeons, and training missions.
   Dorms renamed the Barracks, soul gems as the second currency and where they come from,
   recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too,
   questions on soul gems, a mission's hidden power deciding it against the team sent, a
-  mission paying experience at half a dungeon's rate with a won played mission paying
-  both and the hall's notice saying what it paid and found, and a question on what the
-  player sees of a mission's power).
+  mission paying experience at half a dungeon's rate when it's sent, and the hall's
+  notice saying what it paid and found, a question on what the player sees of a
+  mission's power, how a mission's hidden power is drawn and what a team's gear is
+  worth, and how a sent mission's experience is shared and reported).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
   and a dropped piece is the dungeon's rank for now, the shop paying the same for a piece whatever its condition, repair costs gold
   only for now,

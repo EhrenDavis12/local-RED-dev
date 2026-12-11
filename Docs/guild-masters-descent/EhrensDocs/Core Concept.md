@@ -95,38 +95,31 @@ Divers and specialists can both go. A member already out on a mission, or in a d
 hasn't ended, can't be sent. Sending costs nothing, and for now a mission can't be called
 back early: once it's sent it runs its full length.
 
-For now how a mission goes is decided the moment it's sent. When a mission appears on
-the board it is secretly easier, as stated, or harder than its rank, and that sets its
-chance of failing; who is sent — their stats, type, gear or how many — counts for
-nothing. Because the outcome is fixed at sending, saving and loading, or how often the
-game is opened while it runs, can't change it.
-
-For now a mission that succeeds pays gold and nothing else — no items, no materials, no
-gear, and it never finds a dungeon. A mission that fails pays nothing, and every member
-sent comes home injured. A mission that ends while the player is away has already paid,
-or already injured its members, by the time they're back, and an injury from it has
-already healed by the time since the mission ended. No one dies on a mission, since no
-member is below F. A mission that's sent gives no experience, and it doesn't touch
-health or wear gear.
+For now a mission that succeeds pays gold and experience and nothing else — no items, no
+materials, no gear, and it never finds a dungeon. A mission that fails pays nothing, and
+every member sent comes home injured. A mission that ends while the player is away has
+already paid, or already injured its members, by the time they're back, and an injury
+from it has already healed by the time since the mission ended. No one dies on a
+mission, since no member is below F. A mission that's sent doesn't touch health or wear
+gear.
 
 For now, while a member is out on a mission they can't be taken on a dive, sent on
 another mission, be promoted or be dismissed — not until they're back. Their gear can
-still be put on and taken off while they're out, since the outcome is fixed at sending
-and never reads gear; it can't be changed while they're in a dive. The next time the hall
-is shown after a sent mission ends, a notice says how it went: the gold it paid, or who
-came home injured.
+still be put on and taken off while they're out, since the mission read it only as it
+was sent; it can't be changed while they're in a dive. The next time the hall is shown
+after a sent mission ends, a notice says how it went: the gold and experience it paid,
+or who came home injured.
 
 How many missions can run at once, how many the board offers, how often it restocks, how
-long a mission takes, what it pays and how likely each kind is to fail are all
-placeholders, to be balanced later.
+long a mission takes and what it pays are all placeholders, to be balanced later.
 ```
 
 **Why:** The user, 2026-11-14: "I need a way to send my guys out onto other missions to
 make money." That brings missions into the first version, and the game is built this
 way. Ranks above F stay out of the first version, the user's word on 2026-11-11.
-The original says what a mission is, what failing costs and what it pays. It doesn't say
-how the board fills, whether a mission's member count is exact, what decides the
-outcome, or what the player can do with a member who is away. Every "for now" in the
+The original says what a mission is, what decides it, what failing costs and what it
+pays. It doesn't say how the board fills, whether a mission's member count is exact, or
+what the player can do with a member who is away. Every "for now" in the
 new paragraphs is a default the build chose, not yet the user's word, and each one is
 proposed as a question in "Questions on missions' defaults". The existing paragraphs are
 unchanged: the longer-term design stands, with ranks above F, items, materials, gear,
@@ -148,8 +141,6 @@ claim missions, milestone quests and the Herbalist's and Miner's yield.
 
 ```
 - What changes at each rank from F to SSS?
-- What decides whether a mission succeeds or fails — do the members' stats, types, gear
-  or number count — and what does the backend variance move?
 - On a failed mission, are all the members injured or only some, and is any gold paid?
 - Does a mission need exactly its stated number of members, or at least that many?
 - Can a mission bring back gear in the first version?
@@ -285,8 +276,8 @@ doungon to make some chash on my own. Allow me to auto a mission whcih it curren
 or let me run through it. from the mission board." The game is built this way. Kills
 paying experience and gear wearing follow the originals' `## Levels and Experience` in
 Guild Members and `## Durability` in Equipment, which govern any combat, so "Missions are
-in the first version, as F-rank jobs that pay gold" now says its "no experience, no wear"
-covers only a mission that's sent. Having no timer departs from the original's "Missions
+in the first version, as F-rank jobs that pay gold" says only that a mission that's sent
+doesn't wear gear. Having no timer departs from the original's "Missions
 are timed", so it stays a question. Every "for now" here is a default the build chose, not
 yet the user's word, and each one is proposed as a question in "Questions on played
 missions". Answered 2026-11-24: the pause is only in a development build, so in the game
@@ -612,3 +603,102 @@ player can see what they're paying for.
 **Why:** The user's call: "I like to see the stats give me the information." The new
 recruiting board draws the exact numbers in the candidate's detail panel, and the game now
 shows them.
+
+## Change: How a mission's hidden power is drawn, and what a team's gear is worth
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## Missions`, the paragraph beginning "The team sent is measured against that
+power" (new paragraphs after it)
+
+**Now says:**
+
+```
+The team sent is measured against that power. A team's power is every member's five base
+stats added up, plus what their gear is worth, a piece being worth the middle of its
+rolled range — specialists counted the same as divers. A team at or above the mission's
+hidden power succeeds; a team below it fails. The team's power is read as the mission is
+sent and the outcome is fixed there, so nothing afterwards can change it: taking a
+member's gear off while they're away, saving and loading, and how often the game is opened
+while the mission runs all leave a mission already out exactly as it was sent.
+```
+
+**Proposed:**
+
+```
+The team sent is measured against that power. A team's power is every member's five base
+stats added up, plus what their gear is worth, a piece being worth the middle of its
+rolled range — specialists counted the same as divers. A team at or above the mission's
+hidden power succeeds; a team below it fails. The team's power is read as the mission is
+sent and the outcome is fixed there, so nothing afterwards can change it: taking a
+member's gear off while they're away, saving and loading, and how often the game is opened
+while the mission runs all leave a mission already out exactly as it was sent.
+
+A mission's hidden power is fixed the moment it appears on the board, and a mission
+that's sent keeps it. What the rank suggests is 30 points for each member the mission
+needs at F, doubling at each rank up the way an enemy's baseline cost does. The hidden
+power is a whole number of points drawn evenly from 50% below that to 50% above it, both
+ends included. The same figure says whether the mission turned out easier, as stated or
+harder: within 10% of what the rank suggests, either side and ends included, it's as
+stated; below that it's easier, and above it harder. The 30, the 50% and the 10% are
+placeholders; the doubling by rank is not.
+
+A piece's middle rounds up when it falls on an exact half, the same as an enemy's gear. A
+ring, the amulet or the charm has no rolled range, so it's worth the set amount it raises
+its stat by. Boots and a broken piece are worth nothing.
+```
+
+**Why:** The user, 2026-12-11, settled the suggested power and its doubling by rank, the
+spread, how the hidden power reads as easier, as stated or harder, and what rings, the
+amulet, the charm, boots and broken pieces are worth. The game is built this way. The
+original says the hidden power sits above or below what the rank suggests, and that a
+played mission's monster count goes by whether it turned out easier, as stated or harder,
+but not what the rank suggests, how far off it the power can sit, how that reads as
+easier or harder, or what a piece with no rolled range is worth. The half rounding up is
+the rule enemy gear already uses, in The Dungeon's change notes.
+
+## Change: How a sent mission's experience is shared and reported
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## Missions`, the paragraph beginning "The next time the hall is shown after a
+sent mission ends" (new paragraph after it)
+
+**Now says:**
+
+```
+The next time the hall is shown after a sent mission ends, a notice says how it went. A
+mission that succeeded reports the gold and the experience it paid, and, when it found a
+dungeon, that the dungeon is there and a claim mission for it is waiting on the board. A
+mission that failed reports who came home injured, and has no gold and no experience to
+report. The notice is for a mission that was sent: a mission played as a battle is
+reported by its own battle result instead, which is where the player sees how that one
+went.
+```
+
+**Proposed:**
+
+```
+The next time the hall is shown after a sent mission ends, a notice says how it went. A
+mission that succeeded reports the gold and the experience it paid, and, when it found a
+dungeon, that the dungeon is there and a claim mission for it is waiting on the board. A
+mission that failed reports who came home injured, and has no gold and no experience to
+report. The notice is for a mission that was sent: a mission played as a battle is
+reported by its own battle result instead, which is where the player sees how that one
+went.
+
+A sent mission's experience is paid when it ends, with its gold, and each member's share
+is exact and never rounded. A member already at their level cap takes nothing, and the
+others' shares don't grow to make up for it. The stats a level-up raises come out the
+same however the time away was counted and however often the game was saved and loaded.
+The notice gives the whole mission's experience, not each member's share, to the nearest
+tenth: 50 points of hidden power at F reads 0.8.
+```
+
+**Why:** The user, 2026-12-11: the notice shows the whole mission's experience to one
+decimal place. The game is built this way. The original says a sent mission's experience
+is split equally and that the notice reports it, but not whether the split rounds, what a
+member at the level cap does with a share, or how the figure is shown. The exact split
+follows Guild Members' change note that what a kill pays is exact and never rounded. A
+capped member's share going unspent is a default the build chose, not yet the user's
+word.
