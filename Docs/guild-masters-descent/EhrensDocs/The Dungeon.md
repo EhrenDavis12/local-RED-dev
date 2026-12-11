@@ -65,7 +65,8 @@ lower one. Going home at a rest area brings everything that fits. Turning back b
 rest areas, a stand-off included, loses the loot found since the last rest area, and the
 rest comes home if it fits. A party with no one left alive brings nothing out. What comes
 home goes into the guild's stores: ore and herb counted by kind and rank, and a dropped
-potion with the bought ones.
+potion with the bought ones. Nothing found is in the stores until the party goes home,
+and the rest area says so: "Go home to put your finds in the stores."
 ```
 
 **Why:** The game is built this way. The paragraph and the list after it name materials,

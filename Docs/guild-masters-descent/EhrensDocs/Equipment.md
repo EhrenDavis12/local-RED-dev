@@ -141,7 +141,9 @@ leaves them.
 condition. The original has what the shop pays fall with the durability a piece is
 missing, down to nothing for a broken piece; the game pays the same share whatever the
 condition, half of what the shop charges, kept in the game's tuning file as a
-placeholder. For now the shop buys back only gear: ore, herb and potions can't be sold.
+placeholder. For now the shop buys back gear, ore and herb, and potions can't be sold. A
+unit of ore or herb pays 2 gold at rank F, doubling each rank, the same for both, a
+placeholder too, and one unit sells per tap, on the Sell side's Materials category.
 For the owner to reconcile: the game prices each kind at class F with its own
 placeholder, 40 to 90 gold, where this paragraph has 10.
 

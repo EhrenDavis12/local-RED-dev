@@ -409,7 +409,12 @@ F, each class of an item is its own card, F first, each with a small line naming
 class, as "Class E"; after a buy the detail panel says "Bought: Axe", and after a sale
 "Sold: Axe for 30 gold"; the Sell side still lists Potions, with a count of 0 and the line
 "Potions can't be sold back"; and when gold is short, a red "Need 80 gold" line stands
-where the gold left after buying would show.
+where the gold left after buying would show. The Sell side has Materials as its sixth
+category, listing the ore and herb in the stores, one card per kind and rank. Each card
+carries the picture, the rank badge, how many are held as "12 in stores" (999+ above 999)
+and the price of one; one unit sells per tap, and after a sale the stack stays picked
+while units are left. Buy has no Materials. The category rows stand closer together on
+Sell so all six fit.
 
 **Soul gems on screen.** Wherever the game shows gold for something, it shows the soul
 gems for it too, each count after the gem's picture. The guild hall has them on the
@@ -467,10 +472,9 @@ for the Shield, the boot for Boots, and the red round flask, which is the health
 The rest are left out of the game and out of the shop — the food and the jug, the ring,
 the amulet, the key, the chest, the scroll, the curved sword, the arrows, the crystal and
 the other two flasks. The user, 2026-11-14: "remove the 21 pictures that nobody uses we
-don't need them them from the shop too". Ore, herb and the five buff potions have no
-picture yet, so the victory list, the shop and the battle screen draw each as the
-missing-art stand-in, a bright yellow shape with its name on it. The soul gem has no
-picture either: wherever a gem is shown, the game draws the stand-in labelled "Soul gem"
+don't need them them from the shop too". Ore, herb and the five buff potions have their
+own pictures, drawn in the victory list, the shop and the battle screen. The soul gem has
+no picture yet: wherever a gem is shown, the game draws the stand-in labelled "Soul gem"
 at the size and in the place a gem icon will take, so approving a picture changes the
 picture and not the layout.
 
