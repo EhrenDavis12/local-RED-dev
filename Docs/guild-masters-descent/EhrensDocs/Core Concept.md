@@ -256,13 +256,15 @@ Kills pay experience as in any combat, to the members still standing when it end
 retreat pays none.
 
 For now a played mission has no timer: it ends the moment its battle does, and it never
-shows among the missions out. A win pays the mission's gold at once, and nothing else. A
-loss, a stand-off or a retreat pays nothing, and every member sent comes home injured,
-whoever fell; a won mission injures no one. Leaving with the Retreat button is a retreat,
-and so is quitting from the pause pop-up in a development build; once the battle is
-decided neither one can undo it. No one dies: a member brought to no health drops out of
-the fight, and after it everyone sent is back at full health and still on the roster. The
-battle's result says how it went, so the hall's notice adds nothing.
+shows among the missions out. A win pays the mission's gold at once, and nothing else. No
+one dies on a played mission: a member brought to no health drops out of the fight rather
+than dying, and comes home at 1 health, injured and still on the roster. A loss, a
+stand-off or a retreat pays nothing, and every member sent comes home injured; a won
+mission injures only those who dropped out. Every member still standing when the battle
+is decided is back at full health. Leaving with the Retreat button is a retreat, and so
+is quitting from the pause pop-up in a development build; once the battle is decided
+neither one can undo it. The battle's result says how it went, so the hall's notice adds
+nothing.
 
 The battle itself isn't saved, and the save doesn't change. If the game is closed partway
 through, the mission is gone, unpaid, and nobody is injured, and the potions packed for
@@ -283,7 +285,8 @@ yet the user's word, and each one is proposed as a question in "Questions on pla
 missions". Answered 2026-11-24: the pause is only in a development build, so in the game
 as released a played mission is left with the Retreat button. What a played mission
 packs is a default too, proposed as a question in The Dungeon's change "Questions on
-carrying".
+carrying". A member who drops out coming home at 1 health and injured, and a won mission
+injuring only those who dropped out, follow the original's `## Missions`.
 
 ## Change: Questions on played missions
 
@@ -316,8 +319,6 @@ on dismissing a member on a dive" adds
 - When the player retreats from a played mission, or it ends in a stand-off, are the
   members injured as on a loss, or do they come home fine with no pay? The default is
   injured.
-- In a played mission, is injury per member (whoever fell is injured, win or lose) or per
-  outcome (a loss injures everyone, a win no one)? The default is per outcome.
 - If the game is closed partway through a played mission, the default loses the mission
   with no pay and no injury, so closing the game dodges a loss's injury. Should a cut-off
   battle count as a retreat instead? That would need a change to the save.
@@ -328,9 +329,9 @@ on dismissing a member on a dive" adds
 - Does a played mission need a free mission slot, even though it never runs on a timer?
   The default is yes.
 - If the game is closed partway through a played mission, its fighters keep the health
-  they had when it closed, rather than coming back at full as they do once its battle is
-  decided. Should a cut-off battle send them home at full too? The default is they keep
-  it.
+  they had when it closed, rather than coming back at full as the members still standing
+  do once its battle is decided. Should a cut-off battle send them home at full too? The
+  default is they keep it.
 ```
 
 **Why:** The game is built with a default for now on each of these, in "A mission can be
@@ -403,7 +404,9 @@ minute is never lost; it carries over to the next point, across saving and loadi
 Only time at home counts. Time a member spends in a dive that hasn't ended, or in a
 played mission whose battle isn't decided, heals them nothing, whether the game is open
 or closed. A member out on a sent mission keeps healing, the same as one in the hall.
-Once a played mission's battle is decided, everyone sent is back at full health anyway.
+Once a played mission's battle is decided, a member still standing is back at full
+health, and one who dropped out heals from 1 at home, the count starting at the
+battle's end.
 
 A member heals at 1 point a minute whenever the mead hall isn't healing them. For now
 lost health holds no one back: a member short of health isn't injured, and can still be
@@ -417,8 +420,10 @@ a minute and keeps coming back while the game is closed, and that a dive doesn't
 while closed, but not what time counts toward a member's healing while they're away
 fighting, or what becomes of part of a minute. Lost health comes back by the same count
 as everything else time moves, in "How time away is counted". A member on a sent mission
-healing, and a played mission still sending everyone home at full, are the user's word on
-2026-11-24. The "for now" rules are defaults the build chose, not yet the user's word.
+healing, and a played mission still sending its members home at full, are the user's word
+on 2026-11-24; the one exception, a member who drops out coming home at 1 health, is the
+original's `## Missions`. The "for now" rules are defaults the build chose, not yet the
+user's word.
 Whether a member short of health may be sent stays a question, as the original's
 `## Open Questions` already asks it.
 
