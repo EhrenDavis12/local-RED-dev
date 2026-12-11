@@ -65,6 +65,10 @@ injuries heal while the player is away.
   folder this. Is because the other Dev Roy is using his own system and our push to do this
   affected him. ... But we as FORGE still want to only work in the EhrenDocs folder for any doc
   edits."
+- **Rank badges.** User (2026-12-11): "The picture that the icon ranking is going over is a
+  picture, then attach the icon image to the corner of that picture if the icon ranking is being
+  attached to another icon like a players smaller round icon, then it should be put
+  side-by-side." "make that the standard rule throughout the application."
 - **TestFlight deploys.** User (2026-11-24): "once you hit a good spot to deploy run the deploy
   to testflight." So: the desk runs `deploy-ios.sh beta` whenever main is at a good spot (new
   work merged, tests green, nothing half-done), without asking first.
