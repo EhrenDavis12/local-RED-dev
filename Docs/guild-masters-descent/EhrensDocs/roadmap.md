@@ -224,8 +224,10 @@ The dungeon board, finding and entering dungeons, and training missions.
   gold for now, a soul gem taking no slots and
   coming out the way gold does, questions on soul gem drops, a found dungeon bringing a
   claim mission on both routes, a claim mission staying on the board until it's won,
-  questions on finding a dungeon and claiming it, and clearing a dungeon paying what ten
-  kills at its rank pay).
+  questions on finding a dungeon and claiming it, clearing a dungeon paying what ten
+  kills at its rank pay, how a dungeon is found and claimed on the find route for now, a
+  found dungeon's bottom floor ending the dive for now, dungeons held numbered by rank for
+  now, and questions on finding and claiming a dungeon).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
   open questions on the Cook, every potion carrying a rank and its amount rolled when

@@ -95,13 +95,13 @@ Divers and specialists can both go. A member already out on a mission, or in a d
 hasn't ended, can't be sent. Sending costs nothing, and for now a mission can't be called
 back early: once it's sent it runs its full length.
 
-For now a mission that succeeds pays gold and experience and nothing else — no items, no
-materials, no gear, and it never finds a dungeon. A mission that fails pays nothing, and
-every member sent comes home injured. A mission that ends while the player is away has
-already paid, or already injured its members, by the time they're back, and an injury
-from it has already healed by the time since the mission ended. No one dies on a
-mission, since no member is below F. A mission that's sent doesn't touch health or wear
-gear.
+For now a mission that succeeds pays gold and experience — no items, no materials, no
+gear — and one that's sent can also find a dungeon, as The Dungeon doc's `## Finding
+Dungeons` says. A mission that fails pays nothing, and every member sent comes home
+injured. A mission that ends while the player is away has already paid, or already
+injured its members, by the time they're back, and an injury from it has already healed
+by the time since the mission ended. No one dies on a mission, since no member is below
+F. A mission that's sent doesn't touch health or wear gear.
 
 For now, while a member is out on a mission they can't be taken on a dive, sent on
 another mission, be promoted or be dismissed — not until they're back. Their gear can
@@ -123,7 +123,9 @@ what the player can do with a member who is away. Every "for now" in the
 new paragraphs is a default the build chose, not yet the user's word, and each one is
 proposed as a question in "Questions on missions' defaults". The existing paragraphs are
 unchanged: the longer-term design stands, with ranks above F, items, materials, gear,
-claim missions, milestone quests and the Herbalist's and Miner's yield.
+milestone quests and the Herbalist's and Miner's yield. Finding a dungeon on a sent
+mission is in the first version, in The Dungeon's change "How a dungeon is found and
+claimed on the find route, for now".
 
 ## Change: Questions on missions' defaults
 

@@ -787,15 +787,13 @@ lose all the gold found since the last rest area, and the two may not agree.
   cleared?
 ```
 
-**Why:** The dive is built with a default for now on each of these but the last, in the
-changes above and, for a dead member's gear, in Equipment's change "A dead member's gear
-takes a slot a piece, for now": one slot a piece, pieces coming home in pick order,
-weapon then what is in the accessory slots, the room counted as the dive ends, and no
-change to the
-end-of-dive screen. None of the docs settles them. The last is open because nothing
-says; the starting dungeon's depth is set to end on a rest area, so it doesn't come up
-yet. The pending "A question on what gold a retreat keeps" change to this list is
-unchanged.
+**Why:** The dive is built with a default for now on each of these, in the changes above
+and, for a dead member's gear, in Equipment's change "A dead member's gear takes a slot a
+piece, for now": one slot a piece, pieces coming home in pick order, weapon then what is
+in the accessory slots, the room counted as the dive ends, and no change to the
+end-of-dive screen. The last is in "A found dungeon's bottom floor ends the dive, for
+now". None of the docs settles them. The pending "A question on what gold a retreat
+keeps" change to this list is unchanged.
 
 ## Change: Questions on healing in the dive
 
@@ -1064,3 +1062,185 @@ defaults the build chose, not yet the user's word, and cheap to change.
 enemies, for now": stats that add up to the enemy's points with none below 1, and a half
 rounding up. A half can only come up on the first and last fighting floors, where the
 floor's power is a whole number. The pending changes to this list above are unchanged.
+
+## Change: How a dungeon is found and claimed on the find route, for now
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## Finding Dungeons`, the paragraph beginning "A claim mission is played rather
+than sent" (new paragraphs after it)
+
+**Now says:**
+
+```
+A claim mission is played rather than sent, and it is the one exception to a played
+mission leaving the board when its battle starts: a claim mission lost stays where it is
+and can be played again as often as the guild needs. Nothing takes it off the board but
+winning it — a restock leaves it alone, the way a restock leaves a mission that is already
+out alone — so a claim mission waits as long as the dungeon does.
+```
+
+**Proposed:**
+
+```
+A claim mission is played rather than sent, and it is the one exception to a played
+mission leaving the board when its battle starts: a claim mission lost stays where it is
+and can be played again as often as the guild needs. Nothing takes it off the board but
+winning it — a restock leaves it alone, the way a restock leaves a mission that is already
+out alone — so a claim mission waits as long as the dungeon does.
+
+For now the chance is rolled only on a mission that's sent and succeeds. A mission played
+as a battle never finds a dungeon, won or lost, and neither does a claim mission. A found
+dungeon's rank is the lower of the mission's and the guild's, so while everything is F,
+every dungeon found is F. Whether a mission finds a dungeon, and the whole dungeon it
+finds, is fixed as the mission is sent, so saving and loading, how time away is counted
+and how often the game is opened can't change it.
+
+A found dungeon is made the moment it's found: its depth, a whole number from its rank's
+band at even odds, and every floor, battle, monster and gear piece, drawn the way the
+starting dungeon's are and never drawn again. Each find puts one claim mission on the
+board, and any number can wait at once, so a mission can find a dungeon while another
+dungeon's claim is still waiting.
+
+A claim mission is listed ahead of the routine missions, and it can only be played: a
+send of it is refused. A waiting claim doesn't count toward how many routine missions a
+restock fills the board with. For now the big group it needs is exactly 5 members, a
+placeholder. While it only waits it takes no mission slot, and it needs a free one to be
+played, as any played mission does. It stays on the board while its battle is on, and
+playing it a second time then is refused.
+
+For now a claim mission has no hidden power: its battle alone decides it. It fields the
+found dungeon's floor 1, battle 1 as it was drawn — the same monsters, where they stand,
+their stats and their gear — however many members go, so every attempt meets the same
+enemies. Otherwise it plays as any played mission does, from the potion pile to who comes
+home injured, except what it pays: its kills pay by the points each monster was drawn
+with, as a dive's do, not their rank's full value, and a win pays no gold. A loss, a
+stand-off, a retreat or the game closing partway through leaves the claim on the board
+as it was. Winning it takes it off the board, and the dungeon joins the dungeon board as
+it was found, with no floor reached.
+```
+
+**Why:** The game is built this way. The original gives the find route's chance, the
+dungeon's rank and depth band, and the claim mission that's played, stays on the board
+until it's won and asks for a big group. It doesn't say whether a played mission rolls
+the chance, which rank is picked when more than one qualifies, how a depth is picked from
+its band, what a claim mission fields, what it pays, how big the group is, whether it
+takes a slot while waiting, or whether a second dungeon can be found while a claim
+waits. Each of those is a default the build chose, not yet the user's word. The
+original's own open questions on these are answered for now in Open Questions'
+"Finding dungeons" and "Mission power and claiming a dungeon"; the rest are proposed as
+questions in "Questions on finding and claiming a dungeon". A dungeon already made keeps
+its depth and monsters if a default changes. Finding a dungeon on a rank-up isn't built:
+guild rank doesn't rise yet.
+
+## Change: A found dungeon's bottom floor ends the dive, for now
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## The Dungeon`, second paragraph, after the paragraphs that "A party can turn
+back anywhere, and gold takes no slots for now" adds
+
+**Now says:**
+
+```
+Every 5th floor is a safe rest area, where every member gets back fifteen per cent
+instead of the five, not both, and the player may choose to return to the top and exit
+the dungeon. The Cook adds to both figures, covered in the Specialists doc. Retreating
+always costs the loot gathered since the last safe floor — any party member can carry
+some of it, so how much is lost depends on who came along.
+```
+
+**Proposed:**
+
+```
+Every 5th floor is a safe rest area, where every member gets back fifteen per cent
+instead of the five, not both, and the player may choose to return to the top and exit
+the dungeon. The Cook adds to both figures, covered in the Specialists doc. Retreating
+always costs the loot gathered since the last safe floor — any party member can carry
+some of it, so how much is lost depends on who came along.
+
+A dungeon whose depth is a multiple of 5 ends on a rest area. For now one that isn't
+ends on a fighting floor, and winning every battle on that bottom floor ends the dive the
+way going home from a rest area does: everything found comes home as far as it fits,
+what was found since the last rest area included, and the dungeon clear bonus is paid as
+on any full clear. For now the party gets no heal on that floor.
+```
+
+**Why:** The game is built this way. A found dungeon's depth is rolled from its band, so
+it can end between rest areas, and the original doesn't say what clearing its bottom
+floor does. Going home with everything is a default the build chose, not yet the user's
+word; it's option A of question 27 in Open Questions. Having no heal there is a default
+too, proposed as a question in "Questions on finding and claiming a dungeon".
+
+## Change: Dungeons held are numbered by rank, for now
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## The Dungeon Board`, first paragraph (new paragraph after it)
+
+**Now says:**
+
+```
+The dungeon board has three functions: dungeon information, which shows the types of
+monster and enemy found in each of the dungeons; dungeon planning, where the team that
+will go into a dungeon is built; and dungeon training, which handles the team that will
+train in a dungeon.
+```
+
+**Proposed:**
+
+```
+The dungeon board has three functions: dungeon information, which shows the types of
+monster and enemy found in each of the dungeons; dungeon planning, where the team that
+will go into a dungeon is built; and dungeon training, which handles the team that will
+train in a dungeon.
+
+For now a dungeon is called by its rank: the starting one is the "F-rank Dungeon". The
+dungeons of one rank are numbered in the order the guild came to hold them, the starting
+dungeon first, so the second F-rank dungeon the guild holds is "F-rank Dungeon 2". Once
+the guild holds two or more, the board's dungeon information pages through them in that
+same order, and the one on show is the one a party is planned for, enters and re-enters.
+```
+
+**Why:** The game is built this way. The original has the board showing "each of the
+dungeons", but gives a dungeon no name and doesn't say how the board moves between them.
+Both are defaults the build chose, not yet the user's word, and how two dungeons of one
+rank are told apart is proposed as a question in "Questions on finding and claiming a
+dungeon".
+
+## Change: Questions on finding and claiming a dungeon
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries the changes above
+add
+
+**Now says:**
+
+```
+- Does a claim mission take one of the guild's mission slots while it's only waiting on
+  the board, or only while the group is out on it?
+```
+
+**Proposed:**
+
+```
+- Does a claim mission take one of the guild's mission slots while it's only waiting on
+  the board, or only while the group is out on it?
+- Does winning a claim mission pay gold?
+- Which monsters does a claim mission's battle field?
+- Do a claim mission's kills pay by the points each monster was drawn with, as a dive's
+  do, or their rank's full value, as another played mission's do?
+- When more than one rank is at or below both the mission's and the guild's, which rank
+  is the dungeon found?
+- Is every depth in a rank's band equally likely?
+- Does the party get a heal on clearing a bottom floor that isn't a rest area?
+- Does a claim mission waiting on the board count toward how many missions the board is
+  stocked with?
+- How are two dungeons of the same rank told apart?
+```
+
+**Why:** The game is built with a default for now on each of these, in "How a dungeon is
+found and claimed on the find route, for now", "A found dungeon's bottom floor ends the
+dive, for now" and "Dungeons held are numbered by rank, for now", and none of the docs
+settles them. The pending changes to this list above are unchanged.

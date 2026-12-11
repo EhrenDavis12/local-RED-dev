@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Finding a dungeon and claiming it aren't built, and neither is buying soul gems with real money, so those questions say "the proposal is" instead.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Buying soul gems with real money isn't built, so those questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -132,26 +132,24 @@ is built yet; the build waits on these.
 The docs say dungeons are found through the mission board — a 1 in 100 chance on an
 ordinary mission, of a dungeon at the mission's rank or below, and a rank-up reveals one
 too; either way a claim mission appears that "requires a big group", has to be played, and
-stays on the board if it's lost; only dungeons at or below the guild's rank. Not built
-yet; waits on these and on guild rank.
+stays on the board if it's lost; only dungeons at or below the guild's rank. Finding one
+on an ordinary mission and claiming it are built, going ahead with the defaults below; a
+rank-up revealing one waits on guild rank.
 
 25. **How big a "big group" is.** How big is a "big group" for a claim mission? (It's a
-    battle the group plays — your word, 2026-12-09.) (Moderate to change later.)
+    battle the group plays — your word, 2026-12-09.) Going ahead with A: exactly 5
+    members, no more and no fewer, a placeholder. (Moderate to change later.)
     - A: A fixed number, e.g. at least 5.
     - B: More than a normal mission allows.
     - C: Something else.
 
     **Answer:**
 
-26. **Finding on a failed mission.** Can an ordinary mission find a dungeon only when it
-    succeeds, or on a failed mission too? (Cheap to change.)
-
-    **Answer:**
-
 27. **The bottom floor of a found dungeon.** A found dungeon's depth is random. The
     starting dungeon ends on a rest area, but a random depth can end mid-way (e.g. 13
-    floors, last rest area at floor 10). When the party clears the bottom floor:
-    (Moderate to change later — a dungeon already made keeps its depth.)
+    floors, last rest area at floor 10). Going ahead with A, with no heal on that floor.
+    When the party clears the bottom floor: (Moderate to change later — a dungeon
+    already made keeps its depth.)
     - A: The dive ends and the party goes home with everything it carries, as at a rest
       area.
     - B: The bottom floor is always a rest area — depth is a multiple of 5.
@@ -387,35 +385,35 @@ pays its kills and its gold, not that figure. A mission has a 1 in 100 chance of
 a dungeon at its own rank or below, and a found dungeon brings a claim mission that has
 to be played to claim it. The hall's notice tells the player the experience a mission
 paid and the dungeon it found. Those are settled, and nothing below asks about them. The
-hidden power and the experience are built; finding a dungeon and claiming it aren't, so
-those questions say what the proposal is rather than what the game does.
+hidden power, the experience, and finding a dungeon and claiming it are all built.
 
-57. **When the 1 in 100 is rolled.** The proposal is that it's rolled on a mission that
-    succeeds, so a failed mission finds nothing — that's question 26 above, still
-    unanswered, and the 1 in 100 attaches to whichever way you settle it. And should a
-    mission played as a battle roll it too? (Cheap to change.)
+57. **When the 1 in 100 is rolled.** The docs say it's rolled on a mission that's sent and
+    succeeds, so a failed mission finds nothing. Should a mission played as a battle roll
+    it too? Going ahead with: no, and a claim mission never rolls it either. (Cheap to
+    change.)
 
     **Answer:**
 
 58. **A claim mission's hidden power.** Every other mission has a hidden power the team is
-    measured against. The proposal is that a claim mission has none: it's played, so its
-    battle decides it, and the "big group" it asks for is the only bar. Fine, or should a
-    claim mission have a hidden power as well? (Cheap to change.)
+    measured against. Going ahead with none: it's played, so its battle decides it, and
+    the "big group" it asks for is the only bar. Fine, or should a claim mission have a
+    hidden power as well? (Cheap to change.)
 
     **Answer:**
 
 59. **Finding a second dungeon while a claim mission waits.** A found dungeon waits for
     its claim mission to be played. Can another mission find a second dungeon while that
-    one is still waiting, so two claim missions sit on the board at once? (Moderate to
-    change later — it decides how many unclaimed dungeons a save holds.)
+    one is still waiting, so two claim missions sit on the board at once? Going ahead
+    with yes, any number at once. (Moderate to change later — it decides how many
+    unclaimed dungeons a save holds.)
 
     **Answer:**
 
 60. **A claim mission and the mission slots.** The docs already say anything the guild
     sends people out on takes one of its mission slots, a claim mission included. Does a
     claim mission take a slot while it's only waiting on the board, before the group goes
-    into its battle? The proposal is no — it takes one only while the group is out on it.
-    (Cheap to change.)
+    into its battle? Going ahead with no: a waiting claim takes no slot, and it needs a
+    free one to be played, as any played mission does. (Cheap to change.)
 
     **Answer:**
 
