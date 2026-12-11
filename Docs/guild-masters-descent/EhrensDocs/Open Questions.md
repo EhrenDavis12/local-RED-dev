@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Nothing in "Soul gems and rank up" or "Mission power and claiming a dungeon" is built, so those questions say "the proposal is" instead.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Nothing in "Mission power and claiming a dungeon" is built, and neither is buying soul gems with real money, so those questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -299,33 +299,35 @@ soul gems at D, all your own figures. Soul gems are a second currency. They drop
 dungeons past E rank, one enemy in ten; they can be bought with real money; they're spent
 on promoting a member and on hiring one at the higher ranks; they take no carrying
 capacity; and they're lost when the member they were spent on is dismissed. Those are
-settled, and nothing below asks about them. None of this is built yet, so each question
-says what the proposal is rather than what the game does.
+settled, and nothing below asks about them. Buying gems with real money isn't built yet,
+so the two questions on it say what the proposal is rather than what the game does.
 
 47. **The rest of the rank-up ladder.** Your figures are 50 gold at F, 100 at E, and 500
-    gold plus 10 soul gems at D. The proposal carries them on, the gold multiplying by
-    five and the gems doubling: 2,500 and 20 at C, 12,500 and 40 at B, 62,500 and 80 at
-    A, 312,500 and 160 at S, and 1,562,500 and 320 at SS. Fine, or different? (Cheap to
+    gold plus 10 soul gems at D. Going ahead with carrying them on, the gold multiplying
+    by five and the gems doubling: 2,500 and 20 at C, 12,500 and 40 at B, 62,500 and 80
+    at A, 312,500 and 160 at S, and 1,562,500 and 320 at SS. For now no member can be
+    promoted past E, so only the 50 at F is ever paid. Fine, or different? (Cheap to
     change.)
 
     **Answer:**
 
-48. **What else a gem buys.** The proposal spends gems on two things only: promoting a
-    member, and hiring one at the higher ranks. Should a gem buy anything else — gear,
-    potions, repairs, healing at the mead hall, speeding up an injury? (Cheap to change.)
+48. **What else a gem buys.** Going ahead with: gems are spent on two things only,
+    promoting a member and hiring one at the higher ranks. Should a gem buy anything
+    else — gear, potions, repairs, healing at the mead hall, speeding up an injury?
+    (Cheap to change.)
 
     **Answer:**
 
-49. **How many gems a drop.** The proposal is one gem each time, whatever the dungeon's
+49. **How many gems a drop.** Going ahead with one gem each time, whatever the dungeon's
     rank and however deep the floor; your one in ten stands either way. Every other
-    dungeon figure grows with rank or depth, so this would be the odd one out. Fine, or
+    dungeon figure grows with rank or depth, so this is the odd one out. Fine, or
     should a deeper or higher-ranked dungeon drop more at a time? (Cheap to change.)
 
     **Answer:**
 
 50. **Whether the gem roll is its own.** Already, when a floor is cleared, each enemy
-    has a one-in-four chance to drop ore, a herb or a healing potion. The proposal gives
-    the gem a separate one-in-ten roll, so an enemy can drop a gem and a material both.
+    has a one-in-four chance to drop ore, a herb or a healing potion. Going ahead with a
+    separate one-in-ten roll for the gem, so an enemy can drop a gem and a material both.
     Should the gem instead come out of that same one-in-four, competing with the rest?
     (Cheap to change.)
 
@@ -345,13 +347,13 @@ says what the proposal is rather than what the game does.
     **Answer:**
 
 53. **Where gems start being needed to hire.** You said gems reach recruiting at the
-    higher ranks. The proposal starts them at C rank, the rank the first gem-costing
-    promotion reaches, so a C-rank member costs gems whichever way the guild gets one. Is
-    C the right place, or should it be higher or lower? (Cheap to change.)
+    higher ranks. Going ahead with starting them at C rank, the rank the first
+    gem-costing promotion reaches, so a C-rank member costs gems whichever way the guild
+    gets one. Is C the right place, or should it be higher or lower? (Cheap to change.)
 
     **Answer:**
 
-54. **Hiring against promoting.** The proposal has a recruit's gem cost match what
+54. **Hiring against promoting.** Going ahead with a recruit's gem cost matching what
     promoting into that rank costs — 10 at C, 20 at B, and so on. But the docs' own
     intent is that a member raised up through the ranks ends up stronger than one hired
     at that rank. Should hiring be dearer in gems than promoting, then? (Cheap to
@@ -360,15 +362,17 @@ says what the proposal is rather than what the game does.
     **Answer:**
 
 55. **What recruiting costs in gold.** No doc has ever said what hiring a member costs
-    in gold, at any rank. The gem figures above sit on top of a gold figure that doesn't
-    exist. What should it be? (Cheap to change.)
+    in gold, at any rank. Going ahead with 100 gold for a diver and 80 for a specialist,
+    whatever the rank or tier, with the gem figures above on top. What should it be?
+    (Cheap to change.)
 
     **Answer:**
 
 56. **The soul gem's picture.** A violet crystal icon was approved as a currency icon
     "for now", then the crystal was among the 21 pictures removed from the game and the
-    shop. Soul gems now need a picture. Bring the crystal back for them, draw something
-    new, or leave them as the yellow stand-in? (Cheap to change.)
+    shop. Soul gems now need a picture; going ahead with the yellow stand-in, labelled
+    "Soul gem". Bring the crystal back for them, draw something new, or leave them as the
+    yellow stand-in? (Cheap to change.)
 
     **Answer:**
 

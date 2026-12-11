@@ -148,6 +148,39 @@ types and armour of the six armour types that aren't shields, the pieces coming 
 after the fallen gear and before the loot with the deepest first, and a floor cleared
 again dropping again. They're proposed as questions in "Questions on gear finds".
 
+## Change: Soul gems drop with the floor's gold, for now
+
+> Proposed 2026-12-11 · for review
+
+**Where:** `## The Dungeon`, the list after the paragraph beginning "Dungeon diving yields
+materials or items", the bullet beginning "One enemy in ten drops a soul gem"
+
+**Now says:**
+
+```
+- One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
+  F-rank or E-rank dungeon drops none at all. For now the gem roll is its own, separate
+  from the one-in-four, so an enemy can drop a gem and materials both, or a gem and
+  nothing else; and for now a drop is one gem, whatever the dungeon's rank and however
+  deep the floor.
+```
+
+**Proposed:**
+
+```
+- One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
+  F-rank or E-rank dungeon drops none at all. For now the gem roll is its own, separate
+  from the one-in-four, so an enemy can drop a gem and materials both, or a gem and
+  nothing else; and for now a drop is one gem, whatever the dungeon's rank and however
+  deep the floor. The gems drop with the floor's gold and loot, and only once every
+  battle on the floor is won, from the dive's own saved rolls, so saving and loading
+  can't roll them a second time.
+```
+
+**Why:** The game is built this way. The original says which dungeons drop gems, how
+often and how many, but not when on a floor they drop or how a save treats the roll. The
+gems follow the floor's gold and loot, a default the build chose, not yet the user's word.
+
 ## Change: How a floor's gold count is drawn, for now
 
 > Proposed 2026-11-25 · for review

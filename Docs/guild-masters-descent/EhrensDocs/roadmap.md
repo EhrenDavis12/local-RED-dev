@@ -219,7 +219,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   carrying, buff potions packed for a dive and returned at its end for now, questions on
   loot, questions on buff potions in the dive, the guild's three saved teams, questions
   on the floor power budget, questions on dungeon gold and fees, and questions on gear
-  finds, soul gems dropping one enemy in ten past E rank, a soul gem taking no slots and
+  finds, soul gems dropping one enemy in ten past E rank, soul gems dropping with the floor's
+  gold for now, a soul gem taking no slots and
   coming out the way gold does, questions on soul gem drops, a found dungeon bringing a
   claim mission on both routes, a claim mission staying on the board until it's won,
   questions on finding a dungeon and claiming it, and clearing a dungeon paying what ten

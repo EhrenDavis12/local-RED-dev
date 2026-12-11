@@ -407,6 +407,22 @@ class, as "Class E"; after a buy the detail panel says "Bought: Axe", and after 
 "Potions can't be sold back"; and when gold is short, a red "Need 80 gold" line stands
 where the gold left after buying would show.
 
+**Soul gems on screen.** Wherever the game shows gold for something, it shows the soul
+gems for it too, each count after the gem's picture. The guild hall has them on the
+gold's row at the top left, after the gold's number, even at 0. In the Barracks a
+promotion's price names the gems only when it has some, as "500 gold, 10 soul gems", and
+when the guild is short the line says "Need 10 soul gems" — or names the gold, when both
+are short. On the recruiting board a candidate's row ends with its gold price and then its
+gem price, and the detail shows both above Hire, the gems only when the hire costs any;
+a hire short of gems says "Not enough soul gems." and "Need 10.", checked after the
+roster and the gold. A cleared floor's victory list gives the floor's gems as its second
+row, after the gold, so the list holds up to six rows. The dive screen shows the gems
+found so far, as "3 soul gems", at the right end of the "Your party" line, and only in a
+dungeon that can drop them, D rank and deeper. The Leave pop-up names soul gems among
+what stays behind, after the gold, and adds them to its "You lose" lines. At the end of a
+dive the panel's "Brought home" row gives the gems brought home after the gold whenever
+the dive found any, so the panel stays at four rows.
+
 ## Map
 
 A parchment inked map, style 4, on one fixed screen with no labels for now. The user,
@@ -449,7 +465,10 @@ the amulet, the key, the chest, the scroll, the curved sword, the arrows, the cr
 the other two flasks. The user, 2026-11-14: "remove the 21 pictures that nobody uses we
 don't need them them from the shop too". Ore, herb and the five buff potions have no
 picture yet, so the victory list, the shop and the battle screen draw each as the
-missing-art stand-in, a bright yellow shape with its name on it.
+missing-art stand-in, a bright yellow shape with its name on it. The soul gem has no
+picture either: wherever a gem is shown, the game draws the stand-in labelled "Soul gem"
+at the size and in the place a gem icon will take, so approving a picture changes the
+picture and not the layout.
 
 **Shield and armour pictures.** The Shield wears the purple shield with the gold cross,
 and Platemail wears a picture of armour, never a shield. The user, 2026-11-30: "move the
