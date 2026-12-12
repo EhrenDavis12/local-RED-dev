@@ -130,12 +130,17 @@ rest areas, a stand-off included, loses the pieces found since the last rest are
 the rest come home if they fit. A party with no one left alive brings none out. A piece
 that comes home goes into the guild's stores, held by no one.
 
-The victory list after the floor shows the piece with the gold and loot. When a dive
-found a piece, the panel at the end of the dive adds one row, "Gear home", giving the
-pieces brought home of those found, such as "1 of 2", and nothing more. It is one row,
-not two, because the dive screen's left column is a fixed height: a fifth row squeezes
-the message under it until a two-line message overflows, so the panel stays at four
-rows.
+The victory list after the floor shows the piece with the gold and loot. The page at
+the end of a dive lists everything the whole dive brought home, under "Your loot": gold,
+soul gems, ore, herbs, healing potions, then each kind of gear, each with its count.
+Pieces of the same kind and rank share a row, the higher rank first. The user,
+2026-12-11: "On the dive is over page or screen I want a loot breakdown so that way we
+can actually see all the different loot we got in this dungeon dive". Only what reached
+the guild's stores is listed. Anything found but lost is named under the list in red, as
+"Left behind: 17 gold, 2 ore, 1 piece of gear". With nothing brought home it says
+"Nothing came home.", and "No loot was found." when the dive found nothing. A list too
+long for the page scrolls. The page also says how the dive ended and how many fell, as
+"3 fell."
 ```
 
 **Why:** The game is built this way. The original says where a weapon or a piece of

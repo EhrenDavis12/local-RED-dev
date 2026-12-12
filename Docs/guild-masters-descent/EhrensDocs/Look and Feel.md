@@ -444,8 +444,8 @@ row, after the gold, so the list holds up to six rows. The dive screen shows the
 found so far, as "3 soul gems", at the right end of the "Your party" line, and only in a
 dungeon that can drop them, D rank and deeper. The Leave pop-up names soul gems among
 what stays behind, after the gold, and adds them to its "You lose" lines. At the end of a
-dive the panel's "Brought home" row gives the gems brought home after the gold whenever
-the dive found any, so the panel stays at four rows.
+dive the loot list gives the gems brought home as its second row, after the gold, and any
+lost are named in its "Left behind" line.
 
 ## Map
 
@@ -530,7 +530,8 @@ overlaps it only a little. With a small icon, like a member's small round icon o
 item icon, the badge and the icon sit side by side, and the badge never covers the icon.
 Every potion wears its rank this way wherever it's drawn: the shop, the Potions pop-up,
 the stores and the battle screen's potion buttons. So do the Shop's other products and the
-loot in the victory list. The user, 2026-12-11: "The picture that the icon ranking is
+loot in the victory list and the end-of-dive loot list, whose ore and herbs wear their
+rank too. The user, 2026-12-11: "The picture that the icon ranking is
 going over is a picture, then attach the icon image to the corner of that picture if the
 icon ranking is being attached to another icon like a players smaller round icon, then it
 should be put side-by-side." and "make that the standard rule throughout the application."
