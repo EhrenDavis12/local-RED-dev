@@ -418,6 +418,19 @@ as "12 in stores" (999+ above 999) and the price of one; one unit sells per tap,
 after a sale the stack stays picked while units are left. Buy has no Materials. The
 category rows stand closer together on Sell so all six fit.
 
+**The Barracks.** The Barracks has no details page: the selected member's card holds
+everything. The user, 2026-12-11: "just remove the details, Page. ... that should bring
+the bottom row of ... the item row down more that way you should actually have more room
+to display and let the display the stats on the current page and let them breathe a bit
+more. There's no reason to go to a details page anymore if the main page can now hold
+those stats." (queue item #269). From the top the card has the portrait, title, level,
+health and XP; the five stats in one row of even columns, with equal space above and
+below; Dismiss at the left of the button row, with the status and Heal or Promote at its
+right; and last the weapon and the three accessories, at the bottom of the card and at
+the same height for every member. Tapping an item still opens its picker. Dismiss still
+asks first, and the question now says letting a member go can't be undone; for a member
+who is away, the card says why they can't be dismissed.
+
 **Soul gems on screen.** Wherever the game shows gold for something, it shows the soul
 gems for it too, each count after the gem's picture. The guild hall has them on the
 gold's row at the top left, after the gold's number, even at 0. In the Barracks a
