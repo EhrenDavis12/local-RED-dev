@@ -408,12 +408,15 @@ F, each class of an item is its own card, F first, each with a small line naming
 class, as "Class E"; after a buy the detail panel says "Bought: Axe", and after a sale
 "Sold: Axe for 30 gold"; the Sell side still lists Potions, with a count of 0 and the line
 "Potions can't be sold back"; and when gold is short, a red "Need 80 gold" line stands
-where the gold left after buying would show. The Sell side has Materials as its sixth
-category, listing the ore and herb in the stores, one card per kind and rank. Each card
-carries the picture, the rank badge, how many are held as "12 in stores" (999+ above 999)
-and the price of one; one unit sells per tap, and after a sale the stack stays picked
-while units are left. Buy has no Materials. The category rows stand closer together on
-Sell so all six fit.
+where the gold left after buying would show. The Sell side lists only gear no member has
+equipped: a piece someone is wearing has no card and is not counted, and a category with
+only worn pieces says "Nothing here to sell". The user, 2026-12-11: "Don't show any
+equipped items. They just show the items that are not equipped." (queue item #268). The
+Sell side has Materials as its sixth category, listing the ore and herb in the stores, one
+card per kind and rank. Each card carries the picture, the rank badge, how many are held
+as "12 in stores" (999+ above 999) and the price of one; one unit sells per tap, and
+after a sale the stack stays picked while units are left. Buy has no Materials. The
+category rows stand closer together on Sell so all six fit.
 
 **Soul gems on screen.** Wherever the game shows gold for something, it shows the soul
 gems for it too, each count after the gem's picture. The guild hall has them on the
