@@ -425,9 +425,17 @@ to display and let the display the stats on the current page and let them breath
 more. There's no reason to go to a details page anymore if the main page can now hold
 those stats." (queue item #269). From the top the card has the portrait, title, level,
 health and XP; the five stats in one row of even columns, with equal space above and
-below; Dismiss at the left of the button row, with the status and Heal or Promote at its
-right; and last the weapon and the three accessories, at the bottom of the card and at
-the same height for every member. Tapping an item still opens its picker. Dismiss still
+below; Dismiss at the left of the button row, with the status and, for an injured member,
+Heal at its right; and last the weapon and the three accessories, at the bottom of the
+card and at the same height for every member. Tapping an item still opens its picker.
+While a member is below the level cap, the card shows Level, its figures, the bar and the
+XP line. At the level cap with a rank to go to, a red "Rank up" button stands in their
+place, and nothing else on the card moves; a member at the top rank at the cap keeps the
+bar. The button's price (a gold coin and number, and soul gems when the rank costs any)
+stands beside it, or under it on 16:9 screens, not inside it. When the guild cannot pay,
+the button is dashed, the number it is short of is red, and a tap says why. Promote is
+not in the button row, so an injured member at the cap shows both Heal and Rank up. The
+roster list says "Can rank up" for a ready member. Dismiss still
 asks first, and the question now says letting a member go can't be undone; for a member
 who is away, the card says why they can't be dismissed.
 
