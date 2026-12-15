@@ -128,13 +128,13 @@ Alchemist can brew from what the party has gathered.
 - Rock Skin — raises Constitution, but it reaches defence only — it does not raise the
   member's health.
 - Ancient Gift — raises Intelligence.
-- God's Wish — turns 2 of the member's Luck bag's Falses into Trues, rather than
+- God's Wish — turns some of the member's Luck bag's Falses into Trues, rather than
   raising Luck the way the other four raise their stat. See the Combat doc for how a
   Luck bag and its Trues work.
 
-A converted True is spent when it's drawn, turning back into a False, and any of the two
-still unspent when the battle ends turn back as well — the potion reaches no further
-than the battle it was drunk for.
+A converted True is spent when it's drawn, turning back into a False, and any still
+unspent when the battle ends turn back as well — the potion reaches no further than the
+battle it was drunk for.
 
 A buff is used by the player, not drunk by a member, so using one costs no member an
 attack, and it reaches every member of the party rather than just one.
@@ -157,8 +157,11 @@ A buff raises its stat by a number rolled from a band set by the potion's rank:
 
 The band doubles at each rank.
 
-God's Wish has no band of its own — it turns 2 of the bag's Falses into Trues at any
-rank.
+God's Wish has a band of its own too: the Alchemist's Intelligence and Luck check reach
+it, so a better Alchemist converts more of the bag's Falses into Trues. The band grows
+slowly by rank rather than doubling the way the other bands do — roughly 2 to 3 at F,
+rising about one at each rank to roughly 8 to 10 at SSS. It grows slowly because a
+doubling band would convert more Falses than a member's Luck bag is likely to hold.
 
 A healing potion restores a number of health points, from a band set by its rank:
 
@@ -184,7 +187,4 @@ band and raises it — the same shape as a crafter's main stat and Luck for gear
 
 ## Open Questions
 
-- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
-  check places a potion within its band and can raise it — but God's Wish has no band of
-  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
-  no matter who brewed it?
+None.

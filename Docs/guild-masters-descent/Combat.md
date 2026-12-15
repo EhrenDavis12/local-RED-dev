@@ -1,9 +1,8 @@
 # Combat
 
 > **Status:** Early design. Nothing is built yet — the grid, the cooldown pacing, the Luck
-> reset's chance, how a special fires, and the never-pausing simulation are settled;
-> whether a fight can be sped up, what formation costs, whether the enemies keep coming
-> once the grid is full, and whether the Mage's field bites a member that drinks are not.
+> reset's chance, how a special fires, pausing and repositioning, fight speed, a full
+> enemy grid and the Mage's field are all settled.
 
 ## Formation
 
@@ -162,12 +161,19 @@ Dexterity sets the rhythm; Luck occasionally skips the wait.
 Default attacks are auto-selected. The player can select one enemy to be specifically
 targeted by the entire party — this cuts down on clicks during gameplay.
 
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
+
+The player can speed a fight up but not slow it down, and speed changes only how fast
+the fight is drawn — the simulation itself is untouched by it.
 
 When a member's cooldown comes up, the player can have it drink a healing potion
-instead of attacking — drinking costs that attack.
+instead of attacking — drinking costs that attack. A member standing in a field takes
+the field's damage when it drinks, the same as it would from attacking — the field
+punishes acting at all rather than attacking specifically.
 
 ## Attacks and Reach
 
@@ -241,6 +247,11 @@ the enemies found there. An enemy is either the dungeon's own rank or one grade 
 and no other grade — a C-rank dungeon fields C-rank and D-rank enemies, nothing higher
 and nothing lower.
 
+The enemy grid holds fifteen, the same 5-by-3 shape the party's own grid uses, and the
+enemies keep coming once it's full: replacements step in as the front rank dies. A deep
+floor is therefore a war of attrition against the party's potions and its gear's
+durability.
+
 Depth is a second dial, separate from rank. The deeper into a dungeon the player goes,
 the more enemies turn up in each fight, and the better the equipment those enemies carry.
 Think of it as the enemies getting luckier the deeper the dungeon runs — rank sets what
@@ -261,8 +272,8 @@ add up to a hundred:
   health left.
 - The other eighty is shared out among everything reachable, that one included.
 - For a far-range attacker, the eighty is shared by row, each row further back
-  counting double, so it still shoots past the front line at what stands behind it
-  and leaves the two front lines fighting each other.
+  counting double. It's what makes a far-range attacker shoot past the front line at
+  the support behind it, and what makes a back row a dangerous place to stand.
 - A taunt makes the taunted target the only one it can pick — a hundred per cent —
   until the taunted enemy's next hit, one attack and then it's spent. The focus
   target the player marks does the same for the whole party.
@@ -277,14 +288,4 @@ the Equipment doc.
 
 ## Open Questions
 
-- What does changing formation mid-battle cost the player, if anything?
-- Can the player speed a fight up or slow it down, and does that change anything in the
-  simulation or only how fast it's drawn?
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
-- The Mage's field damages a character as it begins its own attack. A member can drink a
-  potion instead of attacking — does a member standing in a field take the field's
-  damage when it drinks?
-- For a far-range attacker, each row further back counts double when the eighty is
-  shared out. Is that the right weight, and should it hold the same way on a grid three
-  rows deep as it does on the five-wide one?
+None.

@@ -2,8 +2,8 @@
 
 > **Status:** Early design. Nothing is built yet — the kinds, the quality ladder, the
 > bands for damage, defence and durability, wear and breaking, and repair are settled,
-> along with a member's one weapon and three accessory slots, but how crafting and repair
-> are costed, how a roll is made, and what the player is shown of a piece isn't.
+> along with a member's one weapon and three accessory slots and what the player is
+> shown of a piece, but how crafting and repair are costed and how a roll is made isn't.
 
 ## What a Member Carries
 
@@ -52,7 +52,10 @@ class up, so 4 at E, 8 at D, and so on to 512 at SSS.
 Other accessories do something besides raise a stat. A belt raises how much its wearer
 can carry, counted in the slots the Dungeon doc measures carrying capacity in. Boots make
 their wearer faster in battle, shortening the member's cooldown rather than raising
-Dexterity, because Dexterity is the stat the Ring of Swiftness already raises.
+Dexterity, because Dexterity is the stat the Ring of Swiftness already raises. What
+boots take off comes off before the floor on a type's wait, so boots can't push a member
+below it — the floor is a tenth of the type's own base, and keeping it intact is what
+holds the ratio between a slow type's wait and a fast one's at every level.
 
 An accessory's raise counts wherever the game reads that stat, in a fight and in the
 member's health, and a buff potion adds on top of it; it never changes the member's own
@@ -241,7 +244,10 @@ equipment, and dives yield materials or items.
 
 Gear sits in the guild's stores rather than belonging to any one member. The player
 assigns weapons and armour to members in the Barracks, a part of the guild hall where
-they see a piece's stats, hand gear to members and pay for a promotion.
+they see a piece's stats, hand gear to members and pay for a promotion. What the player
+sees there is a piece's exact rolled range and its exact durability, not a rough
+impression — gear is a resource the player manages, so its numbers are shown, unlike the
+recruiting board, which only hints at a candidate's strengths.
 
 Nothing stops the player giving a member gear of a higher class than the member's own
 rank — a C-class piece on an F-rank diver is allowed.
@@ -254,7 +260,7 @@ gear, but only once, as it's sent, and the outcome is fixed at that moment — s
 taken off a member already out changes nothing about the mission they're on.
 
 A specialist has no equipment — no weapon and no armour — so a specialist's defence comes
-from Constitution alone.
+from Constitution alone. A specialist has accessory slots, though.
 
 A newly recruited member has a chance to arrive already carrying gear, but not always.
 
@@ -320,8 +326,5 @@ materials.
 - Crafting a piece and fixing a broken one both take materials, which come as ores or
   herbs — the Dungeon doc covers where they come from — and it isn't said how much of
   either goes into which.
-- Does the player see a piece's exact rolled range and durability in the Barracks, or
-  only a rough impression the way the recruiting board shows a candidate's strengths?
 - How much does a belt add to what its wearer can carry, and how much do boots take off
-  a cooldown — and does that come off before or after the floor on a type's wait?
-- A specialist has no weapon and no armour. Does a specialist have accessory slots?
+  a cooldown?

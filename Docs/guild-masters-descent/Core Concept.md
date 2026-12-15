@@ -52,6 +52,10 @@ own at 1 point a minute, and there is nothing to pay for — waiting is all ther
 mead hall is a room in the hall where the player pays gold to speed that up: recovery
 happens on its own given time, and gold buys it sooner.
 
+A member at half health or above can still be sent on a dive or a mission. Below half
+they are unavailable, the way an injured member is. The player is warned clearly when a
+member they are sending is hurt but still eligible.
+
 What a single heal restores, and what it costs, are both set by the Cook — the
 Specialists doc covers the Cook's tiers.
 
@@ -83,10 +87,14 @@ that, though: a mission can turn out easier or harder than its stated rank sugge
 That's deliberate, to give the player a sense of mystery.
 
 That variance is a hidden power, counted in the same stat points a dungeon floor's power
-is counted in — the Dungeon doc covers them. The stated rank sets roughly where a
-mission's power sits, and the hidden figure sits above or below what the rank suggests, so
-the rank stays the only thing the player reads and the mystery is how far off it the
-mission really is.
+is counted in — the Dungeon doc covers them. The stated rank still sets roughly where a
+mission's power sits, and the reward a mission pays tracks that hidden power — a harder
+mission pays better — rather than being set per mission. The mission board shows both:
+the rank gives the absolute scale and the banded reward refines the difficulty within it,
+so the two signals mean different things — an A-rank mission paying poorly is still far
+harder than an F-rank one paying richly. The reward is banded rather than exact: rich,
+fair or poor, so the player can tell a hard mission from an easy one but not by how much,
+and a group's power can't be checked against a precise figure before sending.
 
 The team sent is measured against that power. A team's power is every member's five base
 stats added up, plus what their gear is worth, a piece being worth the middle of its
@@ -96,10 +104,12 @@ sent and the outcome is fixed there, so nothing afterwards can change it: taking
 member's gear off while they're away, saving and loading, and how often the game is opened
 while the mission runs all leave a mission already out exactly as it was sent.
 
-For now a mission needs exactly its stated number of members, no more and no fewer.
+A mission takes at least its stated number of members, not exactly that many — every
+member beyond the stated number takes 5% off the gold the mission pays, because the
+extras have to be paid, so sending more buys a better chance at the cost of the reward.
 Divers and specialists can both go. A member already out on a mission, or in a dive that
-hasn't ended, can't be sent, and for now a member out on a mission can't be promoted or
-dismissed either, not until they're back.
+hasn't ended, can't be sent, and a member out on a mission can't be promoted or dismissed
+either, not until they're back.
 
 For now the board holds a handful of missions and is stocked the first time it's opened.
 It restocks on a timer, open or closed: a restock replaces every mission still on it, and
@@ -126,7 +136,8 @@ its full length whatever the player pays. The exception: sending an individual m
 whose own rank or tier is below the mission's rank, even one the guild as a whole is
 otherwise suited for, carries a chance that member is killed.
 
-A mission that fails pays nothing, and every member sent comes home injured.
+A mission that fails pays nothing — no gold and no experience — and every member sent
+comes home injured.
 
 Missions pay, and they also collect items and materials the guild can sell; some mission
 rewards can themselves be items. A mission can also bring back gear — a weapon or a piece
@@ -135,17 +146,17 @@ of armour.
 Every mission on the board can be sent, or played: fought as a battle by the player, with
 the members picked for it, on the same battle screen a dive uses. Play is refused whenever
 Send would be, a free mission slot included, and a refused play changes nothing. The
-mission leaves the board the moment the battle starts, so for now a played mission can't
-be played again, won or lost. For now there's no planning step: the members are placed the
-way the Dungeon Board places them.
+mission leaves the board the moment the battle starts, so a played mission can't be
+played again, won or lost — a claim mission remains the one exception to that. For now
+there's no planning step: the members are placed the way the Dungeon Board places them.
 
-For now a played mission fields monsters drawn the way a dungeon's are, at the mission's
-rank, and how many depends on its secret variance: one fewer than the members it needs
-(never fewer than one) if it turned out easier, the same number if it's as stated, one
-more if it turned out harder. The counts are placeholders. A mission isn't a floor, so
-its monsters aren't built from a floor's power: each has its type's starting stats,
-carries no gear, since there's no floor for the chance to come from, and its kill pays
-its rank's value in full. Neither the monsters nor the variance shows before the fight.
+A played mission fields monsters drawn the way a dungeon's are, at the mission's rank,
+and how many depends on its secret variance: one fewer than the members it needs (never
+fewer than one) if it turned out easier, the same number if it's as stated, one more if
+it turned out harder. A mission isn't a floor, so its monsters aren't built from a
+floor's power: each has its type's starting stats, carries no gear, since there's no
+floor for the chance to come from, and its kill pays its rank's value in full. Neither
+the monsters nor the variance shows before the fight.
 
 The battle plays by every rule any battle has. Gear wears as it's used, and the party
 drinks from a pile packed for the mission alone, as in any battle: for now one healing
@@ -153,25 +164,28 @@ potion for each member sent, while the stores last, and no buffs. The wear and t
 potions drunk stay that way after the mission, and every potion left undrunk goes back
 to the stores.
 
-For now a played mission has no timer: it ends the moment its battle does, and it never
-shows among the missions out. No one dies on a played mission: a member brought to no
-health drops out of the fight rather than dying, and comes home at 1 health, injured and
-still on the roster. A loss or a retreat pays nothing, and every member sent comes home
-injured; a won mission injures only those who dropped out. Leaving with the Retreat button
-is a retreat, and once the battle is decided it can't be undone. The battle's result says
-how it went, so the hall's notice adds nothing.
+A played mission has no timer: it ends and pays the moment its battle does, and it never
+shows among the missions out. Playing is the hands-on route and the immediate payout is
+what it buys. No one dies on a played mission: a member brought to no health drops out of
+the fight rather than dying, and comes home at 1 health, injured and still on the roster.
+A loss or a retreat pays nothing, and every member sent comes home injured; a won mission
+injures only those who dropped out — losing stays categorically worse than winning, and
+the Retreat button carries a real price. Leaving with the Retreat button is a retreat, and
+once the battle is decided it can't be undone. The battle's result says how it went, so
+the hall's notice adds nothing.
 
 A mission that's played pays the fight in full: its kills are worth what any kill at that
 rank is worth, and the mission's own gold is paid in full besides, with the rewards that
 come with it. Those kills go to the members still standing when the battle ends, and a
 retreat pays none.
 
-A mission that's sent pays the mission's set gold and a smaller experience. It pays as if
-its hidden power were that many stat points of enemies at the mission's rank, and then
-half of that — so at F rank, where an enemy at its full baseline cost is 30 points and an
-F kill is worth 1 experience, a mission pays 1 experience for every 60 points of its
-hidden power. That figure is split equally between every member sent, specialists counted
-the same as divers. A mission that fails pays no experience at all.
+A mission that's sent pays gold that follows from its hidden power, rather than a set
+figure, and a smaller experience on top. The experience pays as if its hidden power were
+that many stat points of enemies at the mission's rank, and then half of that — so at F
+rank, where an enemy at its full baseline cost is 30 points and an F kill is worth 1
+experience, a mission pays 1 experience for every 60 points of its hidden power. That
+figure is split equally between every member sent, specialists counted the same as
+divers. A mission that fails pays no experience at all.
 
 The next time the hall is shown after a sent mission ends, a notice says how it went. A
 mission that succeeded reports the gold and the experience it paid, and, when it found a
@@ -190,15 +204,13 @@ long a mission takes and what it pays are all placeholders, to be balanced later
 ## The Recruiting Board
 
 The recruiting board is where new members are hired — divers and specialists alike.
-Recruiting costs gold, and from C rank up it costs soul gems as well, on top of the
-gold. A recruit's rank or tier caps out at the guild's own: an A-rank guild can hire up
-to A-rank members, so the gem cost sits inside that cap rather than reaching past it.
-
-For now what a recruit costs in soul gems matches what promoting into that rank costs:
-10 gems for a C-rank recruit, 20 for B, 40 for A, 80 for S, 160 for SS and 320 for SSS,
-and none at F, E or D. A specialist pays on the matching tier, the two ladders lining up
-rung for rung — so an Adept costs 10 and a Novice, Apprentice or Journeyman none. The
-Specialists doc covers the tiers, and the Guild Members doc what a promotion costs.
+A recruit has a gold price and a soul gem price, and the player chooses which to pay.
+Soul gems are never required to hire — that's the deliberate difference from ranking up,
+where gems are required from the promotion into C upward, and there's no rank at which
+hiring starts costing gems. A recruit's rank or tier caps out at the guild's own: an
+A-rank guild can hire up to A-rank members, so the cost sits inside that cap rather than
+reaching past it. The Specialists doc covers the tiers, and the Guild Members doc what a
+promotion costs.
 
 A candidate on the board shows its type and its rank or tier plainly, along with a rough
 impression of where its strengths lie — promising, unremarkable, that kind of thing. There
@@ -225,9 +237,13 @@ debt: its gold and its soul gems never drop below zero, and a payment the guild 
 cover doesn't happen — nothing changes.
 
 Soul gems come two ways: they drop in dungeons past E rank, covered in the Dungeon doc,
-and they can be bought with real money. They're spent on raising a member's rank, from D
-rank up, and on hiring a recruit at the higher ranks. The Guild Members doc has what a
-promotion costs, and the Recruiting Board above has what a recruit costs.
+and they can be bought with real money — a bought gem and a found gem are the same gem,
+one currency and one balance, so a patient guild reaches anything a paying one can, more
+slowly. They're spent on raising a member's rank, from D rank up, on hiring a recruit —
+never required there, but available as the player's choice at any rank — and on
+finishing a wait instantly: an injury, a heal, or a mission timer. Gold already speeds an
+injury, so gems are the faster version of a lever the game already has. The Guild Members
+doc has what a promotion costs, and the Recruiting Board above has what a recruit costs.
 
 At rank F the guild has access to a shop. The guild sells items and materials there, and
 the shop sells to the guild too — the player can buy items and equipment.
@@ -240,37 +256,5 @@ covered in the Equipment doc.
 ## Open Questions
 
 - What changes at each rank from F to SSS?
-- A member short of health is not the same as an injured one, and nothing says whether
-  it holds them back. Can a member be sent on a dive or a mission while still short of
-  health, or must they be whole first?
-- Can soul gems be spent on anything beyond raising a member's rank and hiring one?
 - What does a soul gem cost in real money, and are gems sold in bundles?
-- Is a soul gem bought with real money the same gem as one that drops in a dungeon?
-- At what rank should a recruit start costing soul gems? The figures start them at C,
-  the rank the first gem-costing promotion reaches.
-- Should a recruit's soul gem cost match what promoting into that rank costs, or should
-  hiring be dearer, since a member raised up through the ranks ends up stronger than one
-  hired at that rank?
 - What does recruiting cost in gold, at any rank? No doc says.
-- The stated rank is the only signal the player gets before sending a mission. Should the
-  player see something of its hidden power instead?
-- A mission needs exactly its stated number of members. Should it take at least that
-  many instead?
-- A failed mission pays nothing, and every member sent comes home injured. Should a
-  failed mission pay something instead, or should only some members come home injured?
-- A member out on a mission can't be promoted or dismissed until they're back. Should the
-  player be able to do either while they're still out?
-- A played mission has no timer and ends the moment its battle does. Should it still run
-  out the mission's timer before it pays instead?
-- A played mission fields one fewer monster than it needs if easier, the same if as
-  stated, or one more if harder, never fewer than one. Should the hidden variance decide
-  the count some other way?
-- A played mission can't be played again, won or lost. Should it be replayable after a
-  loss instead?
-- Play is refused whenever Send would be, a free mission slot included. Should a played
-  mission skip that requirement instead, since it never runs on a timer?
-- The party drinks from a pile packed for the mission alone, and the potions drunk stay
-  drunk afterwards. Should a played mission skip using up potions instead?
-- A member who drops out of a played mission comes home injured whatever the outcome, and
-  a loss or a retreat injures everyone sent besides. Should a loss instead injure only
-  those who dropped out?
