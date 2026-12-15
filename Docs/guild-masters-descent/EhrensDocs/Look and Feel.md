@@ -423,27 +423,47 @@ everything. The user, 2026-12-11: "just remove the details, Page. ... that shoul
 the bottom row of ... the item row down more that way you should actually have more room
 to display and let the display the stats on the current page and let them breathe a bit
 more. There's no reason to go to a details page anymore if the main page can now hold
-those stats." (queue item #269). From the top the card has the portrait, title, level,
-health and XP; the five stats in one row of even columns, with equal space above and
-below; Dismiss at the left of the button row, with the status and, for an injured member,
-Heal at its right; and last the weapon and the three accessories, at the bottom of the
-card and at the same height for every member. Tapping an item still opens its picker.
-While a member is below the level cap, the card shows Level, its figures, the bar and the
-XP line. At the level cap with a rank to go to, a red "Rank up" button stands in their
-place, and nothing else on the card moves; a member at the top rank at the cap keeps the
-bar. The button's price (a gold coin and number, and soul gems when the rank costs any)
-stands beside it, or under it on 16:9 screens, not inside it. When the guild cannot pay,
-the button is dashed, the number it is short of is red, and a tap says why. Promote is
-not in the button row, so an injured member at the cap shows both Heal and Rank up. The
-roster list says "Can rank up" for a ready member. Dismiss still
-asks first, and the question now says letting a member go can't be undone; for a member
-who is away, the card says why they can't be dismissed.
+those stats." (queue item #269). The card is two bands with a message lane between them;
+the user approved it 2026-12-15: "Yes release it" (queue item #274). The top band is who
+the member is and how they are. At its left is the portrait column: the portrait in its
+own tray, one width for everyone, and for an injured member a shorter tray with a red
+Heal under it, as wide as the tray, reading "Heal", a gold coin and the cost. Beside it
+come the title on one line, set smaller rather than wrapped when it is long; Level and
+Health side by side, each its word, its figures and a bar; the XP line, as "XP 40 / 100",
+under Level; and the status chip under Health at the right: the injury and the minutes
+left in red, or "On a mission", or "On a dive". Last in the band the five stats sit in one
+tray, each a big number over its short word (Str, Con, Dex, Int, Luck) with a divider
+between neighbours, and Dismiss closes the row at the card's right edge. The portrait
+column, the stats tray and Dismiss end on one line. Under the band is the message lane,
+always kept free, at the card's left edge: it is the one place the card answers a tap, as
+"Ranked up: ...", "Healed: ...", "Need 50 gold" or "Away on a mission", and a message
+coming or going moves nothing else. The bottom band is the weapon and the three
+accessories as four item cards across the card, equal in width wherever the names allow,
+with the Weapon and Accessories labels above them, resting on the card's bottom edge at
+the same height for every member. Each card shows the piece's picture, its class letter
+and its name, or a dashed "Empty". Tapping a card opens its picker. A specialist has no
+item cards, only an inset in their place saying "Specialists carry no gear". While a
+member is below the level cap, the card shows Level, its figures, the bar and the XP
+line. At the level cap with a rank to go to, a red "Rank up" button stands where Level
+was, and nothing else on the card moves; a member at the top rank at the cap keeps Level,
+a full bar and "At the level cap". The button's price (a gold coin and number, and soul
+gems when the rank costs any) stands beside it, or under it on 16:9 screens, not inside
+it. When the guild cannot pay, or the member is on a mission, the button is dashed, each
+number the guild is short of is red, and a tap says why in the lane. Heal is the same:
+when the guild is short its cost is red, the button is dashed, and a tap says "Need 30
+gold". An injured member at the cap shows both Heal and Rank up. The roster list says
+"Can rank up" for a ready member. Dismiss asks first, and the question says letting a
+member go can't be undone; for a member who is away Dismiss is dashed and a tap says why
+in the lane, "Away on a mission" or "Away on a dive". On a 16:9 screen Dismiss stands at
+the foot of the portrait column, under Heal when there is one, the stats tray spans the
+right side, the status chip has a row of its own, and the item cards are a little
+shorter.
 
 **Soul gems on screen.** Wherever the game shows gold for something, it shows the soul
 gems for it too, each count after the gem's picture. The guild hall has them on the
 gold's row at the top left, after the gold's number, even at 0. In the Barracks a
-promotion's price names the gems only when it has some, as "500 gold, 10 soul gems", and
-when the guild is short the line says "Need 10 soul gems" — or names the gold, when both
+rank up's price shows the gems only when it has some, after the gold's, and when the
+guild is short a tap says "Need 10 soul gems" — or names the gold, when both
 are short. On the recruiting board a candidate's row ends with its gold price and then its
 gem price, and the detail shows both above Hire, the gems only when the hire costs any;
 a hire short of gems says "Not enough soul gems." and "Need 10.", checked after the
