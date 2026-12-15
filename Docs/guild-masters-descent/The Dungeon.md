@@ -1,8 +1,8 @@
 # The Dungeon
 
 > **Status:** Early design. Nothing is built yet — the shape of a dive is settled, floors,
-> rest areas and permanent death, along with what a dive yields and how a dungeon is
-> found and claimed, but how far training goes isn't.
+> rest areas and permanent death, along with what a dive yields, how a dungeon is found
+> and claimed, and how far training goes: there's no cap.
 
 ## The Dungeon Board
 
@@ -40,19 +40,30 @@ There is a 1 in 100 chance of finding a dungeon on an ordinary mission, and the 
 found is of the mission's own rank or below. Finding it isn't claiming it: a claim mission
 for that dungeon appears on the board, and the guild has to play that claim mission before
 the dungeon joins the dungeon board. So finding and claiming are two events on this route
-as well, and both routes meet at the same claim step. For now the chance is rolled on a
-mission that succeeds, so a mission that fails finds nothing.
+as well, and both routes meet at the same claim step. The chance is rolled on any mission
+that succeeds, whether it was sent or played out as a battle; a mission that fails finds
+nothing, so playing a mission by hand is never the worse choice for exploration.
 
 Ranking up reveals that a dungeon is there, and nothing more about it: the guild knows it
 exists and no more than that. A claim mission then appears on the board, and it requires a
 big group to go and take it. A claim mission can fail, and it stays on the board — the
-dungeon isn't lost, so the guild can try again.
+dungeon isn't lost, so the guild can try again. A claim mission has no hidden power of its
+own — its battle decides it, which is why it's always played rather than sent.
+
+A second dungeon can be found while a claim mission is still waiting on the board, so
+claims accumulate.
 
 A claim mission is played rather than sent, and it is the one exception to a played
 mission leaving the board when its battle starts: a claim mission lost stays where it is
 and can be played again as often as the guild needs. Nothing takes it off the board but
 winning it — a restock leaves it alone, the way a restock leaves a mission that is already
 out alone — so a claim mission waits as long as the dungeon does.
+
+A claim mission holds one of the guild's mission slots from the moment it appears on the
+board, not only while the group is out on it. Because claims accumulate and nothing but
+winning takes one off the board, the player can abandon a waiting claim: the slot comes
+back and that dungeon is lost for good. Abandoning asks for confirmation, since the
+dungeon cannot be found again.
 
 A dungeon's depth is random when the dungeon is created, and it isn't known until the
 dungeon is claimed. It's rolled from a band set by the dungeon's own rank, starting at F
@@ -157,6 +168,10 @@ ordering its type's stat weighting gives, in the ratio 8 : 7 : 6 : 5 : 4 — so 
 30-point enemy comes out at 8 in its type's leading stat, then 7, 6, 5 and 4. The
 weightings are in the Guild Members doc.
 
+Each set's pool is rolled when the dungeon is created and is fixed for the dungeon's life.
+Each set draws its own types independently — a deeper set does not keep the types of the
+set above it — so descending can change the enemy mix entirely rather than widening it.
+
 Each set also has a limited pool of enemy types that can appear there, growing by one type
 per set:
 
@@ -185,12 +200,15 @@ rest area, as it loses the loot.
 Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
 drop a weapon or a piece of armour on certain floors.
 
-- One enemy in four drops materials or an item.
+- One enemy in four drops materials or an item: three in four of those drop materials and
+  one in four drops an item. Materials feed crafting and repair, which are a constant
+  drain; an item is the rarer find.
 - One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
-  F-rank or E-rank dungeon drops none at all. For now the gem roll is its own, separate
-  from the one-in-four, so an enemy can drop a gem and materials both, or a gem and
-  nothing else; and for now a drop is one gem, whatever the dungeon's rank and however
-  deep the floor.
+  F-rank or E-rank dungeon drops none at all. The gem roll is its own, separate from the
+  one-in-four, so an enemy can drop a gem and materials both, or a gem and nothing else.
+  A gem drop scales with the dungeon's rank and not with the depth of the floor: one more
+  gem per rank above D, which is the shallowest rank that drops gems at all — one at D,
+  two at C, three at B, four at A, five at S, six at SS, seven at SSS.
 - Materials come as ores or herbs, the two kinds the Miner and the Herbalist carry
   restricted slots for.
 - Gold comes by the floor rather than by the enemy. A floor pays a count drawn from its
@@ -198,7 +216,7 @@ drop a weapon or a piece of armour on certain floors.
   in an F-rank dungeon, doubling each rank — a floor of fifteen enemies pays 13 to 15
   gold.
 - A weapon or a piece of armour drops on the last fighting floor before each rest area,
-  and on the dungeon's last floor.
+  and on the dungeon's last floor — one piece, whatever the depth.
 - Clearing a whole dungeon pays experience once, on top of what its floors paid: what ten
   kills at the dungeon's own rank are worth, which the Guild Members doc's ladder puts at
   10 at F, 30 at E, 60 at D, 120 at C, 240 at B, 480 at A, 960 at S, 1,920 at SS and
@@ -208,8 +226,9 @@ drop a weapon or a piece of armour on certain floors.
   loses it. For now the floor that counts is the dungeon's deepest fighting floor — the
   deepest floor a gear piece drops on — whether that floor is the dungeon's last or a
   rest area sits below it.
-- A drop the party has no room for is lost, the same way a dead member's gear is lost
-  when there's no capacity left for it.
+- A drop the party has no room for isn't lost: the party can throw something away to make
+  room for it instead. The find is shown and the choice offered while the dive is
+  running.
 
 Gold is covered in the Core Concept doc.
 
@@ -241,36 +260,12 @@ the raid.
 The player can send automated "training" missions into a dungeon, down to the deepest
 floor the party has reached in that dungeon, to let members gain experience — the depth a
 training mission can reach is tracked per dungeon. These training missions are sent from
-the dungeon board. A training run can injure a member, but can never kill one.
+the dungeon board. A training run can injure a member, but can never kill one. There's no
+cap on how far a training mission can level a member — it can take them to any level
+eventually, but it pays so little that real dives are always faster.
 
 What the injured status means is covered in the Core Concept doc.
 
 ## Open Questions
 
-- How far can a training mission level a member?
-- Each set of floors has a pool of enemy types that can appear there, but nothing says how
-  that pool is chosen — rolled when the dungeon is created, or when the party first
-  reaches the set, and whether a deeper set keeps the shallower set's types or draws fresh
-  ones.
-- One enemy in four drops materials or an item, and nothing says how often it is one
-  rather than the other.
-- A weapon or a piece of armour drops on the floor before each rest area and on the
-  last floor, and it isn't said how many pieces drop there — one, or more the deeper
-  the floor.
-- A drop the party has no room for is lost, which is the same rule a dead member's
-  gear follows. Should a full party be able to throw something away to make room for
-  a find instead?
-- The one-in-ten soul gem roll is its own, separate from the one-in-four for materials
-  and an item, so an enemy can drop a gem and materials both, or a gem and nothing else.
-  Should the two instead share the one roll, so a gem comes in place of ore, a herb or
-  a potion?
-- A soul gem drop is one gem whatever the dungeon's rank and however deep the floor.
-  Should a drop scale with either instead, the way an enemy's cost and a floor's gold
-  do?
-- Is the 1 in 100 chance of finding a dungeon rolled on every mission sent, only on one
-  that succeeds, or on a mission played as a battle too?
-- Does a claim mission have a hidden power of its own, the way other missions do, or does
-  its battle decide it on its own?
-- Can a second dungeon be found while a claim mission is still waiting on the board?
-- Does a claim mission take one of the guild's mission slots while it's only waiting on
-  the board, or only while the group is out on it?
+None.

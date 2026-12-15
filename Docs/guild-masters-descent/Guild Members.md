@@ -2,9 +2,8 @@
 
 > **Status:** Early design. Nothing is built yet — the help percentages and what they
 > apply to, both member ladders — ranks and tiers — each type's stat weighting, how a
-> type advantage works and what a promotion costs are settled, but whether the six
-> advantages are worth the same isn't, and the rank-up costs from C to B up are
-> placeholders.
+> type advantage works, what a promotion costs and the rank-up costs from C to B up are
+> all settled; whether the six advantages are worth the same isn't.
 
 ## Combat Types
 
@@ -62,7 +61,9 @@ help is 49% of the previous bonus — so the second help is 2.45%.
 
 The bonus applies to the receiving member's primary stat — the stat its type's ordering
 leads on. The first help rounds up to at least one point; every later help is exact, so
-at low stats a later help can come to nothing.
+at low stats a later help can come to nothing. Where that primary stat is Constitution,
+the bonus reaches what the member defends with and doesn't raise their health — the same
+way the Rock Skin potion treats Constitution.
 
 ## Base Stats
 
@@ -221,9 +222,7 @@ What a promotion costs, named by the rank the member is at when it's paid:
 
 From E to D on, the gold multiplies by five at each step — the same step the rank's
 experience cost below takes — and F to E costs 50. Soul gems start at D to C, so the
-first two promotions cost gold alone, and from there the gems double at each step. For
-now the five costs from C to B down to SS to SSS carry those two steps on, and are
-placeholders.
+first two promotions cost gold alone, and from there the gems double at each step.
 
 The same eight costs serve both ladders, the way the eight thresholds do: a specialist
 pays F to E's cost to leave Novice, and the first tier that costs soul gems is
@@ -273,6 +272,4 @@ works.
 
 ## Open Questions
 
-- Do the expanded rank-up costs stand — 2,500 gold and 20 soul gems from C to B, the
-  gold multiplying by five and the gems doubling from there to 1,562,500 gold and 320
-  soul gems from SS to SSS?
+None.

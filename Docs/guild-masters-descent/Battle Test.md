@@ -1,7 +1,7 @@
 # Battle Test
 
-> **Status:** Settled: the two teams, their levels, their gear, and the field they fight
-> on. Not settled: whether the narrower test field stands in for the game's own grid.
+> **Status:** Settled: the two teams, their levels, their stats, their gear, and the
+> field they fight on, which is the game's own grid.
 
 ## What This Is For
 
@@ -23,22 +23,26 @@ they stay set by hand so that every run stays comparable with the ones before it
 
 ## The Field
 
-Each side has a field three positions wide and three rows deep. Front row is row 1,
-nearest the enemy; row 3 is the back. Both teams use the same formation, mirrored.
+Each side has a field five positions wide and three rows deep, the same grid the game
+uses. Front row is row 1, nearest the enemy; row 3 is the back. Both teams use the same
+formation, mirrored.
 
 Positions, for both sides:
 
-- Row 1 — Brute (left), Tank (centre), Fighter (right)
-- Row 2 — Rogue (left), Mage (centre), Archer (right)
+- Row 1 — Brute (centre-left), Tank (centre), Fighter (centre-right)
+- Row 2 — Rogue (centre-left), Mage (centre), Archer (centre-right)
 - Row 3 — empty
+
+The six sit as a block in the middle three columns, which leaves the outer column on
+each side empty.
 
 This formation closes the support ring completely: every member receives help from exactly
 one other, so each gets the first help bonus — five per cent of its primary stat, rounded
 up to at least one point, which at these stats is **+1 to the primary stat**. The stats in
-the tables below already include it.
-
-The game's own battle grid is five wide and three deep, so this is a narrower field used
-for testing.
+the tables below already include it. The Tank's health is its base Constitution of 8 times
+ten rather than the 9 its help-raised Constitution would suggest, because a help bonus
+reaches defence and not health. No other member's primary stat is Constitution, so no
+other member's health is touched by its help.
 
 ## The Player's Team
 
@@ -50,7 +54,7 @@ than gear wearing out partway through a fight.
 | Member | Position | Level | Stats (Str/Dex/Con/Int/Luck) | Health | Cooldown | Weapon | Armour | Attack power | Defence |
 |---|---|---|---|---|---|---|---|---|---|
 | Brute | row 1 left | 1 | 9 / 6 / 7 / 4 / 5 | 84 | 138 ticks | axe, 9–13 | tanned hide, 4–6 | 18–22, cleaves 3 | 11–13 |
-| Tank | row 1 centre | 1 | 7 / 6 / 9 / 4 / 5 | 90 | 138 ticks | war hammer, 11–15 | full armour, 11–15 | 18–22, taunts | 20–24 |
+| Tank | row 1 centre | 1 | 7 / 6 / 9 / 4 / 5 | 80 | 138 ticks | war hammer, 11–15 | full armour, 11–15 | 18–22, taunts | 20–24 |
 | Fighter | row 1 right | 1 | 9 / 7 / 6 / 4 / 5 | 60 | 104 ticks | two-handed sword, 8–11 | light armour, 11–15 | 17–20 per strike, 2 strikes | 17–21 |
 | Rogue | row 2 left | 1 | 6 / 9 / 5 / 4 / 7 | 50 | 69 ticks | knife, 4–7 | hooded armour, 3–5 | 13–16 per strike, 2 strikes | 8–10 |
 | Mage | row 2 centre | 1 | 4 / 7 / 6 / 9 / 5 | 60 | 104 ticks | staff, 6–10 | robe, 2–4 | 15–19, column | 8–10 |
@@ -66,7 +70,7 @@ alone.
 | Member | Position | Level | Stats (Str/Dex/Con/Int/Luck) | Health | Cooldown | Weapon | Armour | Attack power | Defence |
 |---|---|---|---|---|---|---|---|---|---|
 | Brute | row 1 left | 1 | 9 / 6 / 7 / 4 / 5 | 84 | 138 ticks | none | tanned hide, 4–6 | 9, cleaves 3 | 11–13 |
-| Tank | row 1 centre | 1 | 7 / 6 / 9 / 4 / 5 | 90 | 138 ticks | none | full armour, 11–15 | 7, taunts | 20–24 |
+| Tank | row 1 centre | 1 | 7 / 6 / 9 / 4 / 5 | 80 | 138 ticks | none | full armour, 11–15 | 7, taunts | 20–24 |
 | Fighter | row 1 right | 1 | 9 / 7 / 6 / 4 / 5 | 60 | 104 ticks | two-handed sword, 8–11 | light armour, 11–15 | 17–20 per strike, 2 strikes | 17–21 |
 | Rogue | row 2 left | 1 | 6 / 9 / 5 / 4 / 7 | 50 | 69 ticks | none | hooded armour, 3–5 | 9 per strike, 2 strikes | 8–10 |
 | Mage | row 2 centre | 1 | 4 / 7 / 6 / 9 / 5 | 60 | 104 ticks | none | robe, 2–4 | 9, column | 8–10 |
@@ -108,9 +112,10 @@ the outcome rather than being lost in different starting conditions.
   it.
 - The type pools here nest: each set of four floors keeps the types of the set above it
   and adds one — set 1, floors 1 to 4, fields Fighter and Rogue; set 2, floors 6 to 9,
-  adds Tank; set 3, floors 11 to 14, adds Brute. This is a property of this particular
-  dungeon rather than a rule — how a set's pool is chosen is an open question in the
-  Dungeon doc, and this fixture must not be read as settling it.
+  adds Tank; set 3, floors 11 to 14, adds Brute. How a set's pool is chosen is settled in
+  the Dungeon doc: each set's pool is rolled when the dungeon is created and draws its
+  own types independently of the set above it. This fixture's nesting pools are a
+  property of this hand-set dungeon rather than an illustration of that rule.
 - The weapon and armour columns are the chance each enemy on that floor has of carrying
   one. Gear is bought out of the same points as the enemy itself, and any gear an enemy
   has is of its own type's kind.
@@ -135,13 +140,4 @@ produce, not a change to the teams recorded here.
 
 ## Open Questions
 
-- The game's battle grid is five wide and three deep; this test uses three wide. Is the
-  narrower field only a convenience for testing, or should tests run on the full grid?
-- Every member here receives one help, which adds a point to its primary stat. For the
-  Tank that primary is Constitution, and health is Constitution times ten — so does the
-  help raise its health from 80 to 90, as the table assumes, or does help reach defence
-  only?
-- A level costs about 1.33 experience here because crossing F rank takes 20 experience
-  and 15 level-ups, split evenly. Whether experience really buys levels at an even rate
-  is an open question in the Guild Members doc — if the two run on separate counters
-  instead, this figure is wrong.
+None.
