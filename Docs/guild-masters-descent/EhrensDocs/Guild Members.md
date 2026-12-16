@@ -225,7 +225,7 @@ Constitution already means toughness, so it is the pool and the base of defence 
 health needs no stat of its own. A specialist's health and a monster's come the same way, from their own
 Constitution.
 
-For now health counts a member's own Constitution, with what the accessories they wear
+Health counts a member's own Constitution, with what the accessories they wear
 add to it, never what the support ring adds. The Tank's primary stat is Constitution, and
 help that reached its health would make its pool change with who stands next to it, and
 shrink when they move away or die. Help still counts toward the defence Constitution
@@ -239,13 +239,12 @@ it.
 **Why:** The game is built this way. "A member's health" sits under "the fighting
 members", which leaves specialists unsaid; Levels and Experience has specialists gain base
 stats the same way divers do, and the Dungeon change notes give a monster the same stat
-rules. Help raises the receiver's primary stat, and nothing says whether that reaches
-health; nor does "it grows as Constitution grows" say what happens to the health a member
-has left. Both are proposed as questions in "Questions on health". An accessory's raise
-reaching health, and putting one on or taking one off moving only the maximum, are
-defaults the build chose, not yet the user's word, following Equipment's change "Each
-member carries one weapon and three accessory slots".
-For the owner to reconcile: experience is shared at the end of every combat, so a
+rules. Help not reaching health is the original's. Nothing in "it grows as Constitution
+grows" says what happens to the health a member has left. That is proposed as a question
+in "Questions on health". An accessory's raise reaching health, and putting one on or
+taking one off moving only the maximum, are defaults the build chose, not yet the user's
+word, following Equipment's change "Each member carries one weapon and three accessory
+slots". For the owner to reconcile: experience is shared at the end of every combat, so a
 level-up that raises Constitution after a battle partway through a floor raises current
 health before the next battle, while The Dungeon.md says nothing comes back between the
 battles on a single floor.
@@ -261,8 +260,6 @@ battles on a single floor.
 **Proposed:**
 
 ```
-- Help raises the receiver's primary stat, and the Tank's is Constitution. Does that help
-  raise the Tank's health too, or only its defence?
 - When a level-up raises a member's Constitution mid-dive, does their current health rise
   with the maximum, or stay where it was with only the ceiling moving?
 ```

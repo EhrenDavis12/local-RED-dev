@@ -3,76 +3,6 @@
 > **Status:** Change notes against `Combat.md`, for its owner to review. The original is not
 > edited.
 
-## Change: Changing formation mid-battle is free
-
-> Proposed 2026-11-11 · for review
-
-**Where:** `## Formation`, third paragraph
-
-**Now says:**
-
-```
-The player can also change formation in the middle of battle — formation is ongoing battle
-planning rather than a one-time puzzle. Some enemy types can reposition mid-battle too,
-but not all of them can.
-```
-
-**Proposed:**
-
-```
-The player can also change formation in the middle of battle — formation is ongoing battle
-planning rather than a one-time puzzle. Changing formation mid-battle is free for now.
-Some enemy types can reposition mid-battle too, but not all of them can.
-```
-
-**Why:** The original lets the player change formation mid-battle and names no cost, so it
-stays free for now.
-
-## Change: Status line on formation cost and speed
-
-> Proposed 2026-11-11 · for review
-
-**Where:** the `> **Status:**` line at the top
-
-**Now says:**
-
-```
-> **Status:** Early design. Nothing is built yet — the grid, the cooldown pacing, the Luck
-> reset's chance, how a special fires, and the never-pausing simulation are settled;
-> whether a fight can be sped up, what formation costs, whether the enemies keep coming
-> once the grid is full, and whether the Mage's field bites a member that drinks are not.
-```
-
-**Proposed:**
-
-```
-> **Status:** Early design. Nothing is built yet — the grid, the cooldown pacing, the Luck
-> reset's chance, how a special fires, the never-pausing simulation, what formation costs
-> and the fight's speed are settled; whether the enemies keep coming once the grid is
-> full, and whether the Mage's field bites a member that drinks are not.
-```
-
-**Why:** What formation costs and the fight's speed are now settled (see the changes on
-Formation and Player Input). The never-pausing simulation stays as the original has it:
-the pause button is only in a development build, in "The fight pauses only in a
-development build".
-
-## Change: Formation-cost question answered
-
-> Proposed 2026-11-11 · for review
-
-**Where:** `## Open Questions`
-
-**Now says:**
-
-```
-- What does changing formation mid-battle cost the player, if anything?
-```
-
-**Proposed:** delete. The other entries in `## Open Questions` stay as they are.
-
-**Why:** Answered: free for now, written into Formation.
-
 ## Change: A dive never injures, and where everyone stands carries over, for now
 
 > Proposed 2026-11-11 · for review
@@ -107,23 +37,27 @@ that heals at home, as `Core Concept.md` `## The Mead Hall` says, not the injure
 
 > Proposed 2026-11-12 · for review
 
-**Where:** `## Player Input`, the paragraph beginning "The fight never pauses" (a new
-paragraph after it)
+**Where:** `## Player Input`, the paragraph beginning "The player can pause a fight" (a
+new paragraph after it)
 
 **Now says:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
 ```
 
 **Proposed:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
 
 A battle ends when one side has no one left standing. For now a battle also ends after a
 set length of time, a placeholder, as a stand-off — 6,000 ticks, five minutes of fight —
@@ -268,20 +202,17 @@ Tank taunts members.
 
 > Proposed 2026-11-12 · for review
 
-**Where:** `## Open Questions`, after the entry beginning "The enemy grid holds fifteen"
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
+None.
 ```
 
 **Proposed:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
 - When a taunted member or enemy uses a special that hits its own choice of targets
   rather than one it aims at, is the taunt spent?
 - If a Mage casts its field while its last one is still running, do the two stack, or
@@ -456,20 +387,17 @@ nothing gives a specialist one. That's proposed as a question below.
 
 > Proposed 2026-11-13 · for review
 
-**Where:** `## Open Questions`, after the entry beginning "The enemy grid holds fifteen"
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
+None.
 ```
 
 **Proposed:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
 - Is a special an attack for the Luck reset — does it get a check?
 - Does a free attack from the Luck reset count as one of the owner's three cycles for a
   lasting effect?
@@ -489,20 +417,17 @@ taunts and the dive" change to this list is unchanged; these go after the entrie
 
 > Proposed 2026-11-13 · for review
 
-**Where:** `## Open Questions`, after the entry beginning "The enemy grid holds fifteen"
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
+None.
 ```
 
 **Proposed:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
 - Do a special's own hits — the Mage's field's damage among them — charge the bar it has
   just emptied?
 - Can a special earn its owner's bonus condition — a Brute's special landing on two or
@@ -614,20 +539,17 @@ fighters pulls nothing because a pull from a member's bag can't be handed back.
 
 > Proposed 2026-11-18 · for review
 
-**Where:** `## Open Questions`, after the entry beginning "The enemy grid holds fifteen"
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
+None.
 ```
 
 **Proposed:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
 - Does an enemy's Luck bag last only for its own battle, new and full each time, or carry
   on from battle to battle the way a member's does?
 - When an attack ends the battle, or its attacker doesn't live through it, is a token
@@ -647,92 +569,63 @@ original's own: Cooldowns calls the opening check a separate roll at the reset's
 and Luck Checks has every Luck check a character makes draw from the same bag. The pending
 changes to this list above are unchanged; these go after the entries they add.
 
-## Change: The fight pauses only in a development build
+## Change: The fight can be paused
 
 > Proposed 2026-11-16 · for review
 
-**Where:** `## Player Input`, the paragraph beginning "The fight never pauses" (a new
-paragraph after it)
+**Where:** `## Player Input`, the paragraph beginning "The player can pause a fight" (a
+new sentence at its end)
 
 **Now says:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
 ```
 
 **Proposed:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
-
-A development build — the Unity editor or a Development Build player — has a pause
-button, so the developer can stop the fight to take screenshots. It stops the fight and
-opens a pop-up to resume it or, on a dive or a played mission, quit. While it's paused
-the player can't mark the focus target or retreat. A release build, TestFlight included,
-has no pause: there the player leaves a dive or a played mission with the Retreat button.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
+The pause opens a pop-up to resume it or, on a dive or a played mission, quit; quitting is
+a retreat.
 ```
 
-**Why:** The battle screen is built with a pause button. The user, 2026-11-24: "Pause
-make this a dev only feature. So i can pause and take screen shots if needed. but for
-released games this is not an option." So the original's "The fight never pauses" holds
-for the game as released, and the pause is only a tool for the developer.
+**Why:** The original lets the player pause. The pop-up and quitting from it are the
+game's.
 
 ## Change: The fight can be sped up, and only shows sooner
 
 > Proposed 2026-11-16 · for review
 
-**Where:** `## Player Input`, the paragraph beginning "The fight never pauses" (a new
-paragraph after it)
+**Where:** `## Player Input`, the paragraph beginning "The player can speed a fight up" (a
+new sentence at its end)
 
 **Now says:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can speed a fight up but not slow it down, and speed changes only how fast
+the fight is drawn — the simulation itself is untouched by it.
 ```
 
 **Proposed:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
-
-The player can speed the fight up — x1, x2 or x3 — but can't slow it below x1. Faster
-only shows the same fight sooner: the same ticks and the same rolls, so the same taps at
+The player can speed a fight up but not slow it down, and speed changes only how fast
+the fight is drawn — the simulation itself is untouched by it.
+The speeds are x1, x2 and x3: the same ticks and the same rolls, so the same taps at
 the same moments of the fight give the same result.
 ```
 
-**Why:** The user, 2026-11-16: "yes its fine." — to keeping the x1/x2/x3 speed button the
-battle screen is built with. This answers the original's open question "Can the player
-speed a fight up or slow it down, and does that change anything in the simulation or only
-how fast it's drawn?": only how fast it's drawn. The fight moves on only as time is handed
-to it, as the pending "The clock, and a multi-strike attack landing in one tick" change
-says, so speed can't change what happens in it.
-
-## Change: Speed question answered
-
-> Proposed 2026-11-16 · for review
-
-**Where:** `## Open Questions`
-
-**Now says:**
-
-```
-- Can the player speed a fight up or slow it down, and does that change anything in the
-  simulation or only how fast it's drawn?
-```
-
-**Proposed:** delete. The other entries in `## Open Questions`, and the pending changes to
-this list above, stay as they are.
-
-**Why:** Answered: x1, x2 or x3, and it changes only how soon the fight is shown, written
-into Player Input.
+**Why:** The original settles speed-up-only and drawing-only; x1 to x3 is the user's,
+2026-11-16.
 
 ## Change: A close-range attack waits for its target to be home
 
@@ -858,20 +751,17 @@ The combat engine is built this way.
 
 > Proposed 2026-11-17 · for review
 
-**Where:** `## Open Questions`, after the entry beginning "The enemy grid holds fifteen"
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
+None.
 ```
 
 **Proposed:**
 
 ```
-- The enemy grid holds fifteen. When a floor is deep enough to fill it, do the enemies
-  stop there, or do they keep coming?
 - When a fighter is already on its way to hit someone, and that someone's own turn comes
   up to attack a third character, should it stay put until the hit lands and the attacker
   is back?
@@ -970,8 +860,8 @@ so before the moment goes by, what else a drink costs, or how it sits with a wai
 attack, a free attack or a special. The combat engine is built this way. Ordering ahead,
 a waiting member drinking once home, a free attack never replaced
 and an unused order not being saved are the user's going-ahead defaults, 2026-11-18. The
-field's hit coming first is the default the build goes ahead with on the original's open
-question, which stays open. A drink at full health and a drink leaving a taunt standing
+field's hit coming first is the original's: a member standing in a field takes the
+field's damage when it drinks. A drink at full health and a drink leaving a taunt standing
 are defaults the build chose, not yet the user's word, proposed as questions in
 "Questions on drinking a potion". The battle screen's drink buttons and drinking under
 Auto are built this way too. Nothing in the docs says Auto drinks at all; drinking below
@@ -1161,22 +1051,17 @@ the list is proposed as a question in "Questions on a special going off by itsel
 
 > Proposed 2026-11-24 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- For a far-range attacker, each row further back counts double when the eighty is
-  shared out. Is that the right weight, and should it hold the same way on a grid three
-  rows deep as it does on the five-wide one?
+None.
 ```
 
 **Proposed:**
 
 ```
-- For a far-range attacker, each row further back counts double when the eighty is
-  shared out. Is that the right weight, and should it hold the same way on a grid three
-  rows deep as it does on the five-wide one?
 - When an Archer's Volley or a Mage's field goes off and the enemy it aims at is out of
   its spot on an attack, should the special wait for it to walk back, or hit it wherever
   it is?
@@ -1235,30 +1120,34 @@ specialist's attack included.
 least health shares the twenty, or how "each row further back counting double" treats an
 empty row and the targets inside one row. Splitting the tie evenly, picking the row
 first, and weighting a row by its place on the grid even across an empty row are the
-user's going-ahead defaults, 2026-11-24. The original's own question on the far-range
-weight is unchanged and stays open.
+user's going-ahead defaults, 2026-11-24. The original settles the far-range
+weight: each row further back counts double.
 
 ## Change: Using a buff potion mid-fight, for now
 
 > Proposed 2026-11-25 · for review
 
-**Where:** `## Player Input`, the paragraph beginning "The fight never pauses" (new
+**Where:** `## Player Input`, the paragraph beginning "The player can pause a fight" (new
 paragraphs after it, after the ones the pending changes above add)
 
 **Now says:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
 ```
 
 **Proposed:**
 
 ```
-The fight never pauses, and nothing waits for the player. It runs from start to finish,
-and the player acts while it's running — changing formation, marking the focus target and
-using a buff potion.
+The player can pause a fight. Pausing is a breather, not a planning screen: nothing the
+player does moves into the pause. Repositioning, marking the focus target, using a buff
+potion, and telling a member to drink instead of attacking when its cooldown comes up all
+happen while the fight is running. The pause lets the player look at the field and
+nothing more. Moving a member costs nothing.
 
 The player can use a buff at any moment the fight is running. Like a formation change, a
 use takes no fight time: it costs no one an attack or a cooldown, charges no bar and
@@ -1324,46 +1213,42 @@ each other for the same tokens.
 Every Luck check a character makes draws from the same bag, so the checks compete with
 each other for the same tokens.
 
-A God's Wish turns up to 2 of the Falses left in each reached member's bag into Trues: a
-bag with fewer than 2 Falses left converts what it has, and the bag holds as many tokens
+A God's Wish turns a number of the Falses left in each reached member's bag into Trues,
+rolled once for the use from its potion's band in the Specialists doc: a bag with fewer
+Falses left than the roll converts what it has, and the bag holds as many tokens
 as before. For now, when a True is drawn while any converted True is still in the bag, a
 converted one is spent first, whatever the check. When the battle ends — won, lost, in a
 stand-off, or with the party turning back out of it — every converted True still unspent
 turns back into a False and stays in the bag. A God's Wish used while one is already
 running turns back what's left of the first before converting afresh, so a bag never
-holds more than 2 converted Trues.
+holds more converted Trues than one wish's roll.
 ```
 
-**Why:** Specialists' `## The Alchemist` says God's Wish turns 2 Falses into Trues, that a
-converted True is spent when it's drawn, and that any still unspent turn back when the
-battle ends, but not which True a draw spends when the bag holds both, what a bag with
-fewer than 2 Falses left does, or what a second God's Wish does to the first's. The
-combat engine is built this way. A converted True being spent first is a default the
-build chose, not yet the user's word, proposed as a question in "Questions on buff
-potions"; it decides how many Trues the bag keeps once the battle ends. A second God's
-Wish replacing the first follows the original's "Using the same buff again replaces
-what's already running".
+**Why:** Specialists' `## The Alchemist` says God's Wish turns some Falses into Trues,
+from a band of its own, that a converted True is spent when it's drawn, and that any
+still unspent turn back when the battle ends, but not which True a draw spends when the
+bag holds both, what a bag with fewer Falses left than the roll does, or what a second
+God's Wish does to the first's. The combat engine is built this way. A converted True
+being spent first is a default the build chose, not yet the user's word, proposed as a
+question in "Questions on buff potions"; it decides how many Trues the bag keeps once
+the battle ends. A second God's Wish replacing the first follows the original's "Using
+the same buff again replaces what's already running".
 
 ## Change: Questions on buff potions
 
 > Proposed 2026-11-25 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- For a far-range attacker, each row further back counts double when the eighty is
-  shared out. Is that the right weight, and should it hold the same way on a grid three
-  rows deep as it does on the five-wide one?
+None.
 ```
 
 **Proposed:**
 
 ```
-- For a far-range attacker, each row further back counts double when the eighty is
-  shared out. Is that the right weight, and should it hold the same way on a grid three
-  rows deep as it does on the five-wide one?
 - Support-ring help is a share of the member's primary stat. When a buff raises that
   stat, is the help worked out on the raised stat?
 - Two attacks ready on the same tick go in order of the higher Dexterity of its own, help
@@ -1371,7 +1256,7 @@ what's already running".
 - The Tank's Shields Up figure is his Constitution plus a roll of his armour, given to the
   allies behind him as defence. Rock Skin reaches defence only — does it reach that
   figure?
-- After God's Wish, a member's bag holds its own Trues and up to 2 converted ones. When a
+- After God's Wish, a member's bag holds its own Trues and the converted ones. When a
   True is drawn, which is spent — a converted one first, or either at random?
 - Does Auto ever use a buff potion, and if so, when?
 ```

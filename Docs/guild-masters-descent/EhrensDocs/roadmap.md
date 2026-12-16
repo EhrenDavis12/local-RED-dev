@@ -10,6 +10,7 @@ A fixed pair of teams, their levels, gear and test field, so test battles can be
 - The Field
 - The Player's Team
 - The Enemy Team
+- The Test Dungeon
 - Levels and Experience
 - Open Questions
 
@@ -35,7 +36,7 @@ The overall premise and top-level systems.
 - Time
 - Guild Rank
 - The Three Boards
-- The Dorms and the Stations
+- The Barracks and the Stations
 - The Mead Hall
 - The Party
 - Missions
@@ -103,16 +104,14 @@ The dungeon board, finding and entering dungeons, and training missions.
 
 ## Files with pending changes
 
-- `EhrensDocs/Combat.md` — proposed changes to Combat.md (formation cost, status line,
-  open question, a dive never injuring and positions carrying between battles for now,
+- `EhrensDocs/Combat.md` — proposed changes to Combat.md (a dive never injuring and positions carrying between battles for now,
   how a cooldown rounds, the clock and a multi-strike attack landing in one tick, the Luck
   reset's free attack and specials, a battle ending in a stand-off after a set time, a
   special putting nothing in its owner's bar, every dive starting with every bar empty,
   an effect's count, its end and a second cast stacking, how a taunt is spent, a
   specialist's cooldown, open questions on specials, taunts and the dive, on cooldown
-  combat's defaults, and on the special bar, the fight pausing only in a development
-  build, the fight's speed, the speed question answered, a close-range attack waiting for its target to be
-  home, attacks on the same tick going in turn, questions on that wait, every
+  combat's defaults, and on the special bar, the fight pausing, the fight's speed, a close-range
+  attack waiting for its target to be home, attacks on the same tick going in turn, questions on that wait, every
   character's own Luck bag and when no token is pulled for now, the opening check as a
   pull from the combatant's own bag for now, questions on the Luck bag's defaults,
   drinking a potion as an order used at the next cooldown for now (the battle screen's
@@ -197,7 +196,6 @@ The dungeon board, finding and entering dungeons, and training missions.
     - Dungeon gold and fees
     - Gear finds
     - Soul gems and rank up
-    - Mission power and claiming a dungeon
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any

@@ -127,11 +127,12 @@ For now:
   read — needs the player to say to overwrite it. The game never replaces a save on its
   own.
 - A save with gear equipped where it can't be — a weapon on the wrong combat type or in
-  an accessory slot, anything but a weapon in the weapon slot, gear on a specialist, a
-  piece in two slots at once, or gear that's no longer in the stores — is fixed as it
-  loads: the gear comes off and goes back to the stores, and the save loads. A piece on
-  two members stays with the one hired first, and a piece in two of one member's slots
-  stays in the first of them: the weapon slot, then accessory slots 1, 2 and 3.
+  an accessory slot, anything but a weapon in the weapon slot, a weapon or armour on a
+  specialist, a piece in two slots at once, or gear that's no longer in the stores — is
+  fixed as it loads: the gear comes off and goes back to the stores, and the save loads.
+  A piece on two members stays with the one hired first, and a piece in two of one
+  member's slots stays in the first of them: the weapon slot, then accessory slots 1, 2
+  and 3.
 - A save holding fewer than no potions of a kind and rank in the stores or in a dive's
   pile, or a potion of a rank that doesn't exist, is fixed as it loads: that count goes
   to none, and the save loads.

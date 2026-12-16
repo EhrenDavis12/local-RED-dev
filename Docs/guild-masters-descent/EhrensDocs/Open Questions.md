@@ -35,7 +35,7 @@ each Porter.
    **Answer:**
 
 9. **Loot.** Going ahead with: when a party clears a floor, each enemy on it has a
-   one-in-four chance to drop something — half the time a healing potion like the
+   one-in-four chance to drop something — one time in four a healing potion like the
    shop's, otherwise one ore or one herb. Fine, or should an item of loot be something
    other than a healing potion? (Cheap to change.)
 
@@ -137,8 +137,8 @@ on an ordinary mission and claiming it are built, going ahead with the defaults 
 rank-up revealing one waits on guild rank.
 
 25. **How big a "big group" is.** How big is a "big group" for a claim mission? (It's a
-    battle the group plays — your word, 2026-12-09.) Going ahead with A: exactly 5
-    members, no more and no fewer, a placeholder. (Moderate to change later.)
+    battle the group plays — your word, 2026-12-09.) Going ahead with A: at least 5
+    members, a placeholder. (Moderate to change later.)
     - A: A fixed number, e.g. at least 5.
     - B: More than a normal mission allows.
     - C: Something else.
@@ -171,8 +171,8 @@ for the rest of that fight.
 30. **Buffs at the shop.** Buffs come from the Alchemist, who brews nothing yet.
     Going ahead with: the shop sells all five from the start, 30 gold each and God's Wish
     40 at F rank, each rank above at double the rank below, up to the guild's rank. An F
-    buff raises its stat by 2 to 5, rolled when it's used (God's Wish turns 2 Falses into
-    Trues). Fine? (Cheap to change.)
+    buff raises its stat by 2 to 5, rolled when it's used (God's Wish turns 2 or 3
+    Falses into Trues at F, more at higher ranks). Fine? (Cheap to change.)
 
     **Answer:**
 
@@ -183,8 +183,8 @@ for the rest of that fight.
 
     **Answer:**
 
-32. **God's Wish's Trues.** After God's Wish a member's bag holds its own Trues and up to
-    2 extra ones. Going ahead with: when a True is drawn, an extra one is used up first, so
+32. **God's Wish's Trues.** After God's Wish a member's bag holds its own Trues and extra
+    ones. Going ahead with: when a True is drawn, an extra one is used up first, so
     the member's own Trues are kept for later fights. Or should it be either one at
     random? (Cheap to change.)
 
@@ -244,11 +244,6 @@ on the dungeon's last floor, and the party carries it home in a slot, the way it
 loot. The game drops and carries it this way, with these readings where the docs don't
 say.
 
-40. **How many pieces.** Going ahead with: one piece on each of those floors, however
-    deep. Or should deeper floors drop more? (Cheap to change.)
-
-    **Answer:**
-
 41. **Weapon or armour.** Going ahead with: a weapon or an armour piece at even odds,
     and never a shield. Fine? (Cheap to change.)
 
@@ -265,13 +260,6 @@ say.
 43. **Its class.** Going ahead with: the dungeon's own rank, with a deeper floor giving a
     better piece inside that class, the same way a monster's gear gets better deeper
     down. Or should a deep enough floor drop a higher class? (Cheap to change.)
-
-    **Answer:**
-
-44. **No room.** Going ahead with: a full party can't throw anything away to make room,
-    so a piece that doesn't fit is lost. Fine, or should the player be able to drop
-    something for it? (Moderate to change — throwing away needs its own step at the end
-    of a dive.)
 
     **Answer:**
 
@@ -295,41 +283,11 @@ A member's rank up is paid for in the Barracks — the Dorms renamed, the same r
 costs gold, plus soul gems from D rank up: 50 gold at F, 100 at E, and 500 gold with 10
 soul gems at D, all your own figures. Soul gems are a second currency. They drop in
 dungeons past E rank, one enemy in ten; they can be bought with real money; they're spent
-on promoting a member and on hiring one at the higher ranks; they take no carrying
+on promoting a member, on hiring one when the player chooses gems over gold, and on
+finishing an injury, a heal or a mission timer at once; they take no carrying
 capacity; and they're lost when the member they were spent on is dismissed. Those are
 settled, and nothing below asks about them. Buying gems with real money isn't built yet,
 so the two questions on it say what the proposal is rather than what the game does.
-
-47. **The rest of the rank-up ladder.** Your figures are 50 gold at F, 100 at E, and 500
-    gold plus 10 soul gems at D. Going ahead with carrying them on, the gold multiplying
-    by five and the gems doubling: 2,500 and 20 at C, 12,500 and 40 at B, 62,500 and 80
-    at A, 312,500 and 160 at S, and 1,562,500 and 320 at SS. For now no member can be
-    promoted past E, so only the 50 at F is ever paid. Fine, or different? (Cheap to
-    change.)
-
-    **Answer:**
-
-48. **What else a gem buys.** Going ahead with: gems are spent on two things only,
-    promoting a member and hiring one at the higher ranks. Should a gem buy anything
-    else — gear, potions, repairs, healing at the mead hall, speeding up an injury?
-    (Cheap to change.)
-
-    **Answer:**
-
-49. **How many gems a drop.** Going ahead with one gem each time, whatever the dungeon's
-    rank and however deep the floor; your one in ten stands either way. Every other
-    dungeon figure grows with rank or depth, so this is the odd one out. Fine, or
-    should a deeper or higher-ranked dungeon drop more at a time? (Cheap to change.)
-
-    **Answer:**
-
-50. **Whether the gem roll is its own.** Already, when a floor is cleared, each enemy
-    has a one-in-four chance to drop ore, a herb or a healing potion. Going ahead with a
-    separate one-in-ten roll for the gem, so an enemy can drop a gem and a material both.
-    Should the gem instead come out of that same one-in-four, competing with the rest?
-    (Cheap to change.)
-
-    **Answer:**
 
 51. **What a gem costs in real money.** No figure is proposed. What does a gem cost, and
     are gems sold in bundles — say 10, 50, 100 at a discount? (Moderate to change later
@@ -337,32 +295,10 @@ so the two questions on it say what the proposal is rather than what the game do
 
     **Answer:**
 
-52. **A bought gem and a found gem.** The proposal is that they're the same gem, counted
-    together, so a bought one pays for a promotion exactly as a found one does. Fine, or
-    should they be kept apart? (Moderate to change — keeping them apart means two counts
-    to save.)
-
-    **Answer:**
-
-53. **Where gems start being needed to hire.** You said gems reach recruiting at the
-    higher ranks. Going ahead with starting them at C rank, the rank the first
-    gem-costing promotion reaches, so a C-rank member costs gems whichever way the guild
-    gets one. Is C the right place, or should it be higher or lower? (Cheap to change.)
-
-    **Answer:**
-
-54. **Hiring against promoting.** Going ahead with a recruit's gem cost matching what
-    promoting into that rank costs — 10 at C, 20 at B, and so on. But the docs' own
-    intent is that a member raised up through the ranks ends up stronger than one hired
-    at that rank. Should hiring be dearer in gems than promoting, then? (Cheap to
-    change.)
-
-    **Answer:**
-
 55. **What recruiting costs in gold.** No doc has ever said what hiring a member costs
     in gold, at any rank. Going ahead with 100 gold for a diver and 80 for a specialist,
-    whatever the rank or tier, with the gem figures above on top. What should it be?
-    (Cheap to change.)
+    whatever the rank or tier, or a gem price instead, as the player chooses. What
+    should it be? (Cheap to change.)
 
     **Answer:**
 
@@ -371,55 +307,5 @@ so the two questions on it say what the proposal is rather than what the game do
     shop. Soul gems now need a picture; going ahead with the yellow stand-in, labelled
     "Soul gem". Bring the crystal back for them, draw something new, or leave them as the
     yellow stand-in? (Cheap to change.)
-
-    **Answer:**
-
-### Mission power and claiming a dungeon
-
-A mission has a hidden power in stat points, and the team sent is measured against it: at
-or above it the mission succeeds, below it the mission fails. A team's power is everyone's
-five base stats added up plus what their gear is worth. A mission that's sent and
-succeeds pays experience — half what the same stat points of enemies at the mission's
-rank would pay as kills — and one that fails pays none; a mission played as a battle
-pays its kills and its gold, not that figure. A mission has a 1 in 100 chance of finding
-a dungeon at its own rank or below, and a found dungeon brings a claim mission that has
-to be played to claim it. The hall's notice tells the player the experience a mission
-paid and the dungeon it found. Those are settled, and nothing below asks about them. The
-hidden power, the experience, and finding a dungeon and claiming it are all built.
-
-57. **When the 1 in 100 is rolled.** The docs say it's rolled on a mission that's sent and
-    succeeds, so a failed mission finds nothing. Should a mission played as a battle roll
-    it too? Going ahead with: no, and a claim mission never rolls it either. (Cheap to
-    change.)
-
-    **Answer:**
-
-58. **A claim mission's hidden power.** Every other mission has a hidden power the team is
-    measured against. Going ahead with none: it's played, so its battle decides it, and
-    the "big group" it asks for is the only bar. Fine, or should a claim mission have a
-    hidden power as well? (Cheap to change.)
-
-    **Answer:**
-
-59. **Finding a second dungeon while a claim mission waits.** A found dungeon waits for
-    its claim mission to be played. Can another mission find a second dungeon while that
-    one is still waiting, so two claim missions sit on the board at once? Going ahead
-    with yes, any number at once. (Moderate to change later — it decides how many
-    unclaimed dungeons a save holds.)
-
-    **Answer:**
-
-60. **A claim mission and the mission slots.** The docs already say anything the guild
-    sends people out on takes one of its mission slots, a claim mission included. Does a
-    claim mission take a slot while it's only waiting on the board, before the group goes
-    into its battle? Going ahead with no: a waiting claim takes no slot, and it needs a
-    free one to be played, as any played mission does. (Cheap to change.)
-
-    **Answer:**
-
-61. **What the player sees of the hidden power.** Going ahead with the stated rank as the
-    only signal: the player never sees the hidden figure, or how far off the rank it
-    sits, before sending. Fine, or should something hint at it — the board, a Scout, a
-    guess? (Cheap to change.)
 
     **Answer:**

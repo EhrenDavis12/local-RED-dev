@@ -442,7 +442,7 @@ accessories as four item cards across the card, equal in width wherever the name
 with the Weapon and Accessories labels above them, resting on the card's bottom edge at
 the same height for every member. Each card shows the piece's picture, its class letter
 and its name, or a dashed "Empty". Tapping a card opens its picker. A specialist has no
-item cards, only an inset in their place saying "Specialists carry no gear". While a
+weapon card; its three accessory cards stand where a diver's are. While a
 member is below the level cap, the card shows Level, its figures, the bar and the XP
 line. At the level cap with a rank to go to, a red "Rank up" button stands where Level
 was, and nothing else on the card moves; a member at the top rank at the cap keeps Level,
@@ -465,15 +465,15 @@ gold's row at the top left, after the gold's number, even at 0. In the Barracks 
 rank up's price shows the gems only when it has some, after the gold's, and when the
 guild is short a tap says "Need 10 soul gems" — or names the gold, when both
 are short. On the recruiting board a candidate's row ends with its gold price and then its
-gem price, and the detail shows both above Hire, the gems only when the hire costs any;
-a hire short of gems says "Not enough soul gems." and "Need 10.", checked after the
-roster and the gold. A cleared floor's victory list gives the floor's gems as its second
-row, after the gold, so the list holds up to six rows. The dive screen shows the gems
-found so far, as "3 soul gems", at the right end of the "Your party" line, and only in a
-dungeon that can drop them, D rank and deeper. The Leave pop-up names soul gems among
-what stays behind, after the gold, and adds them to its "You lose" lines. At the end of a
-dive the loot list gives the gems brought home as its second row, after the gold, and any
-lost are named in its "Left behind" line.
+gem price, and the detail shows both, and the player pays one or the other, never both;
+a hire the guild can't cover in the currency chosen says so, as "Not enough soul gems."
+and "Need 10.", checked after the roster. A cleared floor's victory list gives the
+floor's gems as its second row, after the gold, so the list holds up to six rows. The
+dive screen shows the gems found so far, as "3 soul gems", at the right end of the "Your
+party" line, and only in a dungeon that can drop them, D rank and deeper. The Leave
+pop-up names soul gems among what stays behind, after the gold, and adds them to its
+"You lose" lines. At the end of a dive the loot list gives the gems brought home as its
+second row, after the gold, and any lost are named in its "Left behind" line.
 
 ## Map
 

@@ -90,18 +90,18 @@ stocked the first time it's opened. It restocks on a timer, open or closed: a re
 replaces every mission still on it, and a mission that's sent leaves the board and isn't
 replaced until the next restock. A restock never touches a mission that's already out.
 
-For now a mission needs exactly its stated number of members, no more and no fewer.
-Divers and specialists can both go. A member already out on a mission, or in a dive that
-hasn't ended, can't be sent. Sending costs nothing, and for now a mission can't be called
-back early: once it's sent it runs its full length.
+A mission takes at least its stated number of members; every member beyond it takes 5%
+off the gold the mission pays. Divers and specialists can both go. A member already out
+on a mission, or in a dive that hasn't ended, can't be sent. Sending costs nothing, and
+for now a mission can't be called back early: once it's sent it runs its full length.
 
 For now a mission that succeeds pays gold and experience — no items, no materials, no
-gear — and one that's sent can also find a dungeon, as The Dungeon doc's `## Finding
-Dungeons` says. A mission that fails pays nothing, and every member sent comes home
-injured. A mission that ends while the player is away has already paid, or already
-injured its members, by the time they're back, and an injury from it has already healed
-by the time since the mission ended. No one dies on a mission, since no member is below
-F. A mission that's sent doesn't touch health or wear gear.
+gear — and one that succeeds, sent or played, can also find a dungeon, as The Dungeon
+doc's `## Finding Dungeons` says. A mission that fails pays nothing, and every member
+sent comes home injured. A mission that ends while the player is away has already paid,
+or already injured its members, by the time they're back, and an injury from it has
+already healed by the time since the mission ended. No one dies on a mission, since no
+member is below F. A mission that's sent doesn't touch health or wear gear.
 
 For now, while a member is out on a mission they can't be taken on a dive, sent on
 another mission, be promoted or be dismissed — not until they're back. Their gear can
@@ -143,12 +143,8 @@ claimed on the find route, for now".
 
 ```
 - What changes at each rank from F to SSS?
-- On a failed mission, are all the members injured or only some, and is any gold paid?
-- Does a mission need exactly its stated number of members, or at least that many?
 - Can a mission bring back gear in the first version?
 - How does the mission board fill and refill?
-- While a member is out on a mission, can the player change their gear, promote them or
-  dismiss them?
 - Can a mission be called back early?
 - Can a member who is in a dive that hasn't ended be sent on a mission?
 - How does the player learn that a mission finished, and how it went?
@@ -235,15 +231,15 @@ comes from milestone quests and from what the dungeon yields.
 Every mission on the board can be sent, or played: fought as a battle by the player, with
 the members picked for it, on the same battle screen a dive uses. Play is refused whenever
 Send would be, a free mission slot included, and a refused play changes nothing. The
-mission leaves the board the moment the battle starts, so for now a played mission can't
-be played again, won or lost. For now there's no planning step: the members are placed the
-way the Dungeon Board places them, and the fight is in the meadow, since a mission is
-above ground.
+mission leaves the board the moment the battle starts, so a played mission can't
+be played again, won or lost — a claim mission is the one exception. For now there's no
+planning step: the members are placed the way the Dungeon Board places them, and the
+fight is in the meadow, since a mission is above ground.
 
-For now a played mission fields monsters drawn the way a dungeon's are, at the mission's
+A played mission fields monsters drawn the way a dungeon's are, at the mission's
 rank, and how many depends on its secret variance: one fewer than the members it needs
 (never fewer than one) if it turned out easier, the same number if it's as stated, one
-more if it turned out harder. The counts are placeholders. A mission isn't a floor, so
+more if it turned out harder. A mission isn't a floor, so
 its monsters aren't built from a floor's power: each has its type's starting stats,
 carries no gear, since there's no floor for the chance to come from, and its kill pays
 its rank's value in full. Neither the monsters nor the variance shows
@@ -257,14 +253,14 @@ to the stores.
 Kills pay experience as in any combat, to the members still standing when it ends; a
 retreat pays none.
 
-For now a played mission has no timer: it ends the moment its battle does, and it never
+A played mission has no timer: it ends the moment its battle does, and it never
 shows among the missions out. A win pays the mission's gold at once, and nothing else. No
 one dies on a played mission: a member brought to no health drops out of the fight rather
 than dying, and comes home at 1 health, injured and still on the roster. A loss, a
 stand-off or a retreat pays nothing, and every member sent comes home injured; a won
 mission injures only those who dropped out. Every member still standing when the battle
 is decided is back at full health. Leaving with the Retreat button is a retreat, and so
-is quitting from the pause pop-up in a development build; once the battle is decided
+is quitting from the pause pop-up; once the battle is decided
 neither one can undo it. The battle's result says how it went, so the hall's notice adds
 nothing.
 
@@ -281,11 +277,10 @@ or let me run through it. from the mission board." The game is built this way. K
 paying experience and gear wearing follow the originals' `## Levels and Experience` in
 Guild Members and `## Durability` in Equipment, which govern any combat, so "Missions are
 in the first version, as F-rank jobs that pay gold" says only that a mission that's sent
-doesn't wear gear. Having no timer departs from the original's "Missions
-are timed", so it stays a question. Every "for now" here is a default the build chose, not
-yet the user's word, and each one is proposed as a question in "Questions on played
-missions". Answered 2026-11-24: the pause is only in a development build, so in the game
-as released a played mission is left with the Retreat button. What a played mission
+doesn't wear gear. Every "for now" here is a default the build chose, not yet the user's
+word, and each one is proposed as a question in "Questions on played
+missions". The original lets the player pause; the pop-up and quitting from it are the
+game's, and quitting is a retreat. What a played mission
 packs is a default too, proposed as a question in The Dungeon's change "Questions on
 carrying". A member who drops out coming home at 1 health and injured, and a won mission
 injuring only those who dropped out, follow the original's `## Missions`.
@@ -307,29 +302,17 @@ on dismissing a member on a dive" adds
 
 ```
 - What changes at each rank from F to SSS?
-- The original says missions are timed. Should a played mission resolve the moment its
-  battle ends, or still run out the mission's timer before it pays? The default is the
-  moment the battle ends.
 - Who shares a played mission's kill experience? The default is the members still
   standing when it ends, as in a dive, so a loss pays none, a stand-off pays for its
   kills, and a retreat pays nothing.
 - Should a played mission bring back items, materials or gear as well as gold, as the
   original docs say missions do? The default is gold only, until there is a rule for what
   and how much.
-- Should a member drink their potion in a played mission, using it up? The default is
-  yes, as in any battle.
-- When the player retreats from a played mission, or it ends in a stand-off, are the
-  members injured as on a loss, or do they come home fine with no pay? The default is
-  injured.
+- When a played mission ends in a stand-off, are the members injured as on a loss, or do
+  they come home fine with no pay? The default is injured.
 - If the game is closed partway through a played mission, the default loses the mission
   with no pay and no injury, so closing the game dodges a loss's injury. Should a cut-off
   battle count as a retreat instead? That would need a change to the save.
-- How many monsters does a played mission field, and should the mission's hidden variance
-  decide it? The default is one fewer, the same, or one more than the members needed.
-- Can a played mission be replayed after it's lost? The default is no: it leaves the board
-  when the battle starts.
-- Does a played mission need a free mission slot, even though it never runs on a timer?
-  The default is yes.
 - If the game is closed partway through a played mission, its fighters keep the health
   they had when it closed, rather than coming back at full as the members still standing
   do once its battle is decided. Should a cut-off battle send them home at full too? The
@@ -410,9 +393,10 @@ Once a played mission's battle is decided, a member still standing is back at fu
 health, and one who dropped out heals from 1 at home, the count starting at the
 battle's end.
 
-A member heals at 1 point a minute whenever the mead hall isn't healing them. For now
-lost health holds no one back: a member short of health isn't injured, and can still be
-sent on a dive or a mission or picked into a saved team. Lost health and an injury heal
+A member heals at 1 point a minute whenever the mead hall isn't healing them. A
+member at half health or above can still be sent on a dive or a mission; below half they
+are unavailable, the way an injured member is, and the player is warned when a member
+they are sending is hurt but still eligible. Lost health and an injury heal
 on their own counts, and neither pauses or speeds up the other; the mead hall heals lost
 health only.
 ```
@@ -426,8 +410,7 @@ healing, and a played mission still sending its members home at full, are the us
 on 2026-11-24; the one exception, a member who drops out coming home at 1 health, is the
 original's `## Missions`. The "for now" rules are defaults the build chose, not yet the
 user's word.
-Whether a member short of health may be sent stays a question, as the original's
-`## Open Questions` already asks it.
+The half-health line is the original's.
 
 ## Change: The mead hall's paid healing has a switch
 

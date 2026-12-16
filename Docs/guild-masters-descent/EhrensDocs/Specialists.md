@@ -42,24 +42,17 @@ dive heal is not settled. That and what a second Cook adds are proposed as quest
 
 > Proposed 2026-11-13 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
-  check places a potion within its band and can raise it — but God's Wish has no band of
-  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
-  no matter who brewed it?
+None.
 ```
 
 **Proposed:**
 
 ```
-- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
-  check places a potion within its band and can raise it — but God's Wish has no band of
-  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
-  no matter who brewed it?
 - Do two Cooks both heal?
 - Should a Cook's heal on a dive also grow as the Cook levels up between promotions?
 - Should gear that raises a Cook's stat make its mead hall heal bigger?
@@ -97,7 +90,8 @@ is rolled when it's used, never when it's bought, dropped or packed: a healing p
 as it's drunk, a buff's as its use takes effect. The roll is a whole number from the
 bottom of its rank's band to the top, both ends included, every one as likely, and the
 four stat buffs share the one buff band. God's Wish carries a rank like any potion, and
-at any rank it turns 2 Falses into Trues. Wherever the game, not the player, picks which
+turns a number of Falses into Trues rolled in its rank's band, from roughly 2 to 3 at F
+up to roughly 8 to 10 at SSS. Wherever the game, not the player, picks which
 potion of a kind to use — a drink, a buff use, the healing potion a newly picked member
 adds to a dive's plan, or a played mission's packing — it takes the lowest rank first.
 ```
@@ -117,24 +111,17 @@ guild rises above it, so every potion in the game is F and rolls across the whol
 
 > Proposed 2026-12-04 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
-  check places a potion within its band and can raise it — but God's Wish has no band of
-  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
-  no matter who brewed it?
+None.
 ```
 
 **Proposed:**
 
 ```
-- A potion's strength scales with the Alchemist's Intelligence, and the Alchemist's Luck
-  check places a potion within its band and can raise it — but God's Wish has no band of
-  its own. Does either of those reach God's Wish, and does it turn 2 Falses into Trues
-  no matter who brewed it?
 - The Alchemist's Intelligence and Luck place a brewed potion inside its band. Is a
   potion's amount then fixed when it's brewed, so each potion carries its own figure, or
   rolled in its band each time it's used?

@@ -46,24 +46,16 @@ drop a weapon or a piece of armour on certain floors.
 Dungeon diving yields materials or items, and the floor itself pays gold. A dive can also
 drop a weapon or a piece of armour on certain floors. For now the materials and items are
 ore, herb and the healing potion. When a floor is cleared, each enemy on it has its own
-one-in-four chance to drop something: half the time one healing potion, F rank whatever
-the dungeon's rank, the same as a bought one, and otherwise one ore or one herb, at even
-odds. The loot drops with the
+one-in-four chance to drop something: one time in four one healing potion, F rank
+whatever the dungeon's rank, the same as a bought one, and the other three times one ore
+or one herb, at even odds. The loot drops with the
 floor's gold, and only once every battle on the floor is won, so a floor the party leaves
 early drops nothing, and neither does a rest area. A floor's drops are rolled again each
 time it is cleared, from the dive's own saved rolls, so saving and loading can't roll them
 a second time. Each unit of ore or herb records the rank of the dungeon it came from.
 
-Each unit of loot takes one slot. Until the dive ends the loot is the party's as a whole,
-never one member's: nothing limits what the party gathers on the way down, and a potion
-that drops can't be drunk on the dive it dropped on. The room is counted once, as the
-dive ends — the slots of the members still alive, a Porter's extra ones too, the potions
-for now taking none of it — and a fallen member's gear takes its share first, then any
-weapon or armour the dive found. The loot fills what's left in this order, and the rest
-is lost: healing potions, then ore, then herb, and within a kind a higher rank before a
-lower one. Going home at a rest area brings everything that fits. Turning back between
-rest areas, a stand-off included, loses the loot found since the last rest area, and the
-rest comes home if it fits. A party with no one left alive brings nothing out. What comes
+A find the party has no room for isn't lost: the find is shown while the dive is running
+and the party can throw something away to make room for it. What comes
 home goes into the guild's stores: ore and herb counted by kind and rank, and a dropped
 potion with the bought ones. Nothing found is in the stores until the party goes home,
 and the rest area says so: "Go home to put your finds in the stores."
@@ -74,12 +66,10 @@ items and dropped gear as what a dive yields, but not which materials and items 
 are, when they drop, or how they're carried. Ore and herb are the original's two
 materials, and one enemy in four, the same for every rank and floor, is its drop rate.
 Losing what was found since the last rest area on turning back is the original's
-"Retreating always costs the loot gathered since the last safe floor". Half the drops
-being an item is the user's placeholder for the original's open question on how often a
-drop is one rather than the other. The rest are defaults the build chose, not yet the
-user's word: counting the room as the dive ends, with the potions taking none of it, is asked in "Questions on carrying", a
-found piece coming home before loot in "Questions on gear finds", and the others in
-"Questions on loot". How a dropped weapon or armour piece is found and carried is the
+"Retreating always costs the loot gathered since the last safe floor". One drop in
+four being an item is the original's. The rest are defaults the build chose, not yet the
+user's word: a found piece coming home before loot, asked in "Questions on gear
+finds", and the others in "Questions on loot". How a dropped weapon or armour piece is found and carried is the
 next change, "How a dive finds a weapon or armour piece, for now".
 
 ## Change: How a dive finds a weapon or armour piece, for now
@@ -93,9 +83,10 @@ materials or items", its last two bullets (new paragraphs after the list)
 
 ```
 - A weapon or a piece of armour drops on the last fighting floor before each rest area,
-  and on the dungeon's last floor.
-- A drop the party has no room for is lost, the same way a dead member's gear is lost
-  when there's no capacity left for it.
+  and on the dungeon's last floor — one piece, whatever the depth.
+- A drop the party has no room for isn't lost: the party can throw something away to make
+  room for it instead. The find is shown and the choice offered while the dive is
+  running.
 ```
 
 **Proposed:**
@@ -106,7 +97,7 @@ materials or items", its last two bullets (new paragraphs after the list)
 - A drop the party has no room for is lost, the same way a dead member's gear is lost
   when there's no capacity left for it.
 
-For now one piece drops on each of those floors, however deep, and a floor that is both
+One piece drops on each of those floors, however deep, and a floor that is both
 drops one. A rest area is never fought, so it drops nothing, even as the dungeon's last
 floor: the starting dungeon, ten floors with rest areas on 5 and 10, drops a piece on
 floors 4 and 9. The piece drops with the floor's gold and loot, and only once every
@@ -124,11 +115,12 @@ dungeon's rank".
 Until the dive ends a dropped piece is the party's as a whole, like the loot: it isn't in
 the stores and can't be put on. It takes one slot. As the dive ends, the room the fallen
 members' gear leaves goes to the dropped pieces next, the deepest first, and the loot
-gets what's left. Nothing can be thrown away to make room, so a piece that doesn't fit
-is lost. Going home at a rest area brings every piece that fits; turning back between
-rest areas, a stand-off included, loses the pieces found since the last rest area, and
-the rest come home if they fit. A party with no one left alive brings none out. A piece
-that comes home goes into the guild's stores, held by no one.
+gets what's left. A piece that doesn't fit isn't lost: the party can throw something
+away for it, chosen while the dive is running. Going home at a rest area brings every
+piece that fits; turning back between rest areas, a stand-off included, loses the pieces
+found since the last rest area, and the rest come home if they fit. A party with no one
+left alive brings none out. A piece that comes home goes into the guild's stores, held
+by no one.
 
 The victory list after the floor shows the piece with the gold and loot. The page at
 the end of a dive lists everything the whole dive brought home, under "Your loot": gold,
@@ -145,14 +137,13 @@ long for the page scrolls. The page also says how the dive ended and how many fe
 
 **Why:** The game is built this way. The original says where a weapon or a piece of
 armour drops and that a drop with no room is lost, but not how many pieces drop, which
-it is, whose kind, how it's carried home or what it comes before. Two of these are its
-own open questions — how many pieces drop there, and whether a full party can throw
-something away to make room for a find — and the game goes ahead with one piece, and no
-throwing away. The rest are defaults the build chose, not yet the user's word: a weapon
-or armour at even odds and never a shield or an accessory, a weapon of any of the six
-types and armour of the six armour types that aren't shields, the pieces coming home
-after the fallen gear and before the loot with the deepest first, and a floor cleared
-again dropping again. They're proposed as questions in "Questions on gear finds".
+it is, whose kind, how it's carried home or what it comes before. The original settles
+two of these: one piece drops, and a full party can throw something away to make room
+for a find. The rest are defaults the build chose, not yet the user's word: a weapon or
+armour at even odds and never a shield or an accessory, a weapon of any of the six types
+and armour of the six armour types that aren't shields, the pieces coming home after the
+fallen gear and before the loot with the deepest first, and a floor cleared again
+dropping again. They're proposed as questions in "Questions on gear finds".
 
 ## Change: Soul gems drop with the floor's gold, for now
 
@@ -165,22 +156,23 @@ materials or items", the bullet beginning "One enemy in ten drops a soul gem"
 
 ```
 - One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
-  F-rank or E-rank dungeon drops none at all. For now the gem roll is its own, separate
-  from the one-in-four, so an enemy can drop a gem and materials both, or a gem and
-  nothing else; and for now a drop is one gem, whatever the dungeon's rank and however
-  deep the floor.
+  F-rank or E-rank dungeon drops none at all. The gem roll is its own, separate from the
+  one-in-four, so an enemy can drop a gem and materials both, or a gem and nothing else.
+  A gem drop scales with the dungeon's rank and not with the depth of the floor: one more
+  gem per rank above D, which is the shallowest rank that drops gems at all — one at D,
+  two at C, three at B, four at A, five at S, six at SS, seven at SSS.
 ```
 
 **Proposed:**
 
 ```
 - One enemy in ten drops a soul gem, in a dungeon past E rank — D rank and deeper. An
-  F-rank or E-rank dungeon drops none at all. For now the gem roll is its own, separate
+  F-rank or E-rank dungeon drops none at all. The gem roll is its own, separate
   from the one-in-four, so an enemy can drop a gem and materials both, or a gem and
-  nothing else; and for now a drop is one gem, whatever the dungeon's rank and however
-  deep the floor. The gems drop with the floor's gold and loot, and only once every
-  battle on the floor is won, from the dive's own saved rolls, so saving and loading
-  can't roll them a second time.
+  nothing else; and a drop scales with the dungeon's rank, not the floor's depth: one gem
+  at D, two at C, three at B, four at A, five at S, six at SS, seven at SSS. The gems
+  drop with the floor's gold and loot, and only once every battle on the floor is won,
+  from the dive's own saved rolls, so saving and loading can't roll them a second time.
 ```
 
 **Why:** The game is built this way. The original says which dungeons drop gems, how
@@ -518,9 +510,6 @@ down, and the points left over go one at a time to the stats with the largest fr
 the stat earlier in the ordering winning a tie. An F enemy never has fewer than 5 stat
 points, so no stat is below 1, and a 30-point enemy has exactly its type's starting
 stats.
-
-For now there's no enemy-type ladder: every floor draws each monster's type from all six
-combat types.
 ```
 
 **Why:** The game is built this way. The original gives the power, the shares, the
@@ -528,16 +517,16 @@ baseline, the roll and the 8 : 7 : 6 : 5 : 4 shape, but not the curve "climbing 
 means, how the count and the points round, how the ratio lands on whole stats, or how a
 battle is filled once its enemies carry gear; Battle Test's Test Dungeon table, rolled
 from these rules, shows the equal ratio. The starting dungeon's depth, the even odds,
-rounding the count down and having no type ladder yet are defaults the build chose, and
+rounding the count down are defaults the build chose, and
 so are filling a battle with gear in it one enemy at a time and its enemies sharing the
 stat points the gear leaves, never below 5 — the original's "arming an enemy means fewer
 of them on the floor" is what that keeps. How the stats round, and which way an exact
 half goes, are waiting on the user's word, and are proposed as questions in "Questions on
 the floor power budget". For the owner to reconcile: Battle Test's `## What This Is For`
 says "The largest single battle an F-rank dungeon produces is 150 points", but these
-rules give 300 when the deepest fighting floor rolls one battle; and Combat's `## Open
-Questions` still asks whether the enemies keep coming once the grid of fifteen fills,
-though this doc caps a battle at fifteen.
+rules give 300 when the deepest fighting floor rolls one battle; and Combat's `## Enemies`
+now has the enemies keep coming once the grid of fifteen fills, though The Dungeon's own
+count caps a battle at fifteen.
 
 ## Change: A floor's monsters are the same every dive, for now
 
@@ -736,18 +725,17 @@ none is cheap to change.
 
 > Proposed 2026-11-14 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - When a party retreats partway through a floor, does it lose only that floor's gold and
   carry on with the gold it had before the floor, or all the gold found since the last
   rest area?
@@ -762,18 +750,17 @@ lose all the gold found since the last rest area, and the two may not agree.
 
 > Proposed 2026-11-12 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - What does a battle that ends in a stand-off do to the dive?
 - Does gold take up slots, or does it ride free, with slots holding only potions and
   items of loot?
@@ -805,18 +792,17 @@ keeps" change to this list is unchanged.
 
 > Proposed 2026-11-13 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - When a member levels up on the floor just cleared, is the heal between floors a share of
   their maximum health before the level-up or after it?
 - When the party's heal and a Cook's land on a member at the same moment, are they added
@@ -832,18 +818,17 @@ above are unchanged.
 
 > Proposed 2026-11-18 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - Does a played mission pack healing potions into slots the way a dive does?
 - Do potions and loot compete for slots during the dive, or only on the way out?
 - When a member is taken off the party while it's planned, does the healing potion
@@ -868,18 +853,17 @@ potions take none of it. The pending changes to this list above are unchanged.
 
 > Proposed 2026-11-25 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - When the free slots at the end of a dive can't hold both, which comes home first: the
   loot, or a fallen member's gear?
 - What is "an item"? The Dungeon and Equipment say a dive yields "materials or items",
@@ -906,18 +890,17 @@ settles them. The pending changes to this list above are unchanged.
 
 > Proposed 2026-11-25 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - Does a played mission carry buff potions, and if so, how many of each, with no planning
   step to choose them?
 - Can a buff potion drop as loot on a dive?
@@ -931,18 +914,17 @@ drops. The pending changes to this list above are unchanged.
 
 > Proposed 2026-11-25 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - A floor pays a count from its enemy count less two up to its enemy count. What does a
   floor of one or two enemies pay, where that would start below 0?
 - Is every count in that range as likely as any other?
@@ -964,18 +946,17 @@ them. The pending changes to this list above are unchanged.
 
 > Proposed 2026-11-25 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- How far can a training mission level a member?
+None.
 ```
 
 **Proposed:**
 
 ```
-- How far can a training mission level a member?
 - Is a dropped piece a weapon or an armour piece at even odds, or one more often than the
   other, and can it be a shield?
 - Whose kind is a dropped piece — any of the six combat types, one of the floor's own
@@ -994,8 +975,8 @@ gold, and a dropped piece is the dungeon's rank": even odds and never a shield, 
 of any of the six types and armour of any of the six armour types that aren't shields,
 each at even odds, the dungeon's rank with the range sliding deeper down, the pieces
 before the loot and the deepest first, and a piece again each time the floor is cleared.
-None of the docs settles them. The original's own questions on how many pieces drop and
-on throwing something away are unchanged. The pending changes to this list above are
+None of the docs settles them. The original settles how many pieces drop and that a full
+party can throw something away. The pending changes to this list above are
 unchanged.
 
 ## Change: The guild keeps three saved teams
@@ -1022,13 +1003,13 @@ The guild keeps three saved teams, Team 1, Team 2 and Team 3, saved with the gui
 saved team is who goes and the spot each one stands on. While planning a party, the
 player can pick a saved team, which fills the grid with its members on their saved spots
 in place of whatever was planned, and the player edits from there. A team can be picked
-only when every member in it is available — still in the guild, not injured and not out
-on a mission; one that isn't shows but can't be picked. A party is saved into a team on
-the second planning step, where it's arranged on the grid: the player can save it into
-any of the three, over whatever it held, with the members picked on the spots they stand
-on. A team is never saved during a dive. A saved team holds no potions, so picking it
-adds one healing potion to the party's pile for each member, in saved order, as picking
-anyone does.
+only when every member in it is available — still in the guild, not injured, not below
+half health and not out on a mission; one that isn't shows but can't be picked. A party
+is saved into a team on the second planning step, where it's arranged on the grid: the
+player can save it into any of the three, over whatever it held, with the members picked
+on the spots they stand on. A team is never saved during a dive. A saved team holds no
+potions, so picking it adds one healing potion to the party's pile for each member, in
+saved order, as picking anyone does.
 ```
 
 **Why:** The user, 2026-11-18: "I also what a place where i can save team formations.
@@ -1043,22 +1024,17 @@ defaults the build chose, not yet the user's word, and cheap to change.
 
 > Proposed 2026-11-24 · for review
 
-**Where:** `## Open Questions`, at the end of the list
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- A drop the party has no room for is lost, which is the same rule a dead member's
-  gear follows. Should a full party be able to throw something away to make room for
-  a find instead?
+None.
 ```
 
 **Proposed:**
 
 ```
-- A drop the party has no room for is lost, which is the same rule a dead member's
-  gear follows. Should a full party be able to throw something away to make room for
-  a find instead?
 - How does 8 : 7 : 6 : 5 : 4 round to whole stats?
 - When an enemy's points (share ÷ count) come out at exactly a half, which way do they
   round?
@@ -1095,8 +1071,8 @@ and can be played again as often as the guild needs. Nothing takes it off the bo
 winning it — a restock leaves it alone, the way a restock leaves a mission that is already
 out alone — so a claim mission waits as long as the dungeon does.
 
-For now the chance is rolled only on a mission that's sent and succeeds. A mission played
-as a battle never finds a dungeon, won or lost, and neither does a claim mission. A found
+The chance is rolled on any ordinary mission that succeeds, sent or played as a battle; a
+mission that fails finds nothing, and a claim mission never rolls it. A found
 dungeon's rank is the lower of the mission's and the guild's, so while everything is F,
 every dungeon found is F. Whether a mission finds a dungeon, and the whole dungeon it
 finds, is fixed as the mission is sent, so saving and loading, how time away is counted
@@ -1110,12 +1086,13 @@ dungeon's claim is still waiting.
 
 A claim mission is listed ahead of the routine missions, and it can only be played: a
 send of it is refused. A waiting claim doesn't count toward how many routine missions a
-restock fills the board with. For now the big group it needs is exactly 5 members, a
-placeholder. While it only waits it takes no mission slot, and it needs a free one to be
-played, as any played mission does. It stays on the board while its battle is on, and
-playing it a second time then is refused.
+restock fills the board with. For now the big group it needs is at least 5 members, a
+placeholder. It holds one of the guild's mission slots from the moment it appears on the
+board, and is played on that slot. The player can abandon a waiting claim, after
+confirming: the slot comes back and that dungeon is lost for good. It stays on the board
+while its battle is on, and playing it a second time then is refused.
 
-For now a claim mission has no hidden power: its battle alone decides it. It fields the
+A claim mission has no hidden power: its battle alone decides it. It fields the
 found dungeon's floor 1, battle 1 as it was drawn — the same monsters, where they stand,
 their stats and their gear — however many members go, so every attempt meets the same
 enemies. Otherwise it plays as any played mission does, from the potion pile to who comes
@@ -1218,21 +1195,17 @@ dungeon".
 
 > Proposed 2026-12-11 · for review
 
-**Where:** `## Open Questions`, at the end of the list, after the entries the changes above
-add
+**Where:** `## Open Questions`, which now reads "None."
 
 **Now says:**
 
 ```
-- Does a claim mission take one of the guild's mission slots while it's only waiting on
-  the board, or only while the group is out on it?
+None.
 ```
 
 **Proposed:**
 
 ```
-- Does a claim mission take one of the guild's mission slots while it's only waiting on
-  the board, or only while the group is out on it?
 - Does winning a claim mission pay gold?
 - Which monsters does a claim mission's battle field?
 - Do a claim mission's kills pay by the points each monster was drawn with, as a dive's
