@@ -254,13 +254,13 @@ Kills pay experience as in any combat, to the members still standing when it end
 retreat pays none.
 
 A played mission has no timer: it ends the moment its battle does, and it never
-shows among the missions out. A win pays the mission's gold at once, and nothing else. No
-one dies on a played mission: a member brought to no health drops out of the fight rather
-than dying, and comes home at 1 health, injured and still on the roster. A loss, a
-stand-off or a retreat pays nothing, and every member sent comes home injured; a won
-mission injures only those who dropped out. Every member still standing when the battle
-is decided is back at full health. Leaving with the Retreat button is a retreat, and so
-is quitting from the pause pop-up; once the battle is decided
+shows among the missions out. A win pays the mission's gold at once, less the cut for any
+extra members, and nothing else. No one dies on a played mission: a member brought to no
+health drops out of the fight rather than dying, and comes home at 1 health, injured and
+still on the roster. A loss, a stand-off or a retreat pays nothing, and every member sent
+comes home injured; a won mission injures only those who dropped out. Every member still
+standing when the battle is decided is back at full health. Leaving with the Retreat
+button is a retreat, and so is quitting from the pause pop-up; once the battle is decided
 neither one can undo it. The battle's result says how it went, so the hall's notice adds
 nothing.
 
@@ -692,3 +692,107 @@ member at the level cap does with a share, or how the figure is shown. The exact
 follows Guild Members' change note that what a kill pays is exact and never rounded. A
 capped member's share going unspent is a default the build chose, not yet the user's
 word.
+
+## Change: What a mission pays, and how the board shows it, for now
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## Missions`, the paragraph beginning "A mission takes at least its stated number
+of members" (new paragraphs after it)
+
+**Now says:**
+
+```
+A mission takes at least its stated number of members, not exactly that many — every
+member beyond the stated number takes 5% off the gold the mission pays, because the
+extras have to be paid, so sending more buys a better chance at the cost of the reward.
+Divers and specialists can both go. A member already out on a mission, or in a dive that
+hasn't ended, can't be sent, and a member out on a mission can't be promoted or dismissed
+either, not until they're back.
+```
+
+**Proposed:**
+
+```
+A mission takes at least its stated number of members, not exactly that many — every
+member beyond the stated number takes 5% off the gold the mission pays, because the
+extras have to be paid, so sending more buys a better chance at the cost of the reward.
+Divers and specialists can both go. A member already out on a mission, or in a dive that
+hasn't ended, can't be sent, and a member out on a mission can't be promoted or dismissed
+either, not until they're back.
+
+A mission's gold is its hidden power times a figure for each point, rounded down to whole
+gold, so it's fixed the moment the mission appears on the board, the same as the hidden
+power. For now that figure is 1 gold a point, a placeholder. The rank needs no figure of
+its own, since the hidden power already doubles at each rank. A claim mission has no
+hidden power and pays no gold.
+
+The board shows that gold as a band beside the rank, never as a figure: rich when the
+mission turned out harder, fair when it's as stated, poor when it turned out easier, read
+by the same 10% either side of what the rank suggests. A claim mission shows no band. No
+exact gold for a mission on the board shows anywhere before it's sent, the member picker
+included, and the board and the picker both say the stated number is the least that can
+go.
+
+For now no mission takes more than 15 members, the most a party holds. The cuts for
+extra members add up against the full gold, so two extras take 10%, and what's left
+rounds down to whole gold, though a mission that pays anything never pays under 1. The
+cut comes off a played mission's gold as well as a sent one's. Once more members are
+picked than the mission states, the picker shows the cut as a percentage, "-10% pay",
+never as gold.
+
+What a sent mission pays, its cut included, is fixed as it's sent. For now a mission
+that's out shows its band in the Crews out drawer, not its gold, since the exact figure
+would give the hidden power away. The hall's notice, and a played mission's battle
+result, give the exact gold paid after the cut.
+```
+
+**Why:** The game is built this way (queue item #285). The original says a mission's gold
+follows its hidden power, that the board shows it as rich, fair or poor rather than a
+figure, and that every extra member takes 5% off the gold. It doesn't say what a point of
+hidden power is worth, which band goes with which reading, how many members a mission can
+take, how the cuts add up or round, or what the player sees of the pay once a mission is
+picked or sent. The 1 gold a point is a placeholder. Rich, fair and poor following harder,
+as stated and easier, and every "for now", are defaults the build chose, not yet the
+user's word, and each is proposed as a question in "Questions on mission pay". The cut on
+a played mission departs from the original's "the mission's own gold is paid in full
+besides"; it's there so a played mission can't take a full party at no cost. The existing
+paragraph is unchanged.
+
+## Change: Questions on mission pay
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries that "Questions on
+the mead hall's defaults" adds
+
+**Now says:**
+
+```
+- What changes at each rank from F to SSS?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- What does recruiting cost in gold, at any rank? No doc says.
+```
+
+**Proposed:**
+
+```
+- What changes at each rank from F to SSS?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- What does recruiting cost in gold, at any rank? No doc says.
+- Does the 5% for each extra member come off a played mission's gold too, or is a played
+  mission's own gold paid in full whoever goes? The default takes it off.
+- Do the cuts add up, so two extras take 10%, or does each take 5% of what's left? The
+  default adds them up, rounds down to whole gold, and never pays under 1 gold.
+- What's the most members a mission takes? The default is 15, the most a party holds.
+- Once a mission is out, should the Crews out drawer show its gold? The default shows
+  only its band, since the gold would give the hidden power away.
+- How does the player see what extra members cost before sending? The default shows the
+  cut as a percentage in the member picker, never as gold.
+```
+
+**Why:** The game is built with a default for now on each of these, in "What a mission
+pays, and how the board shows it, for now", and none of the docs settles them. The first
+is a tension in the original's `## Missions`, which has every extra member take 5% off
+"the gold the mission pays" and a played mission's own gold "paid in full besides". The
+pending changes to this list above are unchanged.

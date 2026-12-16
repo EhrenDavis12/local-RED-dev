@@ -134,7 +134,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   mission paying experience at half a dungeon's rate when it's sent, and the hall's
   notice saying what it paid and found, a question on what the player sees of a
   mission's power, how a mission's hidden power is drawn and what a team's gear is
-  worth, and how a sent mission's experience is shared and reported).
+  worth, how a sent mission's experience is shared and reported, what a mission pays and
+  how the board shows it for now, and questions on mission pay).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
   and a dropped piece is the dungeon's rank for now, the shop paying the same for a piece whatever its condition, repair costs gold
   only for now,
@@ -196,6 +197,7 @@ The dungeon board, finding and entering dungeons, and training missions.
     - Dungeon gold and fees
     - Gear finds
     - Soul gems and rank up
+    - Mission pay
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any

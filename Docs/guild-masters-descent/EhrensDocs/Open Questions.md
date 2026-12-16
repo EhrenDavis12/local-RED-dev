@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25 and 2026-12-09, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Buying soul gems with real money isn't built, so those questions say "the proposal is" instead.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25, 2026-12-09 and 2026-12-16, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Buying soul gems with real money isn't built, so those questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -307,5 +307,20 @@ so the two questions on it say what the proposal is rather than what the game do
     shop. Soul gems now need a picture; going ahead with the yellow stand-in, labelled
     "Soul gem". Bring the crystal back for them, draw something new, or leave them as the
     yellow stand-in? (Cheap to change.)
+
+    **Answer:**
+
+### Mission pay
+
+A mission's gold follows its hidden power, the board shows it as rich, fair or poor, and
+a mission takes at least its stated number of members, each extra taking 5% off the gold.
+That's built.
+
+62. **A played mission's gold and extra members.** Every member beyond a mission's stated
+    number takes 5% off its gold, and a mission that's played pays its own gold "in full".
+    Going ahead with A, so a played mission can't take a full party at no cost. (Cheap to
+    change.)
+    - A: The 5% comes off a played mission's gold too.
+    - B: A played mission pays its full gold however many go.
 
     **Answer:**
