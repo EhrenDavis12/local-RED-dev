@@ -126,7 +126,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   questions on missions' defaults, a member on a dive can't be dismissed for now, and a
   question on dismissing a member on a dive, a mission can be played as a battle for
   now (its monsters not built from a floor's power), questions on played missions, a guild with no members and no way to hire gets
-  nothing, for now, lost health heals at home, for now, the mead hall's paid healing has
+  nothing, for now, lost health heals at home, below half health a member stays home and
+  the pickers mark who's hurt, for now, the mead hall's paid healing has
   a switch, how the mead hall runs for now, questions on the mead hall's defaults, the
   Dorms renamed the Barracks, soul gems as the second currency and where they come from,
   recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too,

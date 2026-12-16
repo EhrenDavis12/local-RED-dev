@@ -399,6 +399,21 @@ are unavailable, the way an injured member is, and the player is warned when a m
 they are sending is hurt but still eligible. Lost health and an injury heal
 on their own counts, and neither pauses or speeds up the other; the mead hall heals lost
 health only.
+
+Half health means half the member's maximum as it stands, gear included, and exactly
+half can go: 50 of 100 can be sent, 49 of 100 can't. It holds for divers and specialists
+alike, and everywhere an injury refuses: picking a member for a dive, entering or
+re-entering a dungeon, sending or playing a mission, and picking a saved team. It's read
+only as members are sent, so a member who drops below half in a dive or a played battle
+carries on. Putting on Constitution gear raises the maximum but not the health, so it can
+take a member below half.
+
+For now the warning is in the member pickers on the dungeon board and the mission board,
+and there's no confirm step when the player sends, plays or enters. A member below half
+can't be picked, and their row wears a red "Low health" chip; one who is injured as well
+reads "Injured". A member who can go but has lost health wears a neutral "Hurt" chip
+beside the tick box, picked or not. Where more than one applies, the first wins: Injured,
+then Low health, then On a mission, On the dive, Party full or Crew full, and Hurt last.
 ```
 
 **Why:** The game is built this way. The original says lost health comes back at 1 point
@@ -410,7 +425,10 @@ healing, and a played mission still sending its members home at full, are the us
 on 2026-11-24; the one exception, a member who drops out coming home at 1 health, is the
 original's `## Missions`. The "for now" rules are defaults the build chose, not yet the
 user's word.
-The half-health line is the original's.
+The half-health line is the original's, and where it's read follows its "the way an
+injured member is". How the warning shows, a chip in the pickers rather than a confirm,
+and the order of the reasons, are defaults the build chose (queue item #286), not yet the
+user's word, and cheap to change.
 
 ## Change: The mead hall's paid healing has a switch
 
