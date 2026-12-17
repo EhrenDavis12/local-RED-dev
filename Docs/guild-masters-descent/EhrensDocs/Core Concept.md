@@ -124,9 +124,9 @@ what the player can do with a member who is away. Every "for now" in the
 new paragraphs is a default the build chose, not yet the user's word, and each one is
 proposed as a question in "Questions on missions' defaults". The existing paragraphs are
 unchanged: the longer-term design stands, with ranks above F, items, materials, gear,
-milestone quests and the Herbalist's and Miner's yield. Finding a dungeon on a sent
-mission is in the first version, in The Dungeon's change "How a dungeon is found and
-claimed on the find route, for now".
+milestone quests and the Herbalist's and Miner's yield. Finding a dungeon on a mission,
+sent or played, is in the first version, in The Dungeon's change "How a dungeon is found
+and claimed on the find route, for now".
 
 ## Change: Questions on missions' defaults
 
@@ -256,14 +256,15 @@ retreat pays none.
 
 A played mission has no timer: it ends the moment its battle does, and it never
 shows among the missions out. A win pays the mission's gold at once, less the cut for any
-extra members, and nothing else. No one dies on a played mission: a member brought to no
-health drops out of the fight rather than dying, and comes home at 1 health, injured and
-still on the roster. A loss, a stand-off or a retreat pays nothing, and every member sent
-comes home injured; a won mission injures only those who dropped out. Every member still
-standing when the battle is decided is back at full health. Leaving with the Retreat
-button is a retreat, and so is quitting from the pause pop-up; once the battle is decided
-neither one can undo it. The battle's result says how it went, so the hall's notice adds
-nothing.
+extra members, and nothing else; an ordinary mission that's won can also find a dungeon,
+as The Dungeon doc's `## Finding Dungeons` says. No one dies on a played mission: a
+member brought to no health drops out of the fight rather than dying, and comes home at 1
+health, injured and still on the roster. A loss, a stand-off or a retreat pays nothing,
+and every member sent comes home injured; a won mission injures only those who dropped
+out. Every member still standing when the battle is decided is back at full health.
+Leaving with the Retreat button is a retreat, and so is quitting from the pause pop-up;
+once the battle is decided neither one can undo it. The battle's result says how it went,
+a dungeon found included, so the hall's notice adds nothing.
 
 The battle itself isn't saved, and the save doesn't change. If the game is closed partway
 through, the mission is gone, unpaid, and nobody is injured, and the potions packed for
@@ -285,6 +286,8 @@ game's, and quitting is a retreat. What a played mission
 packs is a default too, proposed as a question in The Dungeon's change "Questions on
 carrying". A member who drops out coming home at 1 health and injured, and a won mission
 injuring only those who dropped out, follow the original's `## Missions`.
+A won mission finding a dungeon follows the original's `## Finding Dungeons` in The
+Dungeon.
 
 ## Change: Questions on played missions
 

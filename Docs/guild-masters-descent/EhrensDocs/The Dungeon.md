@@ -1072,11 +1072,13 @@ winning it — a restock leaves it alone, the way a restock leaves a mission tha
 out alone — so a claim mission waits as long as the dungeon does.
 
 The chance is rolled on any ordinary mission that succeeds, sent or played as a battle; a
-mission that fails finds nothing, and a claim mission never rolls it. A found
-dungeon's rank is the lower of the mission's and the guild's, so while everything is F,
-every dungeon found is F. Whether a mission finds a dungeon, and the whole dungeon it
-finds, is fixed as the mission is sent, so saving and loading, how time away is counted
-and how often the game is opened can't change it.
+mission that fails finds nothing, and a claim mission never rolls it. A played mission
+succeeds only by winning: a loss, a stand-off, a retreat or the game closing partway
+through finds nothing. A found dungeon's rank is the lower of the mission's and the
+guild's, so while everything is F, every dungeon found is F. Whether a mission finds a
+dungeon, and the whole dungeon it finds, is fixed as the mission is sent, or as a played
+mission's battle begins, so saving and loading, how time away is counted, how often the
+game is opened and how the battle goes can't change it.
 
 A found dungeon is made the moment it's found: its depth, a whole number from its rank's
 band at even odds, and every floor, battle, monster and gear piece, drawn the way the
@@ -1105,8 +1107,8 @@ it was found, with no floor reached.
 
 **Why:** The game is built this way. The original gives the find route's chance, the
 dungeon's rank and depth band, and the claim mission that's played, stays on the board
-until it's won and asks for a big group. It doesn't say whether a played mission rolls
-the chance, which rank is picked when more than one qualifies, how a depth is picked from
+until it's won and asks for a big group. It doesn't say which rank is picked when more
+than one qualifies, how a depth is picked from
 its band, what a claim mission fields, what it pays, how big the group is, whether it
 takes a slot while waiting, or whether a second dungeon can be found while a claim
 waits. Each of those is a default the build chose, not yet the user's word. The
@@ -1115,6 +1117,8 @@ original's own open questions on these are answered for now in Open Questions'
 questions in "Questions on finding and claiming a dungeon". A dungeon already made keeps
 its depth and monsters if a default changes. Finding a dungeon on a rank-up isn't built:
 guild rank doesn't rise yet.
+A played mission's find is fixed as its battle begins so that, as with a sent mission,
+nothing after the mission starts can change what it finds.
 
 ## Change: A found dungeon's bottom floor ends the dive, for now
 

@@ -345,6 +345,11 @@ loss; there is no loot on a loss. The user: "I'm picking two and nine" (animatio
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/victory_v1/`,
 re-lettered in
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/font_v1/`.
+A won played mission lists its gold as the one Gold row. One that found a dungeon writes
+the find under that row as two lines, the hall notice's find line split at its full stop:
+"Found a dungeon of rank F." and "Its claim mission waits on the Mission Board." The
+scroll is a row taller for each, and grows wider to fit the longer one the way it does
+for a loot name, so neither wraps.
 
 **Game-ready pieces.** All 7 screens with no baked text, plus `layout.json` text slots,
 in normal, pressed and selected states (animation item #223). Still in review, not
