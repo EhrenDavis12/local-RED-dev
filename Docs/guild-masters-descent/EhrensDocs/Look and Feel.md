@@ -502,6 +502,21 @@ pop-up names soul gems among what stays behind, after the gold, and adds them to
 "You lose" lines. At the end of a dive the loot list gives the gems brought home as its
 second row, after the gold, and any lost are named in its "Left behind" line.
 
+**Claims on the Mission Board.** For now, as a going-ahead default the user can still
+change, a picked claim has a parchment Abandon button in Play's usual spot, left of the
+claim's red Play, which stands in Send's spot (queue item #290). Abandon answers a tap
+whatever members are picked. It asks first, the way the Barracks' Dismiss does: a pop-up
+titled "Abandon this claim?", its body three lines, "The F-rank dungeon is lost for
+good.", "You get the mission slot back." and "An abandoned claim can't be undone.", with
+the claim's own rank, and Keep beside a red Abandon. Keep changes nothing. After an
+abandon the message line says "Abandoned: F-rank dungeon claim.", and the board picks the
+first routine mission, else the first claim, with no members picked, as it does when a
+picked mission leaves the board. A tap on Abandon while the claim's battle is on says
+"That claim's battle is already on" and asks nothing. The Crews out button counts the
+claims waiting among the slots in use, and the drawer gives each one a card after the
+crews out and before the free slots, reading "F-rank dungeon claim" over "Waiting on the
+board", with no Finish button, since a claim has no timer.
+
 ## Map
 
 A parchment inked map, style 4, on one fixed screen with no labels for now. The user,

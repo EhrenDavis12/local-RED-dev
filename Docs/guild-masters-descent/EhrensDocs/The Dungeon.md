@@ -1049,8 +1049,10 @@ floor's power is a whole number. The pending changes to this list above are unch
 
 > Proposed 2026-12-11 · for review
 
-**Where:** `## Finding Dungeons`, the paragraph beginning "A claim mission is played rather
-than sent" (new paragraphs after it)
+**Where:** `## Finding Dungeons`, the paragraphs beginning "A claim mission is played rather
+than sent" and "A claim mission holds one of the guild's mission slots" (the first one's
+sentence beginning "Nothing takes it off the board" reworded, and new paragraphs after the
+second)
 
 **Now says:**
 
@@ -1060,6 +1062,12 @@ mission leaving the board when its battle starts: a claim mission lost stays whe
 and can be played again as often as the guild needs. Nothing takes it off the board but
 winning it — a restock leaves it alone, the way a restock leaves a mission that is already
 out alone — so a claim mission waits as long as the dungeon does.
+
+A claim mission holds one of the guild's mission slots from the moment it appears on the
+board, not only while the group is out on it. Because claims accumulate and nothing but
+winning takes one off the board, the player can abandon a waiting claim: the slot comes
+back and that dungeon is lost for good. Abandoning asks for confirmation, since the
+dungeon cannot be found again.
 ```
 
 **Proposed:**
@@ -1068,8 +1076,14 @@ out alone — so a claim mission waits as long as the dungeon does.
 A claim mission is played rather than sent, and it is the one exception to a played
 mission leaving the board when its battle starts: a claim mission lost stays where it is
 and can be played again as often as the guild needs. Nothing takes it off the board but
-winning it — a restock leaves it alone, the way a restock leaves a mission that is already
-out alone — so a claim mission waits as long as the dungeon does.
+winning it or abandoning it — a restock leaves it alone, the way a restock leaves a
+mission that is already out alone — so a claim mission waits as long as the dungeon does.
+
+A claim mission holds one of the guild's mission slots from the moment it appears on the
+board, not only while the group is out on it. Because claims accumulate and nothing but
+winning takes one off the board, the player can abandon a waiting claim: the slot comes
+back and that dungeon is lost for good. Abandoning asks for confirmation, since the
+dungeon cannot be found again.
 
 The chance is rolled on any ordinary mission that succeeds, sent or played as a battle; a
 mission that fails finds nothing, and a claim mission never rolls it. A played mission
@@ -1089,10 +1103,19 @@ dungeon's claim is still waiting.
 A claim mission is listed ahead of the routine missions, and it can only be played: a
 send of it is refused. A waiting claim doesn't count toward how many routine missions a
 restock fills the board with. For now the big group it needs is at least 5 members, a
-placeholder. It holds one of the guild's mission slots from the moment it appears on the
-board, and is played on that slot. The player can abandon a waiting claim, after
-confirming: the slot comes back and that dungeon is lost for good. It stays on the board
-while its battle is on, and playing it a second time then is refused.
+placeholder. It stays on the board while its battle is on, and playing it a second time
+then is refused.
+
+The slots in use are the missions out plus the claims waiting on the board. A routine
+mission's Send and Play are refused when those fill every slot. A claim's Play never is:
+it's played on the slot it already holds, even when every other slot is taken. A sent
+mission that finds a dungeon frees its own slot in the same step its claim appears, and a
+played one needed a free slot to begin, so a find never takes the guild past its slots.
+A claim whose battle is on isn't waiting, so it can't be abandoned then. An abandon takes
+the claim off the board and frees its slot at once, and its found dungeon is deleted with
+it: nothing of it is kept, and a later find always makes a new dungeon. Nothing else
+changes — no gold, soul gems or members — and the routine missions on the board and the
+dungeons already held stay as they are.
 
 A claim mission has no hidden power: its battle alone decides it. It fields the
 found dungeon's floor 1, battle 1 as it was drawn — the same monsters, where they stand,
@@ -1107,18 +1130,20 @@ it was found, with no floor reached.
 
 **Why:** The game is built this way. The original gives the find route's chance, the
 dungeon's rank and depth band, and the claim mission that's played, stays on the board
-until it's won and asks for a big group. It doesn't say which rank is picked when more
-than one qualifies, how a depth is picked from
-its band, what a claim mission fields, what it pays, how big the group is, whether it
-takes a slot while waiting, or whether a second dungeon can be found while a claim
-waits. Each of those is a default the build chose, not yet the user's word. The
-original's own open questions on these are answered for now in Open Questions'
-"Finding dungeons" and "Mission power and claiming a dungeon"; the rest are proposed as
-questions in "Questions on finding and claiming a dungeon". A dungeon already made keeps
-its depth and monsters if a default changes. Finding a dungeon on a rank-up isn't built:
-guild rank doesn't rise yet.
-A played mission's find is fixed as its battle begins so that, as with a sent mission,
-nothing after the mission starts can change what it finds.
+until it's won or abandoned, holds a mission slot while it waits, can wait beside other
+claims, and asks for a big group. It doesn't say which rank is picked when more than one
+qualifies, how a depth is picked from its band, what a claim mission fields, what it pays
+or how big the group is. Each of those is a default the build chose, not yet the user's
+word. "Nothing takes it off the board but winning it" no longer holds once a waiting
+claim can be abandoned, so the first paragraph names abandoning too. A claim being played
+on the slot it holds follows from its holding one, and a claim whose battle is on not
+being abandoned follows from the original's "abandon a waiting claim". The original's own
+open questions on these are answered for now in Open Questions' "Finding dungeons" and
+"Mission power and claiming a dungeon"; the rest are proposed as questions in "Questions
+on finding and claiming a dungeon". A dungeon already made keeps its depth and monsters if
+a default changes. Finding a dungeon on a rank-up isn't built: guild rank doesn't rise
+yet. A played mission's find is fixed as its battle begins so that, as with a sent
+mission, nothing after the mission starts can change what it finds.
 
 ## Change: A found dungeon's bottom floor ends the dive, for now
 
