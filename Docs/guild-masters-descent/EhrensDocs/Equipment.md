@@ -321,9 +321,9 @@ armoured type has.
 **Proposed:**
 
 ```
-Each member carries one weapon and has three accessory slots beside it. The weapon's kind
-is fixed by the combat type and never changes over a member's life; what changes is its
-quality.
+Each diver carries one weapon and has three accessory slots beside it; a specialist has
+the three accessory slots and no weapon. The weapon's kind is fixed by the combat type
+and never changes over a member's life; what changes is its quality.
 
 The six weapon kinds, one per combat type:
 
@@ -368,9 +368,11 @@ stat, which level-ups raise as before. An accessory never wears down or breaks. 
 sells every armour type and all five accessories, at every class from F up to the guild's
 rank.
 
-Any armour type or accessory can go in any accessory slot, and nothing stops two or three
-slots holding the same type: a member can wear three armours, or three boots, if the
-player wants. Every piece in an accessory slot adds what it gives to the member wearing
+Any armour type or accessory can go in any of a diver's accessory slots, and nothing
+stops two or three slots holding the same type: a diver can wear three armours, or three
+boots, if the player wants. A specialist's slots take only the five accessories, never an
+armour type, the shields and boots included, though two or three of them can hold the
+same accessory. Every piece in an accessory slot adds what it gives to the member wearing
 it.
 
 A member's damage comes from whichever of Strength, Dexterity or Intelligence its type
@@ -413,7 +415,13 @@ waits on what each armour type adds. For the owner to reconcile: Individual Type
 Guild Members' `## Combat Types` has type advantages coming partly from "how much defence
 each kind of armour adds", and Battle Test's teams each wear their own type's armour.
 Shields coming in the quality classes with rolled numbers, like all armour, is the
-user's answer of 2026-12-06: "yes".
+user's answer of 2026-12-06: "yes". A specialist having the three accessory slots and no
+weapon is the originals', in `## Assignment`: "no weapon and no armour" and "A
+specialist has accessory slots, though." Its slots taking only the five accessories is a
+default the build chose (queue item #296), not yet the user's word, proposed as a
+question in Open Questions and set out in Specialists' change "A specialist wears only
+rings, the amulet and the charm, for now". A specialist recruit never arrives with any
+gear.
 
 ## Change: For now the shop sells healing potions and the five buffs
 

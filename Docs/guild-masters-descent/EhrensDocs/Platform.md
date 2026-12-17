@@ -98,6 +98,10 @@ unchanged, even where its range now lies outside the new type's band. The pieces
 before anything checks whether the save can be true, so an old save's armour is never
 what makes it one the game can't read.
 
+A save made by a version where specialists wear accessories is one an older version of
+the game reports as made by a newer one, though nothing in a save's shape changed for it,
+so an older version never loads one and takes a specialist's accessories off.
+
 Maximum health is never taken from a save: every member's and every monster's comes from
 the Constitution saved with them, a member's with what any accessory they wear adds, so a
 save made before health followed Constitution loads under the rule as it is now.

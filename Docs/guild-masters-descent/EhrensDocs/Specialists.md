@@ -199,10 +199,54 @@ doc for how a Luck check and its bag of fifty work. A True fully heals that memb
 costs no gold at all.
 
 For now the mead hall's heal is the Cook's highest stat without its gear: gear that
-raises a stat doesn't make the Cook heal more.
+raises a stat doesn't make the Cook heal more. The heal's Luck check does count a Lucky
+Charm, since it reads the Cook's Luck.
 ```
 
-**Why:** The game is built this way (queue item #189). The original says a heal is the
-Cook's own highest stat, but not whether gear that raises a stat counts. Leaving gear out
-is a default the build chose, not yet the user's word, and it's proposed as a question in
-"Questions on the Cook".
+**Why:** The game is built this way (queue items #189 and #296). The original says a heal
+is the Cook's own highest stat, but not whether gear that raises a stat counts. Leaving
+gear out is a default the build chose, not yet the user's word, and it's proposed as a
+question in "Questions on the Cook". It matters now that a Cook can wear a ring, the
+amulet or the charm, in "A specialist wears only rings, the amulet and the charm, for
+now". The Luck check counting a Lucky Charm follows Equipment's rule that an accessory's
+raise counts wherever the game reads that stat.
+
+## Change: A specialist wears only rings, the amulet and the charm, for now
+
+> Proposed 2026-12-17 · for review
+
+**Where:** `## Equipment`
+
+**Now says:**
+
+```
+A specialist has no equipment — no weapon and no armour. So a specialist's defence comes
+from Constitution alone.
+```
+
+**Proposed:**
+
+```
+A specialist has no weapon and no armour. So a specialist's defence comes from
+Constitution alone.
+
+For now a specialist has the three accessory slots a diver has, and they take only the
+five accessories — the Ring of Might, the Ring of Swiftness, the Ring of Insight, the
+Amulet of Vigour and the Lucky Charm — never an armour type, the shields and boots
+included. A worn accessory works on a specialist the way it does on a diver, and an
+Amulet of Vigour reaches a specialist's defence only through the Constitution it raises.
+A specialist recruit arrives with nothing in its slots.
+```
+
+**Why:** The game is built this way (queue item #296). For the owner to reconcile: this
+section says "A specialist has no equipment", and Equipment's `## Assignment` says the
+same and then "A specialist has accessory slots, though." The proposal keeps "no weapon
+and no armour" and gives the slots. What goes in them is a default the build chose, not
+yet the user's word: of the two ways the originals read — rings, the amulet and the charm
+only, or anything a diver can put in the slots, armour and shields included — the build
+went ahead with the first, which keeps a specialist's defence on Constitution alone, and
+it's proposed as a question in Open Questions. Everything else about the slots is the
+diver's rule, in Equipment's `## Assignment` and its changes: they're changed in the
+Barracks, locked for a dive, and a dead specialist's pieces come home a slot a piece. The
+one exception is the Cook's mead hall heal, in "The Cook's mead hall heal leaves out
+gear, for now".

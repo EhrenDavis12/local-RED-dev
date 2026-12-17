@@ -138,7 +138,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   only for now,
   open questions on stores and condition, a zero-damage hit still wears gear, a dead
   member's gear takes slots for now, the shop selling every class from F up to the
-  guild's rank, one weapon and three accessory slots with the five accessories, a broken
+  guild's rank, one weapon and three accessory slots with the five accessories, a
+  specialist's slots taking only the five accessories, a broken
   piece adding nothing, each hit wearing one piece of armour picked at random, the shop
   selling healing potions and the five buffs, F rank and rolled when used, for now, a
   member's gear locked for a dive for now, a piece's stats showing in the picker and in
@@ -195,12 +196,14 @@ The dungeon board, finding and entering dungeons, and training missions.
     - Gear finds
     - Soul gems and rank up
     - Mission pay
+    - Specialists' gear
 - `EhrensDocs/Platform.md` — new doc proposed for the originals (Platform): the iPhone
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any
   special waiting to go off and the three saved teams, experience saved exactly in whole
   parts of a point, and an old save's armour and shields moved into the accessory slots
-  as the new armour types.
+  as the new armour types, and a save from a version where specialists wear accessories
+  reported as newer by an older one.
   - Orientation
   - Saving
   - Open Questions
@@ -230,7 +233,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
   open questions on the Cook, every potion carrying a rank and its amount rolled when
   it's used for now, questions on potion ranks, and the Alchemist recruited from the
-  start with no ability yet for now, and the Cook's mead hall heal leaving out gear for
-  now).
+  start with no ability yet for now, the Cook's mead hall heal leaving out gear for now,
+  its Luck check counting a Lucky Charm, and a specialist wearing only rings, the amulet
+  and the charm for now).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.

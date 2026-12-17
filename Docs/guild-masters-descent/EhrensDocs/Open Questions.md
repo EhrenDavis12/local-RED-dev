@@ -345,3 +345,17 @@ That's built.
     - B: A played mission pays its full gold however many go.
 
     **Answer:**
+
+### Specialists' gear
+
+A specialist — the Cook, the Porter, the Alchemist — has the three accessory slots a
+diver has, and no weapon. That's built.
+
+66. **What a specialist can wear.** The Specialists doc says a specialist has no weapon
+    and no armour; the Equipment doc gives it accessory slots, and any member can put any
+    armour type in those. Going ahead with A, so a specialist's defence still comes from
+    Constitution alone. (Cheap to change.)
+    - A: Rings, the amulet and the charm only.
+    - B: Anything a diver can put in those slots, armour and shields included.
+
+    **Answer:**

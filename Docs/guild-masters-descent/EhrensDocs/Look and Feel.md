@@ -455,7 +455,8 @@ allow, with the Weapon and Accessories labels above them, resting on the card's 
 edge at the same height for every member with no treatment row. Each card shows the
 piece's picture, its class letter and its name, or a dashed "Empty". Tapping a card
 opens its picker. A specialist has no weapon card; its three accessory cards stand where
-a diver's are. While a
+a diver's are, and on the recruiting board a specialist candidate's detail shows the same
+three cards, empty, where a diver candidate's shows four. While a
 member is below the level cap, the card shows Level, its figures, the bar and the XP
 line. At the level cap with a rank to go to, a red "Rank up" button stands where Level
 was, and nothing else on the card moves; a member at the top rank at the cap keeps Level,
