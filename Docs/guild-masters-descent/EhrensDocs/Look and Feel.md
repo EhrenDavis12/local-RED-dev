@@ -465,9 +465,15 @@ gold's row at the top left, after the gold's number, even at 0. In the Barracks 
 rank up's price shows the gems only when it has some, after the gold's, and when the
 guild is short a tap says "Need 10 soul gems" — or names the gold, when both
 are short. On the recruiting board a candidate's row ends with its gold price and then its
-gem price, and the detail shows both, and the player pays one or the other, never both;
-a hire the guild can't cover in the currency chosen says so, as "Not enough soul gems."
-and "Need 10.", checked after the roster. A cleared floor's victory list gives the
+gem price, and the detail shows both, and the player pays one or the other, never both.
+For now, as a going-ahead default the user can still change, the detail has two pay
+buttons side by side, gold then soul gems, each with its price. A full roster is checked
+first: both buttons are dashed and "Roster full." and "Make room in the Barracks." show
+up front, whichever currency the player would pick. A button whose currency the guild
+can't cover is dashed with its price red, the Barracks' way, and a tap on it says so
+beside the buttons, as "Not enough soul gems." and "Need 10." — the number is the price,
+not what's missing — and changes nothing. A shortfall is never said before a tap, and
+being short in the other currency is never said. A cleared floor's victory list gives the
 floor's gems as its second row, after the gold, so the list holds up to six rows. The
 dive screen shows the gems found so far, as "3 soul gems", at the right end of the "Your
 party" line, and only in a dungeon that can drop them, D rank and deeper. The Leave
@@ -609,3 +615,7 @@ fill-in buckets of animation item #185 are unheard and not approved.
   F card with no rank. Should the F cards say "(F)" too?
 - The battle screen's drink and buff buttons each show one count, every rank of the kind
   together. Should they show a count for each rank instead?
+- The recruiting board's detail has two pay buttons side by side, one for gold and one
+  for soul gems. Is that the control wanted for choosing what to pay with?
+- A recruiting board pay button the guild can't cover says why only when it's tapped,
+  the Barracks' way. Should it say why up front instead?

@@ -327,33 +327,38 @@ this list above are unchanged.
 
 > Proposed 2026-11-17 · for review
 
-**Where:** `## The Economy`, after the paragraph that "The guild can't go into debt" adds
+**Where:** `## The Economy`, the first paragraph (a new paragraph after it)
 
 **Now says:**
 
 ```
-Gold is the money in the game.
+Gold is the money in the game, and soul gems are the second. The guild can't go into
+debt: its gold and its soul gems never drop below zero, and a payment the guild can't
+cover doesn't happen — nothing changes.
 ```
 
 **Proposed:**
 
 ```
-Gold is the money in the game. The guild can't go into debt: its gold never drops below
-zero, and a payment the guild can't cover doesn't happen — nothing changes.
+Gold is the money in the game, and soul gems are the second. The guild can't go into
+debt: its gold and its soul gems never drop below zero, and a payment the guild can't
+cover doesn't happen — nothing changes.
 
-For now nothing happens when the guild is stuck. If every member has died, the gold is
-under the cheapest hire, and nothing in the stores sells for enough to make up the
-difference, the game gives no help — no free recruit, no gold trickling in, and no screen
-saying the guild has fallen. The player is better off starting a new game. This will
-change later.
+For now nothing happens when the guild is stuck. If every member has died, the gold and
+the soul gems are each under the cheapest hire's price in that currency, and nothing in
+the stores sells for enough to make up the gold, the game gives no help — no free
+recruit, no gold trickling in, and no screen saying the guild has fallen. The player is
+better off starting a new game. This will change later.
 ```
 
 **Why:** The user, 2026-11-17: "For now nothing at this point a user is better off starting
 a new game. This will be changed later." No doc said what happens to a guild with no
 members and no money. Death is permanent and the guild can't go into debt, so a guild in
 this state can never move again. A guild with even one living member is never stuck,
-because missions cost nothing to send and pay gold. Starting a new game over the stuck
-save already asks the player first, as the Platform doc's save slots say.
+because missions cost nothing to send and pay gold, and neither is one holding the gem
+price of a hire, since a hire can be paid in soul gems instead of gold. Starting a new game
+over the stuck save already asks the player first, as the Platform doc's save slots say.
+The existing paragraph is unchanged.
 
 ## Change: Lost health heals at home, for now
 
@@ -814,3 +819,36 @@ pays, and how the board shows it, for now", and none of the docs settles them. T
 is a tension in the original's `## Missions`, which has every extra member take 5% off
 "the gold the mission pays" and a played mission's own gold "paid in full besides". The
 pending changes to this list above are unchanged.
+
+## Change: Questions on what a hire costs in soul gems
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries that "Questions on
+mission pay" adds
+
+**Now says:**
+
+```
+- What changes at each rank from F to SSS?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- What does recruiting cost in gold, at any rank? No doc says.
+```
+
+**Proposed:**
+
+```
+- What changes at each rank from F to SSS?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- What does recruiting cost in gold, at any rank? No doc says.
+- What does recruiting cost in soul gems, at any rank or tier? No doc says. The default
+  is 2 at F or Novice, 3 at E or Apprentice, 5 at D or Journeyman, then 10 at C or Adept
+  and doubling each rank or tier to 320 at SSS.
+- Does a specialist's gem price differ from a diver's at the same rank or tier, the way
+  its gold price does? The default is one gem price for both.
+```
+
+**Why:** A hire can be paid in soul gems instead of gold, as `## The Recruiting Board`
+says, so the game has a gem price for every rank and tier, and no doc gives a figure.
+Each default is a placeholder the build chose, not yet the user's word. The pending
+changes to this list above are unchanged.

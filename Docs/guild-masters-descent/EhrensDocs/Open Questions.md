@@ -310,6 +310,19 @@ so the two questions on it say what the proposal is rather than what the game do
 
     **Answer:**
 
+63. **What recruiting costs in soul gems.** A hire can be paid in soul gems instead of
+    gold, and no doc gives the gem price. Going ahead with 2 soul gems at F or Novice, 3
+    at E or Apprentice, 5 at D or Journeyman, then 10 at C or Adept, doubling each rank
+    or tier to 320 at SSS. What should it be? (Cheap to change.)
+
+    **Answer:**
+
+64. **A specialist's gem price.** A specialist costs 80 gold to a diver's 100. Going
+    ahead with one gem price for both at the same rank or tier. Should a specialist cost
+    fewer gems too? (Cheap to change.)
+
+    **Answer:**
+
 ### Mission pay
 
 A mission's gold follows its hidden power, the board shows it as rich, fair or poor, and

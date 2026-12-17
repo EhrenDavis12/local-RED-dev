@@ -120,23 +120,17 @@ The dungeon board, finding and entering dungeons, and training missions.
   questions on it, a tie for least health and how the rows share the eighty for now, using
   a buff potion mid-fight for now, a God's Wish's Trues drawn first and turned back at the
   battle's end for now, and questions on buff potions).
-- `EhrensDocs/Core Concept.md` — proposed changes to Core Concept.md (the guild can't go
-  into debt, open questions on the roster, injury and a new guild, how time away is
-  counted, missions in the first version as F-rank jobs that pay gold, open
-  questions on missions' defaults, a member on a dive can't be dismissed for now, and a
-  question on dismissing a member on a dive, a mission can be played as a battle for
-  now (its monsters not built from a floor's power), questions on played missions, a guild with no members and no way to hire gets
-  nothing, for now, lost health heals at home, below half health a member stays home and
-  the pickers mark who's hurt, for now, the mead hall's paid healing has
-  a switch, how the mead hall runs for now, questions on the mead hall's defaults, the
-  Dorms renamed the Barracks, soul gems as the second currency and where they come from,
-  recruiting costing soul gems from C rank up, a dismissed member's soul gems lost too,
-  questions on soul gems, a mission's hidden power deciding it against the team sent, a
-  mission paying experience at half a dungeon's rate when it's sent, and the hall's
-  notice saying what it paid and found, a question on what the player sees of a
-  mission's power, how a mission's hidden power is drawn and what a team's gear is
-  worth, how a sent mission's experience is shared and reported, what a mission pays and
-  how the board shows it for now, and questions on mission pay).
+- `EhrensDocs/Core Concept.md` — proposed changes to Core Concept.md (three questions on
+  the roster, injury and a new guild; how time away is counted; missions in the first
+  version as F-rank jobs that pay gold; questions on missions' defaults; a member on a
+  dive can't be dismissed for now; a question on dismissing a member on a dive; a mission
+  can be played as a battle for now; questions on played missions; a guild with no
+  members and no way to hire gets nothing for now; lost health heals at home for now; the
+  mead hall's paid healing has a switch; how the mead hall runs for now; questions on the
+  mead hall's defaults; the recruiting board shows exact stat numbers; how a mission's
+  hidden power is drawn and what a team's gear is worth; how a sent mission's experience
+  is shared and reported; what a mission pays and how the board shows it for now;
+  questions on mission pay; and questions on what a hire costs in soul gems).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
   and a dropped piece is the dungeon's rank for now, the shop paying the same for a piece whatever its condition, repair costs gold
   only for now,
