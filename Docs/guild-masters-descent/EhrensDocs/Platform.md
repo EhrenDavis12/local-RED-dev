@@ -157,7 +157,8 @@ For now:
   save loads.
 - A saved battle's buffs that can't be true are fixed as it loads: a raise below none
   goes to none, and a member's unspent God's Wish Trues are held between none and the
-  smaller of 2 and the Trues left in their bag. The save loads.
+  smaller of the most an SSS God's Wish converts, 10 for now, and the Trues left in their
+  bag — the save holds each member's unspent count, not the wish's roll. The save loads.
 - A saved dive's loot that can't be true — fewer than none of anything, a material or
   rank that doesn't exist, or more found since the last rest area than the party carries
   in all — makes the save one the game can't read, as the dive's gold does.

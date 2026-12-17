@@ -90,8 +90,9 @@ is rolled when it's used, never when it's bought, dropped or packed: a healing p
 as it's drunk, a buff's as its use takes effect. The roll is a whole number from the
 bottom of its rank's band to the top, both ends included, every one as likely, and the
 four stat buffs share the one buff band. God's Wish carries a rank like any potion, and
-turns a number of Falses into Trues rolled in its rank's band, from roughly 2 to 3 at F
-up to roughly 8 to 10 at SSS. Wherever the game, not the player, picks which
+turns a number of Falses into Trues rolled in its rank's band, from 2 to 3 at F up to 8
+to 10 at SSS: a table of its own rather than a band that doubles, no rank worse than the
+one below it at either end. Wherever the game, not the player, picks which
 potion of a kind to use — a drink, a buff use, the healing potion a newly picked member
 adds to a dive's plan, or a played mission's packing — it takes the lowest rank first.
 ```
@@ -106,6 +107,8 @@ brewed potion inside its band, which a potion counted only by kind and rank can'
 so brewing will need a brewed potion to carry a figure of its own. Nothing brews yet:
 a dive drops F, and the shop sells every rank up to the guild's, which is F while no
 guild rises above it, so every potion in the game is F and rolls across the whole F band.
+God's Wish's ends are the original's; the ranks between are placeholders, kept in the
+game's tuning file with the others.
 
 ## Change: Questions on potion ranks
 
