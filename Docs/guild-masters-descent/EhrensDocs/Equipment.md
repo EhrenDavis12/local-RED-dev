@@ -79,8 +79,9 @@ member contributes to by carrying some of the loot; otherwise the gear is lost.
 For now each piece a dead member had on — their weapon and whatever is in their
 accessory slots, broken or not — takes one slot. The room left is counted as the dive
 ends: the slots of the members still alive, a Porter's extra ones too, and for now the
-party's potions take none of it. A dead member's slots count for nothing, and no potion
-or gold is left behind to make room for gear, though loot is: the
+party's potions take none of it. It isn't counted when the member falls, so the gear can
+still push out a find the party made room for on the way. A dead member's slots count for
+nothing, and no potion or gold is left behind to make room for gear, though loot is: the
 gear takes its slots first, and loot gets what's left. The pieces come home in the order
 the party was picked, each dead member's weapon first, then what is in their accessory
 slots, slot 1 first, and go back to the stores, held by no one; whatever no longer fits

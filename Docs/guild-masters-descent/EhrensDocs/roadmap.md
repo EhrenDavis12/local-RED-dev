@@ -206,7 +206,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   - Open Questions
 - `EhrensDocs/The Dungeon.md` — proposed changes to The Dungeon.md (starting dungeon, a dive
   drops ore, herb and healing potions and gear on set floors, how a dive finds a weapon or
-  armour piece for now, a floor is a series of battles whose gold drops at the end, turning
+  armour piece for now, how a full party makes room for a find for now, a floor is a series of battles whose gold drops at the end, turning
   back anywhere and gold taking no slots for now, enemies
   are monsters with a rank and level, a floor's monsters the
   same every dive and where each stands, how a monster's gear is rolled and paid for, for

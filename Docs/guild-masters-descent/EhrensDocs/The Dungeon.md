@@ -94,8 +94,9 @@ materials or items", its last two bullets (new paragraphs after the list)
 ```
 - A weapon or a piece of armour drops on the last fighting floor before each rest area,
   and on the dungeon's last floor.
-- A drop the party has no room for is lost, the same way a dead member's gear is lost
-  when there's no capacity left for it.
+- A drop the party has no room for isn't lost: the party can throw something away to make
+  room for it instead. The find is shown and the choice offered while the dive is
+  running.
 
 One piece drops on each of those floors, however deep, and a floor that is both
 drops one. A rest area is never fought, so it drops nothing, even as the dungeon's last
@@ -113,10 +114,11 @@ Equipment's change "For now a mission yields only gold, and a dropped piece is t
 dungeon's rank".
 
 Until the dive ends a dropped piece is the party's as a whole, like the loot: it isn't in
-the stores and can't be put on. It takes one slot. As the dive ends, the room the fallen
-members' gear leaves goes to the dropped pieces next, the deepest first, and the loot
-gets what's left. A piece that doesn't fit isn't lost: the party can throw something
-away for it, chosen while the dive is running. Going home at a rest area brings every
+the stores and can't be put on. It takes one slot, from the moment the party takes it in.
+A piece that doesn't fit isn't lost: the party can throw something away for it, chosen
+while the dive is running, as "How a full party makes room for a find, for now" says. As
+the dive ends, the room the fallen members' gear leaves goes to the dropped pieces next,
+the deepest first, and the loot gets what's left. Going home at a rest area brings every
 piece that fits; turning back between rest areas, a stand-off included, loses the pieces
 found since the last rest area, and the rest come home if they fit. A party with no one
 left alive brings none out. A piece that comes home goes into the guild's stores, held
@@ -136,7 +138,7 @@ long for the page scrolls. The page also says how the dive ended and how many fe
 ```
 
 **Why:** The game is built this way. The original says where a weapon or a piece of
-armour drops and that a drop with no room is lost, but not how many pieces drop, which
+armour drops and that a drop with no room isn't lost, but not how many pieces drop, which
 it is, whose kind, how it's carried home or what it comes before. The original settles
 two of these: one piece drops, and a full party can throw something away to make room
 for a find. The rest are defaults the build chose, not yet the user's word: a weapon or
@@ -144,6 +146,84 @@ armour at even odds and never a shield or an accessory, a weapon of any of the s
 and armour of the six armour types that aren't shields, the pieces coming home after the
 fallen gear and before the loot with the deepest first, and a floor cleared again
 dropping again. They're proposed as questions in "Questions on gear finds".
+
+## Change: How a full party makes room for a find, for now
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## The Dungeon`, the paragraph beginning "Capacity is counted in slots" (new
+paragraphs after it)
+
+**Now says:**
+
+```
+Capacity is counted in slots, and every member carries 5 slots. Some members carry extra
+slots restricted to a particular kind of thing — the Specialists doc covers which ones.
+A belt worn in an accessory slot adds slots as well — the Equipment doc covers it.
+A potion takes 1 slot, and so does an item of loot — they cost the same, because if loot
+were free a party would simply fill every slot with potions. At one slot each, the
+choice is how many potions to pay for in treasure.
+```
+
+**Proposed:**
+
+```
+Capacity is counted in slots, and every member carries 5 slots. Some members carry extra
+slots restricted to a particular kind of thing — the Specialists doc covers which ones.
+A belt worn in an accessory slot adds slots as well — the Equipment doc covers it.
+A potion takes 1 slot, and so does an item of loot — they cost the same, because if loot
+were free a party would simply fill every slot with potions. At one slot each, the
+choice is how many potions to pay for in treasure.
+
+The room is counted while the dive runs, not only as it ends. For now the party's room is
+the slots of its living members, a Porter's extra ones too, and what fills it is what the
+dive has found and the party has taken in: each unit of loot takes one slot, and so does
+each piece of gear. Gold, soul gems, the party's potion pile and the gear the members have
+on take none of it, and a fallen member's slots count for nothing.
+
+When a floor is cleared, as much of what it dropped as fits goes in by itself, the piece
+first and then the loot, in the order the dive's end brings things home. If anything is
+left over, the dive stops on a "Not enough room" pop-up before it goes on: before the next
+floor's first battle, before a rest area's choices, and on a dungeon's bottom floor before
+the dive ends. It shows the finds that didn't fit and everything the party carries that
+takes room, found on this floor or an earlier one, and the player throws carried things
+away and takes finds, a unit of loot or a piece at a time. Taking needs at least one find
+taken and no more slots than the free room plus what was thrown. Leave finds throws
+nothing, leaves every find on offer, and always works. For now nothing else closes the
+pop-up: while it waits the dive can't fight, push on, go home or turn back, Auto waits
+behind it, and it opens again whenever the dive screen is opened with the choice still
+waiting, after a load included. What is thrown or left is gone for good, and the end page
+names it in its "Left behind" line.
+
+For now only the new finds must fit. The free room is the room less what the party
+carries, never below 0, so a party a fall has left over its room is never made to throw
+things away to get back under it, and what the fall left over is cut as the dive ends. A
+fall never opens the pop-up: the room a fallen member's gear asks for is counted only as
+the dive ends, so it can still push out a find the party made room for.
+
+A find taken from the pop-up is found on the floor that dropped it. On the floor before a
+rest area the rest area isn't reached until the choice is made, so the rest area makes the
+find safe with the floor's other finds, and turning back between rest areas loses it with
+everything else found since the last one. For now throwing a unit of loot takes one found
+since the last rest area first, so what is already safe stays safe, and throwing a piece
+of a kind and class the party carries more than one of takes one found since the last rest
+area first, then the one found most recently.
+
+A dive saved while the pop-up waits loads with the same finds waiting and the same things
+carried, and nothing is rolled a second time. What was thrown or left so far is saved too,
+so the "Left behind" line is still right after a load.
+```
+
+**Why:** The game is built this way. The original says a find the party has no room for
+isn't lost, and that the party can throw something away for it while the dive is running,
+but not when the choice opens, what can be thrown, what a find taken this way counts as,
+or what a fall that takes room away does to it. Counting the room while the dive runs is
+what lets the choice be made then. The rest are defaults the build chose, not yet the
+user's word: what fits going in by itself, the piece first; only the new finds having to
+fit after a fall, the fall's overflow cut as the dive ends; the pop-up closing only on
+Take or Leave finds; and what is thrown being found since the last rest area first, then,
+for a piece, the most recent. The last three are proposed as questions in "Questions on
+carrying".
 
 ## Change: Soul gems drop with the floor's gold, for now
 
@@ -909,6 +989,13 @@ None.
 - Do potions and loot compete for slots during the dive, or only on the way out?
 - When a member is taken off the party while it's planned, does the healing potion
   picking them added go back to the stores?
+- When a member falls and the party is left carrying more than it has room for, and the
+  next find doesn't fit, must the player throw things away until the party is back within
+  its room, or only not take more than the free room allows?
+- While the "Not enough room" pop-up is up, can the player leave it for the map and
+  decide later, or must they take or leave the finds first?
+- When the party throws away a weapon or armour piece and carries several of the same
+  kind and class, which one goes?
 ```
 
 **Why:** Answered 2026-12-03: "One shared pile no longer slotted item." — the party
@@ -921,9 +1008,12 @@ potions are packed at the start of a raid and come back at its end, for now": a 
 mission, which has no planning step, packing one healing potion for each member sent
 while the stores last, where a dive packs what the player chose; and a member taken off
 giving one healing potion back. The question on potions and loot has a default too, in
-"For now a dive drops ore, herb and healing potions, and gear on set floors": they never
-compete, since loot takes room only on the way out, counted as the dive ends, and the
-potions take none of it. The pending changes to this list above are unchanged.
+"How a full party makes room for a find, for now": they never compete, since the potions
+take none of the room the loot takes, while the dive runs or as it ends. The three
+questions on making room for a find have defaults in the same change: only the new finds
+having to fit, what a fall left over cut as the dive ends; nothing but Take or Leave finds
+closing the pop-up; and a piece found since the last rest area going first, then the one
+found most recently. The pending changes to this list above are unchanged.
 
 ## Change: Questions on loot
 
