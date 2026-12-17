@@ -31,7 +31,9 @@ slots where a diver's accessory cards are.
    specialist, and neither does any of the eight armour types, in any slot. Boots and both
    shields count as armour here, because the game treats them as armour types. Two or
    three slots can hold the same accessory, as on a diver. A specialist's picker lists
-   only pieces that fit. Divers' slots don't change. — `Specialists.md` `## Equipment` and
+   only pieces that fit. A weapon or armour offered to a specialist is refused as
+   `WrongType`, the refusal any piece that doesn't fit its slot gets; `CarriesNoGear` is
+   no longer returned for anyone. Divers' slots don't change. — `Specialists.md` `## Equipment` and
    `Equipment.md` `## Assignment` ("no weapon and no armour"); EhrensDocs `Equipment.md`
    "Each member carries one weapon and three accessory slots" (the armour types and the
    five accessories); report #282, question 3 (a).
@@ -49,7 +51,8 @@ slots where a diver's accessory cards are.
 5. A specialist's accessory raise counts wherever the game reads that stat, the same as a
    diver's. In a fight that includes a played mission's battle, and it also counts in the
    specialist's maximum health. A buff adds on top. The raise never changes the
-   specialist's own stat, and the exception is requirement 6. — `Equipment.md`
+   specialist's own stat. The one exception to "counts wherever the game reads that stat"
+   is the Cook's mead hall heal amount, in requirement 6. — `Equipment.md`
    `## What a Member Carries`; EhrensDocs `Platform.md` `## Saving` ("a member's with what
    any accessory they wear adds").
 6. A Cook's mead hall heal is still its highest stat *without* gear. The heal's Luck check
@@ -79,18 +82,28 @@ slots where a diver's accessory cards are.
 11. When a save loads, a stat accessory in a specialist's accessory slot stays where it
     is. A weapon or any armour type on a specialist is fixed as the save loads: the piece
     comes off and goes back to the stores, held by no one, and the save loads. The existing
-    fix-ups apply to specialists the same way, including a piece on two members staying
-    with the one hired first, and a piece in two slots staying in the first. — EhrensDocs
-    `Platform.md` `## Saving`, "For now" list ("a weapon or armour on a specialist").
+    fix-ups apply to specialists the same way. A piece on two members stays with the
+    lower member ID (IDs follow hire order and are never reused), and a piece in two slots
+    stays in the first. — EhrensDocs `Platform.md` `## Saving`, "For now" list ("a weapon
+    or armour on a specialist").
+12. The save version goes up by one, `SaveFile.CurrentVersion` from 32 to 33, so an older
+    build reports a save from this one as made by a newer version instead of loading it
+    and stripping a specialist's accessories. The save format itself doesn't change. —
+    EhrensDocs `Platform.md` `## Saving` ("one made by a newer version of the game, is
+    reported as such and left on the phone as it is"); settled for #296 at PRD review.
 
-**Barracks**
+**Barracks and recruiting board**
 
-12. A specialist's card has no weapon card. Its three accessory cards stand where a
+13. A specialist's card has no weapon card. Its three accessory cards stand where a
     diver's accessory cards are, and the "Specialists carry no gear" inset is gone. Each
     card shows what a diver's does: the piece's picture, class letter and name, or a dashed
     "Empty". A tap opens its picker, and while the specialist is on a dive the cards show
     the diver's locked state. — EhrensDocs `Look and Feel.md` `## Menus and the scroll`,
     "The Barracks".
+14. On the recruiting board, a specialist candidate's detail no longer says "Specialists
+    carry no gear". It shows three empty accessory slots, like a specialist's Barracks card
+    with nothing worn, and no weapon slot. — Mirrors EhrensDocs `Look and Feel.md`
+    `## Menus and the scroll`, "The Barracks"; settled for #296 at PRD review.
 
 ## Out of Scope
 
@@ -109,9 +122,3 @@ slots where a diver's accessory cards are.
   `Specialists.md` "Questions on the Cook".) Until now no Cook could wear gear, so the
   "leaves out gear" default had no effect. This feature is what makes it matter.
   Requirement 6 builds the default.
-- *Proposal, the PRD author's own:* the recruiting board's detail for a specialist
-  candidate also says "Specialists carry no gear", and no doc covers it. Default: drop the
-  line and show three empty accessory slots, as the Barracks does.
-- *Proposal, the PRD author's own:* should the save version go up, so that an older build
-  reports a newer save rather than loading it and stripping a specialist's accessories?
-  Default: yes.
