@@ -426,23 +426,31 @@ more. There's no reason to go to a details page anymore if the main page can now
 those stats." (queue item #269). The card is two bands with a message lane between them;
 the user approved it 2026-12-15: "Yes release it" (queue item #274). The top band is who
 the member is and how they are. At its left is the portrait column: the portrait in its
-own tray, one width for everyone, and for an injured member a shorter tray with a red
-Heal under it, as wide as the tray, reading "Heal", a gold coin and the cost. Beside it
+own tray, one width and one height for everyone. Beside it
 come the title on one line, set smaller rather than wrapped when it is long; Level and
 Health side by side, each its word, its figures and a bar; the XP line, as "XP 40 / 100",
 under Level; and the status chip under Health at the right: the injury and the minutes
 left in red, or "On a mission", or "On a dive". Last in the band the five stats sit in one
 tray, each a big number over its short word (Str, Con, Dex, Int, Luck) with a divider
 between neighbours, and Dismiss closes the row at the card's right edge. The portrait
-column, the stats tray and Dismiss end on one line. Under the band is the message lane,
+column, the stats tray and Dismiss end on one line. For now, as a going-ahead default the
+user can still change, a member with a treatment to buy has a row of red buttons under
+the top band (queue item #288). While the member is injured it holds Heal, reading
+"Heal", a gold coin and the cost, as wide as the portrait column, and beside it a second
+Heal with the soul gem's picture and the gem price; while the member has lost health and
+is healing, it holds Restore, with the gem's picture and the gem price. The row pushes the
+message lane and the item cards down by its own height, and the card scrolls to reach the
+gear; a member with nothing to treat has no row. Under the band, and under the row when
+there is one, is the message lane,
 always kept free, at the card's left edge: it is the one place the card answers a tap, as
-"Ranked up: ...", "Healed: ...", "Need 50 gold" or "Away on a mission", and a message
-coming or going moves nothing else. The bottom band is the weapon and the three
-accessories as four item cards across the card, equal in width wherever the names allow,
-with the Weapon and Accessories labels above them, resting on the card's bottom edge at
-the same height for every member. Each card shows the piece's picture, its class letter
-and its name, or a dashed "Empty". Tapping a card opens its picker. A specialist has no
-weapon card; its three accessory cards stand where a diver's are. While a
+"Ranked up: ...", "Healed: ...", "Restored: ...", "Need 50 gold" or "Away on a mission",
+and a message coming or going moves nothing else. The bottom band is the weapon and the
+three accessories as four item cards across the card, equal in width wherever the names
+allow, with the Weapon and Accessories labels above them, resting on the card's bottom
+edge at the same height for every member with no treatment row. Each card shows the
+piece's picture, its class letter and its name, or a dashed "Empty". Tapping a card
+opens its picker. A specialist has no weapon card; its three accessory cards stand where
+a diver's are. While a
 member is below the level cap, the card shows Level, its figures, the bar and the XP
 line. At the level cap with a rank to go to, a red "Rank up" button stands where Level
 was, and nothing else on the card moves; a member at the top rank at the cap keeps Level,
@@ -451,13 +459,14 @@ gems when the rank costs any) stands beside it, or under it on 16:9 screens, not
 it. When the guild cannot pay, or the member is on a mission, the button is dashed, each
 number the guild is short of is red, and a tap says why in the lane. Heal is the same:
 when the guild is short its cost is red, the button is dashed, and a tap says "Need 30
-gold". An injured member at the cap shows both Heal and Rank up. The roster list says
+gold"; the gem Heal and Restore say "Need 2 soul gems", the price, not what's missing.
+An injured member at the cap shows both Heal and Rank up, and an injured member who has
+lost health too shows both Heals and Restore. The roster list says
 "Can rank up" for a ready member. Dismiss asks first, and the question says letting a
 member go can't be undone; for a member who is away Dismiss is dashed and a tap says why
 in the lane, "Away on a mission" or "Away on a dive". On a 16:9 screen Dismiss stands at
-the foot of the portrait column, under Heal when there is one, the stats tray spans the
-right side, the status chip has a row of its own, and the item cards are a little
-shorter.
+the foot of the portrait column, the stats tray spans the right side, the status chip has
+a row of its own, and the item cards are a little shorter.
 
 **Soul gems on screen.** Wherever the game shows gold for something, it shows the soul
 gems for it too, each count after the gem's picture. The guild hall has them on the
@@ -473,7 +482,14 @@ up front, whichever currency the player would pick. A button whose currency the 
 can't cover is dashed with its price red, the Barracks' way, and a tap on it says so
 beside the buttons, as "Not enough soul gems." and "Need 10." — the number is the price,
 not what's missing — and changes nothing. A shortfall is never said before a tap, and
-being short in the other currency is never said. A cleared floor's victory list gives the
+being short in the other currency is never said. On the Mission Board's Crews out drawer,
+for now, as a going-ahead default the user can still change, each crew's card carries a
+red Finish button with the gem's picture and the price, which falls as the time runs down
+(queue item #288). One the guild can't cover is dashed with its price red, and a tap says
+"Need 2 soul gems" on the card and changes nothing. A finish, here or in the Barracks,
+pays on the tap with no confirm step. A finished crew's card gives way to a free slot and
+the board says nothing more; the result waits for the hall's notice. A cleared floor's
+victory list gives the
 floor's gems as its second row, after the gold, so the list holds up to six rows. The
 dive screen shows the gems found so far, as "3 soul gems", at the right end of the "Your
 party" line, and only in a dungeon that can drop them, D rank and deeper. The Leave
@@ -619,3 +635,10 @@ fill-in buckets of animation item #185 are unheard and not approved.
   for soul gems. Is that the control wanted for choosing what to pay with?
 - A recruiting board pay button the guild can't cover says why only when it's tapped,
   the Barracks' way. Should it say why up front instead?
+- A member with a treatment to buy has a row of treatment buttons under the top of their
+  Barracks card, and you scroll down to see their gear. Keep that, or put the choices
+  behind one "Treat…" button that opens a pop-up, or have the stats tray step aside while
+  a treatment is on offer?
+- Finishing a mission early with soul gems makes the crew's card disappear, and the
+  result shows in the hall notice like any mission that ended on its own. Should the
+  board also show a line like "Finished: <crew>"?

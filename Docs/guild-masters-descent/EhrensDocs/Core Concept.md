@@ -93,7 +93,8 @@ replaced until the next restock. A restock never touches a mission that's alread
 A mission takes at least its stated number of members; every member beyond it takes 5%
 off the gold the mission pays. Divers and specialists can both go. A member already out
 on a mission, or in a dive that hasn't ended, can't be sent. Sending costs nothing, and
-for now a mission can't be called back early: once it's sent it runs its full length.
+for now a mission can't be called back early: once it's sent it runs its full length
+unless it's finished with soul gems.
 
 For now a mission that succeeds pays gold and experience — no items, no materials, no
 gear — and one that succeeds, sent or played, can also find a dungeon, as The Dungeon
@@ -852,3 +853,148 @@ mission pay" adds
 says, so the game has a gem price for every rank and tier, and no doc gives a figure.
 Each default is a placeholder the build chose, not yet the user's word. The pending
 changes to this list above are unchanged.
+
+## Change: Soul gems finish a wait at once, for now
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## The Economy`, the paragraph beginning "Soul gems come two ways" (new
+paragraphs after it)
+
+**Now says:**
+
+```
+Soul gems come two ways: they drop in dungeons past E rank, covered in the Dungeon doc,
+and they can be bought with real money — a bought gem and a found gem are the same gem,
+one currency and one balance, so a patient guild reaches anything a paying one can, more
+slowly. They're spent on raising a member's rank, from D rank up, on hiring a recruit —
+never required there, but available as the player's choice at any rank — and on
+finishing a wait instantly: an injury, a heal, or a mission timer. Gold already speeds an
+injury, so gems are the faster version of a lever the game already has. The Guild Members
+doc has what a promotion costs, and the Recruiting Board above has what a recruit costs.
+```
+
+**Proposed:**
+
+```
+Soul gems come two ways: they drop in dungeons past E rank, covered in the Dungeon doc,
+and they can be bought with real money — a bought gem and a found gem are the same gem,
+one currency and one balance, so a patient guild reaches anything a paying one can, more
+slowly. They're spent on raising a member's rank, from D rank up, on hiring a recruit —
+never required there, but available as the player's choice at any rank — and on
+finishing a wait instantly: an injury, a heal, or a mission timer. Gold already speeds an
+injury, so gems are the faster version of a lever the game already has. The Guild Members
+doc has what a promotion costs, and the Recruiting Board above has what a recruit costs.
+
+Each of those waits is its own purchase, and finishing one never shortens another: an
+injury and lost health heal on their own counts, so finishing an injury leaves the
+member's health as it is, and finishing the heal leaves an injury as it is. Finishing a
+wait gives exactly what the wait would have given at its end, only now. A finished injury
+is gone. A finished heal brings the member to full health. A finished mission ends as if
+its timer had run out this moment: its outcome is still the one fixed when it was sent,
+so a success pays its gold and experience and can find a dungeon, and a failure sends
+every member home injured, the injury starting now; the members and the slot are free at
+once, and the hall's notice reports it the way it reports any sent mission.
+
+A finish is paid in soul gems only, never gold, and the gold that speeds an injury keeps
+its price: the player pays one or the other, never both. For now the price is 1 soul gem
+for every started 10 minutes of the wait left, never less than 1, the same for all three
+waits, a placeholder. The time left is read as the player taps, once time has caught up,
+so a wait that ran out in the meantime costs nothing. Lost health is priced at the free 1
+point a minute to full, never at the mead hall's faster rate. Lost health can be finished
+only while it's healing: not for a member in a dive that hasn't ended or in a played
+mission whose battle isn't decided, but a member out on a sent mission can be. Only a
+sent mission can be finished, since a played mission has no timer. For now there's no
+confirm step: a finish pays on the tap.
+```
+
+**Why:** The game is built this way (queue item #288). The original says soul gems finish
+an injury, a heal or a mission timer, but not what that costs, how the time left is read,
+whether finishing one wait touches another, or what a finished mission pays. A finished
+mission keeping the outcome fixed at the send follows the original's `## Missions`. The
+price and every "for now" are defaults the build chose, not yet the user's word; the
+price is proposed as a question in "Questions on finishing a wait with soul gems". The
+existing paragraph is unchanged.
+
+## Change: A finished mission timer doesn't run its full length
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## Missions`, the paragraph beginning "Sending costs nothing" and the paragraph
+beginning "Mission failure normally results"
+
+**Now says:**
+
+```
+Sending costs nothing, and for now a mission can't be called back early: once it's sent
+it runs its full length. A mission that's sent doesn't touch a member's health or wear
+their gear. A mission that ends while the player is away has already paid, or already
+injured its members, by the time they're back, and an injury from it has already healed
+by the time since the mission ended.
+```
+
+```
+Mission failure normally results in an injured status, not death — members abandon a
+mission before dying. An injured member is out of action until healed — they can't be sent
+on a mission or taken on a dive. They recover on their own for free, though slowly — or
+the player can pay gold to speed it up. Gold only reaches the injury: a mission timer runs
+its full length whatever the player pays. The exception: sending an individual member
+whose own rank or tier is below the mission's rank, even one the guild as a whole is
+otherwise suited for, carries a chance that member is killed.
+```
+
+**Proposed:**
+
+```
+Sending costs nothing, and for now a mission can't be called back early: once it's sent
+it runs its full length unless it's finished with soul gems, as `## The Economy` says. A
+mission that's sent doesn't touch a member's health or wear their gear. A mission that
+ends while the player is away has already paid, or already injured its members, by the
+time they're back, and an injury from it has already healed by the time since the
+mission ended.
+```
+
+```
+Mission failure normally results in an injured status, not death — members abandon a
+mission before dying. An injured member is out of action until healed — they can't be sent
+on a mission or taken on a dive. They recover on their own for free, though slowly — or
+the player can pay gold to speed it up. Gold only reaches the injury: a mission timer runs
+its full length whatever gold the player pays. The exception: sending an individual
+member whose own rank or tier is below the mission's rank, even one the guild as a whole
+is otherwise suited for, carries a chance that member is killed.
+```
+
+**Why:** The game is built this way (queue item #288). The original's `## The Economy` has
+soul gems finish a mission timer, while `## Missions` says a sent mission runs its full
+length whatever the player pays; this makes the two agree. Finishing isn't a recall: the
+mission's result is delivered, not dropped.
+
+## Change: Questions on finishing a wait with soul gems
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## Open Questions`, at the end of the list, after the entries that "Questions on
+what a hire costs in soul gems" adds
+
+**Now says:**
+
+```
+- What changes at each rank from F to SSS?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- What does recruiting cost in gold, at any rank? No doc says.
+```
+
+**Proposed:**
+
+```
+- What changes at each rank from F to SSS?
+- What does a soul gem cost in real money, and are gems sold in bundles?
+- What does recruiting cost in gold, at any rank? No doc says.
+- What does finishing a wait cost in soul gems? No doc says. The default is 1 soul gem
+  for every started 10 minutes left, never less than 1, the same for an injury, lost
+  health and a mission timer.
+```
+
+**Why:** Soul gems finish a wait, as `## The Economy` says, so the game has a price for it,
+and no doc gives one. The default is a placeholder the build chose, not yet the user's
+word. The pending changes to this list above are unchanged.

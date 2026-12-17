@@ -130,7 +130,9 @@ The dungeon board, finding and entering dungeons, and training missions.
   mead hall's defaults; the recruiting board shows exact stat numbers; how a mission's
   hidden power is drawn and what a team's gear is worth; how a sent mission's experience
   is shared and reported; what a mission pays and how the board shows it for now;
-  questions on mission pay; and questions on what a hire costs in soul gems).
+  questions on mission pay; questions on what a hire costs in soul gems; soul gems
+  finishing a wait at once for now; a finished mission timer not running its full
+  length; and questions on finishing a wait with soul gems).
 - `EhrensDocs/Equipment.md` — proposed changes to Equipment.md (a mission yields only gold
   and a dropped piece is the dungeon's rank for now, the shop paying the same for a piece whatever its condition, repair costs gold
   only for now,

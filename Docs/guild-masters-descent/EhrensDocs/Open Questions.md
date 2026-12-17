@@ -323,6 +323,14 @@ so the two questions on it say what the proposal is rather than what the game do
 
     **Answer:**
 
+65. **What finishing a wait costs in soul gems.** Soul gems can finish an injury, lost
+    health or a sent mission's timer at once, and no doc gives the price. Once gems can be
+    bought with real money this price is a money lever. Going ahead with 1 soul gem for
+    every started 10 minutes left, never less than 1 (a 25-minute injury costs 3), the
+    same rate for all three. What should it be? (Cheap to change — one number.)
+
+    **Answer:**
+
 ### Mission pay
 
 A mission's gold follows its hidden power, the board shows it as rich, fair or poor, and
