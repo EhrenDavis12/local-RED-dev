@@ -528,6 +528,82 @@ rules give 300 when the deepest fighting floor rolls one battle; and Combat's `#
 now has the enemies keep coming once the grid of fifteen fills, though The Dungeon's own
 count caps a battle at fifteen.
 
+## Change: How a set's pool of enemy types is rolled, for now
+
+> Proposed 2026-12-16 · for review
+
+**Where:** `## The Dungeon`, the paragraphs beginning "Each set's pool is rolled when the
+dungeon is created" and "Each set also has a limited pool of enemy types", the ladder
+after them and the line "The ladder stops at six" (new paragraphs after it)
+
+**Now says:**
+
+```
+Each set's pool is rolled when the dungeon is created and is fixed for the dungeon's life.
+Each set draws its own types independently — a deeper set does not keep the types of the
+set above it — so descending can change the enemy mix entirely rather than widening it.
+
+Each set also has a limited pool of enemy types that can appear there, growing by one type
+per set:
+
+- Floors 1–4 — 1 to 2 types
+- Floors 6–9 — 2 to 3
+- Floors 11–14 — 3 to 4
+- Floors 16–19 — 4 to 5
+- Floors 21–24 — 5 to 6
+- Floors 26 and deeper — all six
+
+The ladder stops at six because there are only six combat types.
+```
+
+**Proposed:**
+
+```
+Each set's pool is rolled when the dungeon is created and is fixed for the dungeon's life.
+Each set draws its own types independently — a deeper set does not keep the types of the
+set above it — so descending can change the enemy mix entirely rather than widening it.
+
+Each set also has a limited pool of enemy types that can appear there, growing by one type
+per set:
+
+- Floors 1–4 — 1 to 2 types
+- Floors 6–9 — 2 to 3
+- Floors 11–14 — 3 to 4
+- Floors 16–19 — 4 to 5
+- Floors 21–24 — 5 to 6
+- Floors 26 and deeper — all six
+
+The ladder stops at six because there are only six combat types.
+
+For now every roll in a pool is at even odds. Each size in a set's range is equally
+likely, so floors 1–4 hold one type or two as often as each other. The six types are
+equally likely to be drawn into a pool, and no type is drawn twice into one pool. Each
+monster on a set's floors picks its type from that set's pool for itself, every type in
+the pool equally likely, and not every type has to appear: the pool is the types that can
+appear, not the types that will. A dungeon that ends partway through a set, as a found
+dungeon can, still gives the floors it has of that set a pool from that set's range. A
+claim mission fields its found dungeon's floor 1, battle 1, so its monsters are of the
+first set's pool.
+
+The pools are saved with the dungeon, one a set, and nothing rolls one a second time.
+Dungeons made before the pools keep their monsters: a dungeon from an older save loads
+with every floor, battle and monster as it was made, types that break the ladder
+included, and nothing is drawn to give it pools.
+```
+
+**Why:** The game is built this way. The original settles the ladder, that a set's pool is
+rolled when the dungeon is created and fixed for its life, and that each set draws its own
+types. It doesn't say how a pool's size is picked from its range, how its types are
+picked, how a monster's type is picked from it, whether every type in a pool has to
+appear, whether the pool is kept once the monsters are drawn, or what a set the dungeon
+ends partway through gets. Each of those is a default the build chose, not yet the user's
+word, and changing one reaches only dungeons made after it. The pool is saved although
+nothing reads it yet, since every monster is drawn when the dungeon is made: a floor's
+monsters being the same every dive is itself a "for now", and a pool that was never saved
+can't be recovered later. Battle Test's Test Dungeon keeps its nesting pools, which its
+own note says are a property of that hand-set dungeon and not this rule. A played mission
+isn't one of a dungeon's sets of floors, so its monsters still take any of the six types.
+
 ## Change: A floor's monsters are the same every dive, for now
 
 > Proposed 2026-11-12 · for review

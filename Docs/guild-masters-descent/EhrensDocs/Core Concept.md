@@ -243,8 +243,9 @@ rank, and how many depends on its secret variance: one fewer than the members it
 more if it turned out harder. A mission isn't a floor, so
 its monsters aren't built from a floor's power: each has its type's starting stats,
 carries no gear, since there's no floor for the chance to come from, and its kill pays
-its rank's value in full. Neither the monsters nor the variance shows
-before the fight.
+its rank's value in full. Nor is it one of a dungeon's sets of floors, so each monster's
+type is any of the six combat types, not one from a set's pool. Neither the monsters nor
+the variance shows before the fight.
 
 The battle plays by every rule any battle has. Gear wears as it's used, and the party
 drinks from a pile packed for the mission alone, as in any battle: for now one healing
@@ -287,7 +288,8 @@ packs is a default too, proposed as a question in The Dungeon's change "Question
 carrying". A member who drops out coming home at 1 health and injured, and a won mission
 injuring only those who dropped out, follow the original's `## Missions`.
 A won mission finding a dungeon follows the original's `## Finding Dungeons` in The
-Dungeon.
+Dungeon. A played mission's monsters taking any of the six types follows from The
+Dungeon's pools belonging to a dungeon's sets of floors.
 
 ## Change: Questions on played missions
 

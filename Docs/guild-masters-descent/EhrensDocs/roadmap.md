@@ -210,7 +210,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   back anywhere and gold taking no slots for now, enemies
   are monsters with a rank and level, a floor's monsters the
   same every dive and where each stands, how a monster's gear is rolled and paid for, for
-  now, how a floor's power becomes its enemies for now, how a floor's gold count is drawn
+  now, how a floor's power becomes its enemies for now, how a set's pool of enemy types is
+  rolled for now, how a floor's gold count is drawn
   for now, re-entering and the teleport fee for now, open questions
   on what gold a retreat keeps and the dive's defaults, how a heal in the dive lands (for now), open questions on healing in the
   dive, potions packed at a raid's start and returned at its end for now, questions on
