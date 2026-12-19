@@ -534,9 +534,20 @@ skip the roads. So. We can just place random buildings in random places. This wa
 don't need to generate new maps each time." So a new building can stand anywhere on the
 base without a new map.
 
-It holds eleven buildings: arena, guild, cave, home, armory, about, shop, settings, mead
-hall, alchemist hall and blacksmith forge. The armory, the alchemist hall and the forge
-are drawn but open nothing until they have a room.
+It holds twelve buildings: arena, guild, cave, home, armory, about, shop, settings, mead
+hall, alchemist hall, blacksmith forge and the blue Test Arena at the bottom left. The
+armory, the alchemist hall and the forge are drawn but open nothing until they have a
+room.
+
+The Test Arena is a tool for testing as a developer, and it always shows for now. The
+user, 2026-12-18: "This arena is meant for kind of dev testing in a way. Just always show
+it for now." It has three pages: build a team of up to 15 with any stats, gear and
+potions; arrange them on the grid; and build the fight, where enemies of any kind and
+rank, big dragons included, are dragged onto each battle's own grid and any number of
+battles are chained. Test fights them back to back on the normal battle screen, with
+health, deaths and potions carrying from one battle to the next. An empty battle in the
+chain is skipped, and Retry starts the chain again from battle 1. Nothing in it touches
+the campaign or its save.
 
 ## Font
 
