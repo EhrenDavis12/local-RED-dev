@@ -479,14 +479,17 @@ gems for it too, each count after the gem's picture. The guild hall has them on 
 gold's row at the top left, after the gold's number, even at 0. In the Barracks a
 rank up's price shows the gems only when it has some, after the gold's, and when the
 guild is short a tap says "Need 10 soul gems" — or names the gold, when both
-are short. On the recruiting board a candidate's row ends with its gold price and then its
-gem price, and the detail shows both, and the player pays one or the other, never both.
+are short. On the recruiting board a candidate's row ends with its gold price and,
+directly under it, its gem price, for now, as a going-ahead default the user can still
+change, so the list stays narrow enough for the details and both pay buttons to fit on
+every phone. The detail shows both, and the player pays one or the other, never both.
 For now, as a going-ahead default the user can still change, the detail has two pay
 buttons side by side, gold then soul gems, each with its price. A full roster is checked
 first: both buttons are dashed and "Roster full." and "Make room in the Barracks." show
 up front, whichever currency the player would pick. A button whose currency the guild
 can't cover is dashed with its price red, the Barracks' way, and a tap on it says so
-beside the buttons, as "Not enough soul gems." and "Need 10." — the number is the price,
+beside the buttons, or above them when there isn't room beside, as
+"Not enough soul gems." and "Need 10." — the number is the price,
 not what's missing — and changes nothing. A shortfall is never said before a tap, and
 being short in the other currency is never said. On the Mission Board's Crews out drawer,
 for now, as a going-ahead default the user can still change, each crew's card carries a
@@ -667,6 +670,12 @@ fill-in buckets of animation item #185 are unheard and not approved.
   for soul gems. Is that the control wanted for choosing what to pay with?
 - A recruiting board pay button the guild can't cover says why only when it's tapped,
   the Barracks' way. Should it say why up front instead?
+- On the recruiting board each candidate's gem price stands under its gold price. Keep
+  that, or put them side by side again in smaller writing?
+- Some specialists of Grandmaster tier and up have names long enough that the two pay
+  buttons would not fit beside the list on a 16:9 phone. The board doesn't offer them
+  yet. When it does, should the name wrap onto two lines, or should the pay buttons stand
+  one above the other?
 - A member with a treatment to buy has a row of treatment buttons under the top of their
   Barracks card, and you scroll down to see their gear. Keep that, or put the choices
   behind one "Treat…" button that opens a pop-up, or have the stats tray step aside while
