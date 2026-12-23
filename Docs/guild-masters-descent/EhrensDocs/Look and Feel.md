@@ -572,11 +572,12 @@ We're going with it." (animation item #60). Assets:
 (animation item #112). Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/icons_items/`.
 
-**Currency.** Gold icon 1 and violet crystal 4, "for now" (animation items #75 and #82).
-Assets:
+**Currency.** Gold icon 1, "for now" (animation items #75 and #82), and for the soul gem a
+teal teardrop with a flame inside. Assets:
 `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/icons_currency/gold/`
 and
-`/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/scenes/ui_parchment/icons_currency/crystal/`.
+`/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/handoff/UI/icons/icon_soul_gem_128.png`
+(and `icon_soul_gem_64.png` beside it).
 
 **What the game carries.** Only the pictures the game draws: the gear icons, the shield
 for the Shield, the boot for Boots, and the red round flask, which is the health potion.
@@ -584,10 +585,9 @@ The rest are left out of the game and out of the shop — the food and the jug, 
 the amulet, the key, the chest, the scroll, the curved sword, the arrows, the crystal and
 the other two flasks. The user, 2026-11-14: "remove the 21 pictures that nobody uses we
 don't need them them from the shop too". Ore, herb and the five buff potions have their
-own pictures, drawn in the victory list, the shop and the battle screen. The soul gem has
-no picture yet: wherever a gem is shown, the game draws the stand-in labelled "Soul gem"
-at the size and in the place a gem icon will take, so approving a picture changes the
-picture and not the layout.
+own pictures, drawn in the victory list, the shop and the battle screen. The soul gem
+wears a teal teardrop with a flame inside, drawn wherever a gem is shown. The user,
+2026-12-18: "For the soul gem go with number one it looks good" (queue item #311).
 
 **Shield and armour pictures.** The Shield wears the purple shield with the gold cross,
 and Platemail wears a picture of armour, never a shield. The user, 2026-11-30: "move the
