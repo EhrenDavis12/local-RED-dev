@@ -94,9 +94,11 @@ ends included, every one as likely, and the four stat buffs share the one buff b
 God's Wish carries a rank like any potion, and turns a number of Falses into Trues from
 its rank's band, from 2 to 3 at F up to 8 to 10 at SSS: a table of its own rather than a
 band that doubles, no rank worse than the one below it at either end. Wherever the game,
-not the player, picks which
-potion of a kind to use — a drink, a buff use, the healing potion a newly picked member
-adds to a dive's plan, or a played mission's packing — it takes the lowest rank first.
+not the player, picks which potion of a kind to use — a drink, a buff use, the healing
+potion a newly picked member adds to a dive's plan, or a played mission's packing — it
+takes the lowest rank first. Within a rank it takes the potions with no amount of their
+own first, then the made ones from the lowest amount up. A dive's plan holds counts only,
+so packing one takes each rank's potions in that same order.
 ```
 
 **Why:** The user, 2026-12-04, approving potion ranks: "If you have the docs to support
@@ -105,9 +107,10 @@ number rolled" from it, and that the Alchemist's Intelligence and Luck place a p
 inside its band. So a potion the Alchemist makes carries the amount it was given, and any
 other, with no Alchemist to place it, rolls across its rank's whole band. Counting potions
 by kind and rank, a made potion's amount being fixed when it's made, any other's being
-rolled as it's used, the roll's even odds, and the lowest rank going first are going-ahead
-defaults, not yet the user's word, cheap to change. When the amount is set and which rank
-goes first are proposed as questions in "Questions on potion ranks". How a potion is made
+rolled as it's used, the roll's even odds, the lowest rank going first, and the order
+within a rank are going-ahead defaults, not yet the user's word, cheap to change. When the
+amount is set, which rank goes first and which potion goes first within a rank are
+proposed as questions in "Questions on potion ranks". How a potion is made
 is in "The Alchemist makes potions at home from gold and herb, for now". A dive drops F
 potions alone, and a made potion takes its herb's rank, which is F while no guild rises
 above it, so every potion in the game is F but one a second True lifts to E. God's Wish's
@@ -139,10 +142,11 @@ None.
   some that roll, which is used first?
 ```
 
-**Why:** The first two have a default for now, in "Every potion carries a rank, for now":
-a made potion's amount fixed when it's made, any other's rolled as it's used, and the
-lowest rank first. The third has no default yet. The pending changes to this list above
-are unchanged; these go at the end of the list, after them.
+**Why:** All three have a default for now, in "Every potion carries a rank, for now": a
+made potion's amount fixed when it's made, any other's rolled as it's used, the lowest
+rank first, and within a rank the potions with no amount of their own first, then the made
+ones from the lowest amount up. The pending changes to this list above are unchanged;
+these go at the end of the list, after them.
 
 ## Change: The Alchemist is recruited from the start, for now
 
@@ -287,26 +291,39 @@ of the guild's stores. Only the Alchemist makes potions, and the shop sells none
 still drops them.
 
 Each of the six kinds has a recipe of its own: which herb it takes, how many, and how much
-gold. For now there is one kind of herb and all six recipes are the same, placeholders to
-be balanced later. The herb that goes into a potion is all of one rank, and that is the
-potion's rank.
+gold. For now there is one kind of herb and all six recipes are the same, 2 herb and 10
+gold whatever the herb's rank, placeholders to be balanced later. The herb that goes into
+a potion is all of one rank, and that is the potion's rank.
 
 For now the Alchemist works its station the way the Cook works the mead hall: the player
 picks the one Alchemist assigned to it, and that Alchemist works it only while at home,
-not while away on a dive or a mission. With no Alchemist working the station, no potion
-can be started. A potion takes real time to make, on the same clock as missions, and
-carries on while the game is closed: minutes at a low rank, longer at a higher one, both
-placeholders. One potion is made at a time. Its gold and herb are paid when it starts, and
-it goes into the guild's stores when it's done.
+not while away on a dive or a mission. One who is away can be picked, and an injured one
+at home still works. With no Alchemist working the station, no potion can be started. A
+potion takes real time to make, on the same clock as missions, and carries on while the
+game is closed: 5 minutes from F herb, doubling at each rank, both placeholders. One
+potion is made at a time. Its gold and herb are paid when it starts, it can't be
+cancelled, and it goes into the guild's stores by itself when it's done.
+
+For now only time with an assigned Alchemist at home counts toward the potion. While its
+Alchemist is away, or nobody is assigned, the potion stands still, keeps its progress, and
+carries on with whichever Alchemist next works the station. When a sent mission ends
+partway through a stretch of time, the part after it ended counts, so opening the game
+often or once comes to the same — unlike the mead hall, which goes by who was home when
+the stretch began. If the assigned Alchemist is dismissed or dies, the station is left
+empty; the time up to a dismissal counts first.
 
 For now the assigned Alchemist's Intelligence sets where in its rank's band a potion's
-amount lands, God's Wish's band included, and how far up a given Intelligence lands is a
-placeholder. Then comes the Luck check, from the Alchemist's own Luck bag. A False leaves
-the amount where it is. A True moves it half the remaining distance to the top of the
-band, and a second pull follows: a False holds it there, and a True takes it to the very
-top. If the amount was at the top before the check, a second True makes the potion one
-rank higher instead, at the top of that rank's band. The amount is fixed when the potion
-is made, and the potion carries it until it's used.
+amount lands, God's Wish's band included: Intelligence / (Intelligence + 10) of the way
+from the bottom to the top, to the nearest whole number, so an Intelligence of 10 lands
+halfway. The 10 is a placeholder. Worn gear that raises Intelligence counts, unlike in the
+Cook's mead hall heal. Then comes the Luck check, from the Alchemist's own Luck bag, the
+one it fights with, and a Lucky Charm counts in it. A False leaves the amount where it is.
+A True moves it half the remaining distance to the top of the band, rounded up, and a
+second pull follows: a False holds it there, and a True takes it to the very top. If the
+amount was at the top before the check, a second True makes the potion one rank higher
+instead, at the top of that rank's band; at SSS it stays at the top. The rank and the
+amount are fixed when the potion is started, so changing the Alchemist or its gear after
+that changes neither, and the potion carries them until it's used.
 ```
 
 **Why:** The user, 2026-12-23: the page "should be making potions and activated by the
@@ -326,10 +343,14 @@ originals: one assigned Alchemist, working only at home, from Core Concept's
 `## The Barracks and the Stations`, where the station is called the laboratory; the time a
 potion takes from Equipment's `## Where Gear Comes From`, where a craft "takes real time
 and runs on the same clock as missions"; and Intelligence, then the two pulls, from this
-section and Equipment's `## Quality`. One potion at a time, and paying when it starts, are
-defaults no doc speaks to. The original's "At a rest area, the Alchemist can brew from
-what the party has gathered" stays as the longer-term design; it isn't built. The defaults
-most likely to matter are proposed as questions in "Questions on making potions".
+section and Equipment's `## Quality`. One potion at a time, paying when it starts, no
+cancelling, a potion standing still while its Alchemist is away, and every figure here —
+the recipe, the times and how Intelligence places the amount — are defaults no doc speaks
+to. With these figures an F God's Wish is at its top from an Intelligence of 10, so it's
+the potion a second True lifts a rank most easily. The original's "At a rest area, the
+Alchemist can brew from what the party has gathered" stays as the longer-term design; it
+isn't built. The defaults most likely to matter are proposed as questions in "Questions on
+making potions".
 
 ## Change: Questions on making potions
 
@@ -355,7 +376,8 @@ None.
 - Does a potion made from a higher-rank herb cost more gold?
 ```
 
-**Why:** The first two have a default for now, in "The Alchemist makes potions at home from
-gold and herb, for now". The last two have none yet. None of the docs settles them. The
-pending changes to this list above are unchanged; these go at the end of the list, after
-them.
+**Why:** All four have a default for now, in "The Alchemist makes potions at home from
+gold and herb, for now": a potion being made stands still while its Alchemist is away or
+the station is empty and carries on with the next one to work it, and a higher-rank herb
+costs no more gold. None of the docs settles them. The pending changes to this list above
+are unchanged; these go at the end of the list, after them.

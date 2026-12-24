@@ -115,6 +115,13 @@ gives; a higher maximum doesn't raise it, and the gap heals with time at home.
 Every member's Luck bag is saved with them, part-used as it is, so closing the game
 between battles or between dives never refills a bag or hands back a token.
 
+The Alchemist's station is saved with the guild: who is assigned, the potion being made
+with its time left and the rank and amount already fixed for it, and the amount of every
+made potion, in the stores and in a saved dive's pile. So closing and opening the game
+never re-rolls a potion being made. The recipe isn't saved, so changing one never touches
+a potion already paid for. A save from before the Alchemist made potions loads with nobody
+assigned, no potion being made and no amounts, every potion in it rolling as it's used.
+
 Experience is saved exactly, as a whole number of parts of a point, 21,621,600 parts to
 the point. That is 360,360, which every party size from 1 to 15 divides, times 60, so a
 point of an enemy's cost pays a whole number of parts — a thirtieth of a point at F, a
@@ -153,12 +160,24 @@ For now:
   going back to the stores before any healing potion, the last kind the Alchemist's list
   names first.
 - A saved dive's pile holding more potions in all than the saved party can pack — 1 for
-  each member, plus 10 for each Porter — is cut to that as it loads, the extra going
-  back to the stores at its rank, buffs before any healing potion, the last kind the
-  Alchemist's list names first, and within a kind the lowest rank first. A member who
-  fell on the dive still counts, since a death mid-dive
-  never shrinks the pile. A pile saved with no dive goes back to the stores, quietly. The
+  each member, plus 10 for each Porter — is cut to that as it loads, the extra going back
+  to the stores at its rank, buffs before any healing potion, the last kind the
+  Alchemist's list names first, within a kind the lowest rank first, and within a rank the
+  potions with no amount of their own first, then the made ones from the lowest amount up,
+  each keeping its amount. A member who fell on the dive still counts, since a death
+  mid-dive never shrinks the pile. A pile saved with no dive goes back to the stores,
+  quietly. The save loads.
+- A made potion's amount that can't be true is fixed as it loads, in the stores, in a
+  dive's pile or on the potion being made: one below 1 is dropped and the potion kept,
+  rolling as it's used, and one above its kind's SSS top is brought down to it. In the
+  stores or a pile, an amount for a kind or rank that doesn't exist is dropped, and where
+  there are more amounts than potions of a kind and rank, the lowest extra ones are. The
   save loads.
+- A potion being made that can't be true — a kind or rank that doesn't exist, or a final
+  rank that is neither its herb's nor the next one up — is dropped as it loads, with no
+  refund. Its time left is held between none and the full time for its herb's rank, so
+  shortening that time shortens a potion already being made. A station whose assigned
+  member isn't an Alchemist on the roster loads empty. The save loads.
 - A saved battle's buffs that can't be true are fixed as it loads: a raise below none
   goes to none, and a member's unspent God's Wish Trues are held between none and the
   smaller of the most an SSS God's Wish converts, 10 for now, and the Trues left in their

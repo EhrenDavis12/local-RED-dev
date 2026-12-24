@@ -202,9 +202,10 @@ The dungeon board, finding and entering dungeons, and training missions.
   runs landscape only, and the game saves by itself, mid-battle too, working out maximum
   health afresh as a save loads, keeping each member's health and every Luck bag, any
   special waiting to go off and the three saved teams, experience saved exactly in whole
-  parts of a point, and an old save's armour and shields moved into the accessory slots
-  as the new armour types, and a save from a version where specialists wear accessories
-  reported as newer by an older one.
+  parts of a point, and an old save's armour and shields moved into the accessory slots as
+  the new armour types, and a save from a version where specialists wear accessories
+  reported as newer by an older one, and the Alchemist's station, the potion being made
+  and every made potion's amount.
   - Orientation
   - Saving
   - Open Questions

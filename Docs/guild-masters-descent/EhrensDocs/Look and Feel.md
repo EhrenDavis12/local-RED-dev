@@ -423,6 +423,17 @@ as "12 in stores" (999+ above 999) and the price of one; one unit sells per tap,
 after a sale the stack stays picked while units are left. Buy has no Materials and no
 Potions. The category rows stand closer together on Sell so all six fit.
 
+**The Alchemist's page.** For now, as going-ahead defaults the user can still change
+(queue item #315): before a potion is made the page shows its rank's whole band, never the
+amount it will come to. While one is being made it shows the herb's rank and the time
+left, and nothing hints at the amount or at a rank the Luck check has raised. A potion
+that finishes with the page open is named with its rank and amount until the next tap; one
+that finished earlier gets no message, there or in the hall. When a potion can't be
+started the page gives one reason up front, the first that applies: no Alchemist, the
+Alchemist away, a potion already being made, short of gold, short of herb. While a potion
+stands still it says why. A made potion's amount shows nowhere else: the stores, the
+Potions pop-up and the battle screen show counts only.
+
 **The Barracks.** The Barracks has no details page: the selected member's card holds
 everything. The user, 2026-12-11: "just remove the details, Page. ... that should bring
 the bottom row of ... the item row down more that way you should actually have more room
@@ -539,8 +550,9 @@ base without a new map.
 
 It holds twelve buildings: arena, guild, cave, home, armory, about, shop, settings, mead
 hall, alchemist hall, blacksmith forge and the blue Test Arena at the bottom left. The
-alchemist hall opens the Alchemist's page, which wears the game's approved look. The
-armory and the forge are drawn but open nothing until they have a room.
+alchemist hall opens the Alchemist's page, which wears the game's approved look. Its
+picture overlaps a corner of the guild's, and a tap there opens the guild. The armory and
+the forge are drawn but open nothing until they have a room.
 
 The Test Arena is a tool for testing as a developer, and it always shows for now. The
 user, 2026-12-18: "This arena is meant for kind of dev testing in a way. Just always show
