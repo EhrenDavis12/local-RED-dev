@@ -438,11 +438,13 @@ Potions. The category rows stand closer together on Sell so all six fit.
 amount it will come to. While one is being made it shows the herb's rank and the time
 left, and nothing hints at the amount or at a rank the Luck check has raised. A potion
 that finishes with the page open is named with its rank and amount until the next tap; one
-that finished earlier gets no message, there or in the hall. When a potion can't be
-started the page gives one reason up front, the first that applies: no Alchemist, the
-Alchemist away, a potion already being made, short of gold, short of herb. While a potion
-stands still it says why. A made potion's amount shows nowhere else: the stores, the
-Potions pop-up and the battle screen show counts only.
+that finished earlier gets no message, there or in the hall. For half a second after the
+tap that clears it, "Make potion" does nothing, so a double tap never pays for another
+potion (queue item #318). When a potion can't be started the page gives one reason up
+front, the first that applies: no Alchemist, the Alchemist away, a potion already being
+made, short of gold, short of herb. While a potion stands still it says why. A made
+potion's amount shows nowhere else: the stores, the Potions pop-up and the battle screen
+show counts only.
 
 **The Smithing page.** It has the Alchemist's page's layout. For now, as going-ahead
 defaults the user can still change (queue item #316): each weapon's card says which type
