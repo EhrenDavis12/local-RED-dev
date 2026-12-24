@@ -420,7 +420,9 @@ at a time, paid for when it starts, with no cancelling; and only time with an as
 Blacksmith at home counting, so the weapon stands still the rest of the time and keeps its
 progress. If the assigned Blacksmith is dismissed or dies, the station is left empty. A
 weapon takes 5 minutes from F ore, doubling at each rank, both placeholders, and carries
-on while the game is closed. It goes into the guild's stores by itself when it's done.
+on while the game is closed. It goes into the guild's stores by itself when it's done, at
+full Durability, and from then on it's a weapon like any other. The forge and the
+Alchemist's station run at the same time, and neither holds up the other.
 
 For now a Blacksmith on a dive fights as a specialist and adds nothing else, with no
 repairs in the field. Repairs at the guild hall need no Blacksmith.

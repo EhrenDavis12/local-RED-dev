@@ -184,6 +184,17 @@ For now:
   refund. Its time left is held between none and the full time for its herb's rank, so
   shortening that time shortens a potion already being made. A station whose assigned
   member isn't an Alchemist on the roster loads empty. The save loads.
+- A weapon being made that can't be true — a kind that isn't one of the six weapons, an
+  ore rank or a class that doesn't exist, or a class that is neither its ore's rank nor
+  the next one up — is dropped as it loads, with no refund. Its damage range is cut to the
+  part inside its class's band, and the weapon is dropped, with no refund, if fewer than
+  two whole figures are left. A range narrower than a quarter of the band is left alone,
+  since a weapon the Luck check raised a class has one. Its Durability is brought inside
+  its kind's band, and its time left is held between none and the full time for its ore's
+  rank, so shortening that time shortens a weapon already being made. A station whose
+  assigned member isn't a Blacksmith on the roster loads empty. The save loads. A weapon
+  being made is the only gear held to the gear bands as a save loads, so rebalancing a
+  band can change or drop one; once it's in the stores it's never judged against them.
 - A saved battle's buffs that can't be true are fixed as it loads: a raise below none
   goes to none, and a member's unspent God's Wish Trues are held between none and the
   smaller of the most an SSS God's Wish converts, 10 for now, and the Trues left in their
@@ -194,8 +205,8 @@ For now:
 - A saved dive's dropped weapon or armour piece that can't be true — a Shield, a Tower
   shield or an accessory, a kind or class that doesn't exist, a range starting below 0 or
   above its top, a maximum durability below 1, or a current durability below none or past
-  its maximum — makes the save one the game can't read, as its loot does. Nothing is
-  judged against the gear bands.
+  its maximum — makes the save one the game can't read, as its loot does. A dropped piece
+  is never judged against the gear bands.
 - A special bar saved below empty or past full is brought back inside the bar as it
   loads, and a dive saved between battles where every bar should be empty — at a rest
   area, or before a floor's first battle — loads with them empty.
@@ -224,8 +235,8 @@ For now:
   or a current durability below none or past its maximum —
   makes the save one the game can't read, on a dungeon floor or in a battle saved partway
   through. So do a monster's stat points saved above its cost, or below 5 other than 0,
-  which reads as the cost. Nothing is judged against the gear bands, so rebalancing a
-  band can't turn a good save into one the game can't read.
+  which reads as the cost. A monster's gear is never judged against the gear bands, so
+  rebalancing a band can't turn a good save into one the game can't read.
 
 ## Open Questions
 

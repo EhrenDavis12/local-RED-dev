@@ -389,7 +389,9 @@ inside the paper with one picture margin of 8%; when annie's icons arrive with t
 even transparent margin, that margin is lowered rather than added to. When words don't
 fit, the scroll grows, wider or taller, and words never shrink below the floor; the one
 exception is a shop item name whose single word is too wide for its title size, which
-drops to body size. Stacked lines keep a clear
+drops to body size. A list of members beside a detail never widens for "Blacksmith", the
+widest type name: where it doesn't fit its row it's drawn smaller, never under 42 px, so
+the detail keeps its room. Stacked lines keep a clear
 gap between their ink, and nothing is drawn over a portrait but its rank badge. The font
 has no "#" and no middle dot, so menu text uses neither ("F-rank Fighter 2", "-" as the
 separator). Shop tiles show the icon, its rank badge and the price only; the name is in
@@ -441,6 +443,20 @@ started the page gives one reason up front, the first that applies: no Alchemist
 Alchemist away, a potion already being made, short of gold, short of herb. While a potion
 stands still it says why. A made potion's amount shows nowhere else: the stores, the
 Potions pop-up and the battle screen show counts only.
+
+**The Smithing page.** It has the Alchemist's page's layout. For now, as going-ahead
+defaults the user can still change (queue item #316): each weapon's card says which type
+uses it, and the ore starts on the lowest rank the stores hold. Ore above the Blacksmith's
+tier can still be picked. Before a weapon is made the page shows the whole damage band of
+its kind at the ore's rank, and nothing about Durability. While one is being made it shows
+the ore's rank and the time left, and nothing hints at its damage range, its Durability or
+a class the Luck check has raised. A weapon that finishes with the page open is shown with
+its class, damage range and Durability until the next tap; one that finished earlier gets
+no message, there or in the hall. For half a second after the tap that clears it, "Make
+weapon" does nothing, so a double tap never pays for another weapon. When a weapon can't
+be started the page gives one reason up front, the first that applies: no Blacksmith, the
+Blacksmith away, a weapon already being made, ore above the Blacksmith's tier, short of
+gold, short of ore. While a weapon stands still it says why.
 
 **The Barracks.** The Barracks has no details page: the selected member's card holds
 everything. The user, 2026-12-11: "just remove the details, Page. ... that should bring

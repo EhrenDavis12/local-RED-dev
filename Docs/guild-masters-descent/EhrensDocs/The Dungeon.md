@@ -1017,7 +1017,7 @@ a party can pack. The game is built with a default for now on the rest, in "Heal
 potions are packed at the start of a raid and come back at its end, for now": a played
 mission, which has no planning step, packing one healing potion for each member sent
 while the stores last, where a dive packs what the player chose; and a member taken off
-giving one healing potion back. The question on potions and loot has a default too, in
+leaving the pile as it is. The question on potions and loot has a default too, in
 "How a full party makes room for a find, for now": they never compete, since the potions
 take none of the room the loot takes, while the dive runs or as it ends. The three
 questions on making room for a find have defaults in the same change: only the new finds
