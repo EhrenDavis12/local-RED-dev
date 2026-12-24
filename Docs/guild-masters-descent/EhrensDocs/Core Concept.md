@@ -61,8 +61,8 @@ forward again never counts the same time twice.
 **Why:** No doc said how time away is counted, and the game now counts it. The existing
 paragraph is unchanged. Everything that moves while the player is away moves by this one
 count: injuries healing, lost health coming back, the recruiting board's and the mission
-board's restocks, the missions that are out and the potion the Alchemist is making. The
-two "for now" rules are defaults, not
+board's restocks, the missions that are out, the potion the Alchemist is making and the
+weapon the Blacksmith is making. The two "for now" rules are defaults, not
 yet the user's word. With no limit, setting the phone's clock forward heals the guild
 early and brings missions home early; nothing guards against that.
 

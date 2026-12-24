@@ -148,7 +148,7 @@ rank first, and within a rank the potions with no amount of their own first, the
 ones from the lowest amount up. The pending changes to this list above are unchanged;
 these go at the end of the list, after them.
 
-## Change: The Alchemist is recruited from the start, for now
+## Change: The Alchemist and the Blacksmith are recruited from the start, for now
 
 > Proposed 2026-12-04 · for review
 
@@ -172,8 +172,8 @@ The guild can hold more than one of a specialist type.
 - E — the Scout, the Herbalist and the Miner
 - D — the Armourer, the Alchemist and the Blacksmith
 
-For now, until the guild has a rank in the game, the Alchemist can be recruited from a
-new guild onward, offered on the recruiting board like any other type.
+For now, until the guild has a rank in the game, the Alchemist and the Blacksmith can be
+recruited from a new guild onward, offered on the recruiting board like any other type.
 
 The guild can hold more than one of a specialist type.
 ```
@@ -182,9 +182,11 @@ The guild can hold more than one of a specialist type.
 guild ranks exist". Guild rank isn't built, so nothing is gated by it yet; once it is,
 the Alchemist unlocks at D as the list says. It makes potions at home only, in "The
 Alchemist makes potions at home from gold and herb, for now", so on a dive it fights as a
-specialist and adds nothing else to a party. Its starting stats
-are in Guild Members' change "Starting stats by type", and until it has art it draws the
-missing-art stand-in, in Look and Feel.
+specialist and adds nothing else to a party. The Blacksmith being recruited the same way,
+though it unlocks at D too, is a going-ahead default, not yet the user's word; what it
+does is in "The Blacksmith makes weapons at home from gold and ore, for now". Their
+starting stats are in Guild Members' change "Starting stats by type", and their art is in
+Look and Feel.
 
 ## Change: The Cook's mead hall heal leaves out gear, for now
 
@@ -381,3 +383,90 @@ gold and herb, for now": a potion being made stands still while its Alchemist is
 the station is empty and carries on with the next one to work it, and a higher-rank herb
 costs no more gold. None of the docs settles them. The pending changes to this list above
 are unchanged; these go at the end of the list, after them.
+
+## Change: The Blacksmith makes weapons at home from gold and ore, for now
+
+> Proposed 2026-12-23 · for review
+
+**Where:** `## The Blacksmith`, last paragraph (new paragraphs after it)
+
+**Now says:**
+
+```
+The quality of the weapons the Blacksmith makes follows its tier — a grandmaster makes
+better weapons than an apprentice.
+```
+
+**Proposed:**
+
+```
+The quality of the weapons the Blacksmith makes follows its tier — a grandmaster makes
+better weapons than an apprentice.
+
+For now the Blacksmith makes weapons at home only. The blacksmith forge on the guild
+hall's map opens the Smithing page, where the player picks one of the six weapon kinds and
+a rank of ore, and it's made from gold and ore out of the guild's stores. The Blacksmith
+makes weapons only; armour stays the Armourer's. The shop sells weapons too, as it did.
+
+Each of the six kinds has a recipe of its own: which ore it takes, how many, and how much
+gold. For now there is one kind of ore and all six recipes are the same, placeholders to
+be balanced later: 2 ore whatever its rank, and 40 gold for F ore, the gold doubling with
+each rank as the shop's prices do. The ore that goes into a weapon is all of one rank. The
+class and quality it comes out at are covered in the Equipment doc.
+
+For now the Blacksmith works the forge by the same rules the Alchemist works its station:
+one assigned Blacksmith, who can be picked while away but works only at home; one weapon
+at a time, paid for when it starts, with no cancelling; and only time with an assigned
+Blacksmith at home counting, so the weapon stands still the rest of the time and keeps its
+progress. If the assigned Blacksmith is dismissed or dies, the station is left empty. A
+weapon takes 5 minutes from F ore, doubling at each rank, both placeholders, and carries
+on while the game is closed. It goes into the guild's stores by itself when it's done.
+
+For now a Blacksmith on a dive fights as a specialist and adds nothing else, with no
+repairs in the field. Repairs at the guild hall need no Blacksmith.
+```
+
+**Why:** The user, 2026-12-23: "I do want to create an alchemist page and a smithing
+page", with one herb and one ore for now. A recipe for each weapon, kept in the game's
+tuning file, is the user's too: "do this in a way that herbs could be different and the
+gold amounts could be different and the herb amount can be different but for now just set
+them all to the same value". So is the shop still selling weapons: "Right now just leave
+the shop alone ... Just let it stay as it is as we pull out these other pieces".
+
+The rest are going-ahead defaults, not yet the user's word and cheap to change. 40 gold is
+set against the shop, which pays 30 to 40 gold for an F weapon and charges 60 to 80: a
+cheaper recipe would let the player make weapons and sell them at a profit forever, and at
+40 making one is still cheaper than buying it. The gold doubles with the ore's rank for
+the same reason, where a potion's, which can't be sold, stays the same. The station's
+rules are in "The Alchemist makes potions at home from gold and herb, for now", and follow
+Core Concept's `## The Barracks and the Stations`, where this station is called the
+smithy. The time follows Equipment's `## Where Gear Comes From`: "a low-class piece takes
+minutes, a high-class one takes hours". The original's field repair stays as the
+longer-term design; it isn't built. The defaults most likely to matter are proposed as
+questions in "Questions on making weapons".
+
+## Change: Questions on making weapons
+
+> Proposed 2026-12-23 · for review
+
+**Where:** `## Open Questions`, which now reads "None."
+
+**Now says:**
+
+```
+None.
+```
+
+**Proposed:**
+
+```
+- How much gold and ore does a weapon take, and how long does it take to make? The default
+  is 2 ore, 40 gold and 5 minutes from F ore, the gold and the time doubling at each rank.
+- Is a weapon's class the rank of the ore that went into it, or does the Blacksmith's tier
+  set it? The default is the ore's rank, up to the class the tier makes at.
+```
+
+**Why:** Both have a default for now, in "The Blacksmith makes weapons at home from gold
+and ore, for now" and Equipment's change "A made weapon's class is its ore's rank, up to
+its Blacksmith's tier, for now". None of the docs settles them. The pending changes to
+this list above are unchanged; these go at the end of the list, after them.

@@ -207,6 +207,27 @@ and nothing below asks about them.
 
     **Answer:**
 
+### Making weapons
+
+The Blacksmith makes the six kinds of weapon at home, from gold and ore, on a page the
+blacksmith forge on the map opens. The shop still sells weapons too. Those are settled,
+and nothing below asks about them.
+
+69. **What a weapon costs and how long it takes.** Going ahead with: 2 ore, 40 gold and 5
+    minutes for any F-class weapon, the gold and the time doubling with each class above.
+    The shop charges 60 to 80 gold for an F weapon and pays 30 to 40 for one, so making a
+    weapon is cheaper than buying it, but making them to sell doesn't pay. Fine? (Cheap to
+    change.)
+
+    **Answer:**
+
+70. **What sets a weapon's class.** Going ahead with A. (Cheap to change.)
+    - A: The rank of the ore used, up to the class the Blacksmith's tier can make: a
+      Novice makes F only, an Apprentice F or E, and so on.
+    - B: The Blacksmith's tier alone, whatever the ore's rank.
+
+    **Answer:**
+
 ### Dungeon gold and fees
 
 A cleared floor pays a count drawn from its enemy count less two up to its enemy count,
@@ -352,8 +373,8 @@ That's built.
 
 ### Specialists' gear
 
-A specialist — the Cook, the Porter, the Alchemist — has the three accessory slots a
-diver has, and no weapon. That's built.
+A specialist — the Cook, the Porter, the Alchemist, the Blacksmith — has the three
+accessory slots a diver has, and no weapon. That's built.
 
 66. **What a specialist can wear.** The Specialists doc says a specialist has no weapon
     and no armour; the Equipment doc gives it accessory slots, and any member can put any

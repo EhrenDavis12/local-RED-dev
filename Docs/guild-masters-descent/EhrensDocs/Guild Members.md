@@ -409,12 +409,14 @@ with these:
 | Cook | 6 / 7 / 8 / 4 / 5 |
 | Porter | 8 / 5 / 7 / 4 / 6 |
 | Alchemist | 4 / 6 / 5 / 8 / 7 |
+| Blacksmith | 8 / 5 / 6 / 4 / 7 |
 
 The six combat types' lines are Battle Test's teams with the one point of help each
 member gets there taken off its primary stat. For now the Cook's and the Porter's are 2
 up in every stat, in step with the fighters. For now the Alchemist's runs 8, 7, 6, 5, 4
 down its own stat order, Intelligence first, as the Cook's and the Porter's run down
-theirs, a placeholder. For now a recruit on the recruiting board
+theirs, a placeholder, and the Blacksmith's does the same, Strength first. For now a
+recruit on the recruiting board
 varies from its type's line by up to 1 point either way in each stat, kept between 1 and
 9.
 ```
@@ -429,7 +431,9 @@ is proposed as a question in "A question on the Cook's and the Porter's starting
 This doc's `Combat.md` seconds list already uses these lines. Its Rogue worked list
 doesn't, and has a change note of its own. Battle Test doesn't cover the Alchemist
 either; its line is a going-ahead default put to the user, 2026-12-04, and cheap to
-change.
+change. Nor does it cover the Blacksmith, whose line is a going-ahead default too, down
+the order `## Stat Weighting by Type` gives it: Strength, Luck, Constitution, Dexterity,
+Intelligence.
 
 ## Change: A question on the Cook's and the Porter's starting stats
 

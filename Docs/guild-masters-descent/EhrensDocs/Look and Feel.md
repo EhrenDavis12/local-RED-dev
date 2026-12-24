@@ -207,6 +207,16 @@ the best". Asset:
 - Game sheets: attack, hit (the hurt) and death, in
   `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/handoff/characters/Knight/`.
 
+**Blacksmith.** Design 2 with the hammer fix (animation item #176). For now his ready pose
+stands in battle, and his relaxed pose is in menus and round icons. Files:
+`/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/blacksmith/basekey_v1/`.
+- Hurt (animation item #294, 2026-12-14): "Black smith Hurt is approved."
+- Attack, one swing (animation item #375, 2026-12-23): "Blacksmith attack approved".
+- His idle, run and death aren't made yet. The ready pose stands in for the idle and the
+  run, and he dissolves when he dies, as in "Enemy death dissolve".
+- Game sheets: attack and hit (the hurt), in
+  `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/handoff/characters/Blacksmith/`.
+
 **Six-pose sets.** Relaxed, ready, attack start, attack end, hurt and dead, approved for:
 - Assassin (animation item #250, 2026-11-17): "assasin approved."
 - Archer (animation item #251, 2026-11-19): "archer 6 poses is approved"
@@ -224,8 +234,6 @@ the best". Asset:
   `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/mage/ready_v2/`.
 - Brute, stance G_s3741 (animation item #12).
 - Porter, design 4 (animation item #117), "for now".
-- Blacksmith, design 2 with the hammer fix (animation item #176):
-  `/Users/ehrendavis/work/local-RED-dev/src/asset-animation-demo/local_runs/characters/blacksmith/basekey_v1/`.
 - Alchemist, design 3 (animation item #120), her ready pose standing in battle and her
   relaxed pose in menus and round icons until her animations exist.
 - Cleric, design 1 with healing stance 4 (animation items #178 and #183).
@@ -551,8 +559,9 @@ base without a new map.
 It holds twelve buildings: arena, guild, cave, home, armory, about, shop, settings, mead
 hall, alchemist hall, blacksmith forge and the blue Test Arena at the bottom left. The
 alchemist hall opens the Alchemist's page, which wears the game's approved look. Its
-picture overlaps a corner of the guild's, and a tap there opens the guild. The armory and
-the forge are drawn but open nothing until they have a room.
+picture overlaps a corner of the guild's, and a tap there opens the guild. The blacksmith
+forge opens the Smithing page, in the same look. The armory is drawn but opens nothing
+until it has a room.
 
 The Test Arena is a tool for testing as a developer, and it always shows for now. The
 user, 2026-12-18: "This arena is meant for kind of dev testing in a way. Just always show

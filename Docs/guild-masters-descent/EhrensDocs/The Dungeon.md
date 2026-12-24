@@ -797,14 +797,18 @@ healing potions short of the plan go in with what the stores hold. The pile neve
 more of a kind at a rank than the stores do. The pile holds at most 1 potion for each
 member of the party, plus 10 for each Porter in it, whatever the Porter's tier, every
 kind and rank counted and no limit on
-any one member, and a dive asked to pack more is refused before anything is spent. For
-now each member adds one healing potion to the pile as they're picked, while the stores
-have one left and the pile has room, and taking a member off never changes the pile.
+any one member, and a dive asked to pack more is refused before anything is spent. The
+guild remembers the pile the last dive was planned with, and the next plan starts from it,
+each count lowered to what the stores hold; for now, picking more members then adds
+nothing to it. Before the guild's first dive, each member adds one healing potion to the
+pile as they're picked, while the stores have one left and the pile has room. Taking a
+member off never changes the pile.
 When the pile is over the party's limit, after a member or a Porter is taken off,
 planning shows a warning, "<n> picked, can carry <m>", on the Potions control and in the
 Potions pop-up; the count can be lowered but not raised, and the party can't go in until
-the pile fits. Nothing is ever removed from the pile for the player. The counts are
-never saved: leaving the board drops them. A played mission has no planning
+the pile fits. Nothing over the limit is ever removed from the pile for the player. The
+remembered pile is saved with the guild, but counts changed in a plan that never goes in
+are dropped on leaving the board. A played mission has no planning
 step, so for now its start packs a pile of its own, one healing potion for each member
 sent for as long as the stores last.
 
@@ -831,8 +835,11 @@ taking none of the room counted at the dive's end, in "For now a dive drops ore,
 and healing potions, and gear on set floors", departs from the original's
 `## The Dungeon`, "A potion takes 1 slot, and so does an item of loot — they cost the
 same, because if loot were free a party would simply fill every slot with potions", so
-it stays a question. Each member adding one as they're picked, and the counts not being
-saved, are cheap to change.
+it stays a question. The next plan starting from the last dive's pile is the user's,
+2026-12-18: "We need to save the potion configurations as well. Whatever they last used.
+If they're available that's what we use again." A party picked by hand starting from it
+too, picking more members then adding nothing, and each member adding one before the first
+dive are going-ahead defaults, cheap to change.
 
 ## Change: Buff potions are packed for a dive and come back at its end, for now
 
@@ -858,9 +865,11 @@ the raid.
 Buff potions go in the raid's pile with the healing ones, and count as potions wherever
 the pile is counted, its limit included. For a dive, the player chooses how many of each
 buff kind at each rank the party packs while planning it, and going in or re-entering
-packs exactly those from the stores. Every kind starts at none. The pile never holds
-more of a kind at a rank than the stores hold of it, and a dive whose plan asks for more
-of a buff kind at a rank than the stores now hold is refused before anything is spent.
+packs exactly those from the stores. Every kind starts at what the last dive was planned
+with, lowered to what the stores hold, and at none before the first dive. The pile never
+holds more of a kind at a rank than the stores hold of it, and a dive whose plan asks for
+more of a buff kind at a rank than the stores now hold is refused before anything is
+spent.
 While choosing, the player sees how many of each kind at each rank the stores hold and
 how many the party has packed out of its limit.
 For now a played mission packs no buffs, and no buff drops as loot on a dive.
@@ -874,8 +883,9 @@ the user's "One shared pile no longer slotted item." (2026-12-03).
 The original's "A potion takes 1 slot" doesn't say whether a buff counts as one, and
 nothing says how buffs are packed or where the unused ones go. A played mission packing
 none, and no buff dropping as loot, are defaults the build chose, not yet the user's word,
-proposed as questions in "Questions on buff potions in the dive". Each kind starting at
-none is cheap to change.
+proposed as questions in "Questions on buff potions in the dive". What each kind starts at
+follows "Healing potions are packed at the start of a raid and come back at its end, for
+now".
 
 ## Change: A question on what gold a retreat keeps
 
@@ -1166,16 +1176,20 @@ The dungeon board is also where the player enters a dungeon, and where they re-e
 any rest area reached so far.
 
 The guild keeps three saved teams, Team 1, Team 2 and Team 3, saved with the guild. A
-saved team is who goes and the spot each one stands on. While planning a party, the
+saved team is who goes, the spot each one stands on and the potions they pack. While
+planning a party, the
 player can pick a saved team, which fills the grid with its members on their saved spots
 in place of whatever was planned, and the player edits from there. A team can be picked
 only when every member in it is available — still in the guild, not injured, not below
 half health and not out on a mission; one that isn't shows but can't be picked. A party
 is saved into a team on the second planning step, where it's arranged on the grid: the
 player can save it into any of the three, over whatever it held, with the members picked
-on the spots they stand on. A team is never saved during a dive. A saved team holds no
-potions, so picking it adds one healing potion to the party's pile for each member, in
-saved order, as picking anyone does.
+on the spots they stand on and the pile as it's planned. A team is never saved by the
+player during a dive. When a dive goes in with exactly a saved team's members on their
+saved spots, that team's pile becomes the one the dive was planned with. Picking a team
+packs its pile, each count lowered to what the stores hold; one that goes over the
+party's limit is flagged and never cut. A team saved before teams held potions adds one
+healing potion for each member instead, in saved order.
 ```
 
 **Why:** The user, 2026-11-18: "I also what a place where i can save team formations.
@@ -1183,8 +1197,10 @@ give me 3 slots to save 3 team formations. a fomratoin is available to select fo
 dongeon if all members in that team are available. clicking the formation auto populates
 those characters for the doungon dive." Where a team is saved, 2026-12-03: "The Dive
 screen should not have the save formations it should be on the Arragned screen." No doc
-has saved teams. What "available" means, and a saved team holding no potions, are
-defaults the build chose, not yet the user's word, and cheap to change.
+has saved teams. A saved team holding its potions is the user's, 2026-12-18: "We need to
+save the potion configurations as well." What "available" means, and flagging a team's
+pile that is over the limit rather than cutting it, are defaults the build chose, not yet
+the user's word, and cheap to change.
 
 ## Change: Questions on the floor power budget
 

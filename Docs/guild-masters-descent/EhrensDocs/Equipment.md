@@ -634,3 +634,50 @@ ends, 2–4 is 2 against the knife band's 10, under a quarter, so this doc's own
 of an F knife coming out 2–4 or 10–12 would break the rule; counted in whole figures,
 ends included, it holds. Armour's range is measured the same way.
 
+## Change: A made weapon's class is its ore's rank, up to its Blacksmith's tier, for now
+
+> Proposed 2026-12-23 · for review
+
+**Where:** `## Quality`, last paragraph (new paragraphs after it)
+
+**Now says:**
+
+```
+When the guild holds more than one Blacksmith, it is the Blacksmith assigned to the smithy
+whose tier, Strength and Luck set the weapon quality.
+```
+
+**Proposed:**
+
+```
+When the guild holds more than one Blacksmith, it is the Blacksmith assigned to the smithy
+whose tier, Strength and Luck set the weapon quality.
+
+For now a weapon's class is the rank of the ore that went into it, and the Blacksmith's
+tier is the highest class it can make: a Novice makes F only, an Apprentice F or E, and so
+on up to a Grandmaster SSS, who makes every class. A Blacksmith can't use ore of a rank
+above that.
+
+For now the width of a made weapon's span and its Durability are rolled as any piece's
+are. The Blacksmith's Strength then places the span in its class's band: Strength /
+(Strength + 5) of the way from the lowest place it fits to the highest, to the nearest
+whole number. The 5 is a placeholder. The Luck check follows, from the bag the Blacksmith
+fights with, and a first True's raise is rounded up. Worn gear counts, in Strength and in
+Luck. A second True that bumps the weapon up a class does so even past the Blacksmith's
+tier, and the span keeps its width; at SSS it stays at the top of the band. All of it is
+fixed when the weapon is started, so changing the Blacksmith or its gear after that
+changes nothing, and none of it shows until the weapon is done.
+```
+
+**Why:** All of this is going-ahead defaults, not yet the user's word and cheap to change.
+For the owner to reconcile: this section says "The tier decides which class the crafter
+makes at", and the ore a dive drops carries a rank of its own; the build reads the tier as
+a cap and lets the ore decide below it, proposed as a question in Specialists' change
+"Questions on making weapons". Strength placing the span, the two pulls and the bump in
+class are this section's own; how far up a given Strength places it follows the
+Alchemist's rule for a potion, in Specialists' change "The Alchemist makes potions at home
+from gold and herb, for now", with 5 where that has 10. The 5 puts a new Blacksmith's span
+above the middle, where the shop's rolls average, since this section says a crafter
+"produces better than the shop's baseline". One thing for the owner to know: a span that
+keeps its width when it goes up a class is always narrower than a quarter of the new band,
+where a rolled span never is.

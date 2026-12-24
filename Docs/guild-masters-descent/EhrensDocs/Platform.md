@@ -122,6 +122,12 @@ never re-rolls a potion being made. The recipe isn't saved, so changing one neve
 a potion already paid for. A save from before the Alchemist made potions loads with nobody
 assigned, no potion being made and no amounts, every potion in it rolling as it's used.
 
+The forge's station is saved the same way: who is assigned, and the weapon being made with
+its time left and the class, damage range and Durability already fixed for it. So closing
+and opening the game never re-rolls a weapon being made, and changing a recipe never
+touches one already paid for. A save from before the Blacksmith made weapons loads with
+nobody assigned and no weapon being made.
+
 Experience is saved exactly, as a whole number of parts of a point, 21,621,600 parts to
 the point. That is 360,360, which every party size from 1 to 15 divides, times 60, so a
 point of an enemy's cost pays a whole number of parts — a thirtieth of a point at F, a

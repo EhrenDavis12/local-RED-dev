@@ -145,8 +145,9 @@ The dungeon board, finding and entering dungeons, and training missions.
   member's gear locked for a dive for now, a piece's stats showing in the picker and in
   the shop, questions on shields and potions, a question on what each armour type adds, a
   span counted in whole figures, ends included, gear assigned in the Barracks, the
-  question on a piece's numbers naming the Barracks, and a mission reading gear once as
-  it's sent).
+  question on a piece's numbers naming the Barracks, a mission reading gear once as
+  it's sent, and a made weapon's class being its ore's rank up to its Blacksmith's tier
+  for now).
 - `EhrensDocs/Guild Members.md` — proposed changes to Guild Members.md (open questions on
   recruits and promotion, who shares a combat's experience and a stand-off's for now, help
   follows the board live, an open question on sharing experience, a specialist's K from
@@ -193,6 +194,7 @@ The dungeon board, finding and entering dungeons, and training missions.
     - Finding dungeons
     - Buff potions
     - Making potions
+    - Making weapons
     - Dungeon gold and fees
     - Gear finds
     - Soul gems and rank up
@@ -204,8 +206,8 @@ The dungeon board, finding and entering dungeons, and training missions.
   special waiting to go off and the three saved teams, experience saved exactly in whole
   parts of a point, and an old save's armour and shields moved into the accessory slots as
   the new armour types, and a save from a version where specialists wear accessories
-  reported as newer by an older one, and the Alchemist's station, the potion being made
-  and every made potion's amount.
+  reported as newer by an older one, the Alchemist's station, the potion being made
+  and every made potion's amount, and the forge's station and the weapon being made.
   - Orientation
   - Saving
   - Open Questions
@@ -234,10 +236,11 @@ The dungeon board, finding and entering dungeons, and training missions.
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
   open questions on the Cook, every potion carrying a rank for now, questions on potion
-  ranks, the Alchemist recruited from the
-  start for now, the Cook's mead hall heal leaving out gear for now,
+  ranks, the Alchemist and the Blacksmith recruited
+  from the start for now, the Cook's mead hall heal leaving out gear for now,
   its Luck check counting a Lucky Charm, a specialist wearing only rings, the amulet
   and the charm for now, the Alchemist making potions at home from gold and herb for now,
-  and questions on making potions).
+  questions on making potions, the Blacksmith making weapons at home from gold and ore for
+  now, and questions on making weapons).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.
