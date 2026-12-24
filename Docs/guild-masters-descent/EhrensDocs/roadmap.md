@@ -141,7 +141,7 @@ The dungeon board, finding and entering dungeons, and training missions.
   guild's rank, one weapon and three accessory slots with the five accessories, a
   specialist's slots taking only the five accessories, a broken
   piece adding nothing, each hit wearing one piece of armour picked at random, the shop
-  selling healing potions and the five buffs, F rank and rolled when used, for now, a
+  selling no potions, a
   member's gear locked for a dive for now, a piece's stats showing in the picker and in
   the shop, questions on shields and potions, a question on what each armour type adds, a
   span counted in whole figures, ends included, gear assigned in the Barracks, the
@@ -192,6 +192,7 @@ The dungeon board, finding and entering dungeons, and training missions.
     - Guild rank
     - Finding dungeons
     - Buff potions
+    - Making potions
     - Dungeon gold and fees
     - Gear finds
     - Soul gems and rank up
@@ -231,10 +232,11 @@ The dungeon board, finding and entering dungeons, and training missions.
   now, and questions on finding and claiming a dungeon).
 - `EhrensDocs/Specialists.md` — proposed changes to Specialists.md (two Cooks heal twice
   as much, a dead Cook adds nothing and a Cook's dive heal grows with its tier for now,
-  open questions on the Cook, every potion carrying a rank and its amount rolled when
-  it's used for now, questions on potion ranks, and the Alchemist recruited from the
-  start with no ability yet for now, the Cook's mead hall heal leaving out gear for now,
-  its Luck check counting a Lucky Charm, and a specialist wearing only rings, the amulet
-  and the charm for now).
+  open questions on the Cook, every potion carrying a rank for now, questions on potion
+  ranks, the Alchemist recruited from the
+  start for now, the Cook's mead hall heal leaving out gear for now,
+  its Luck check counting a Lucky Charm, a specialist wearing only rings, the amulet
+  and the charm for now, the Alchemist making potions at home from gold and herb for now,
+  and questions on making potions).
 
 The design docs themselves are the source of truth; consult them, not this map, for content.

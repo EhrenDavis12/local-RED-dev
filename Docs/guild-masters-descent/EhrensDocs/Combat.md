@@ -817,8 +817,9 @@ is drunk.
 Drinking costs the attack and nothing else. The member strikes no one and stays on their
 own spot, wears no weapon, charges no bar, and pulls no Luck token, so no free attack
 follows; their next cooldown then starts as it would after an attack. A drink is one of
-the member's own cooldown cycles for any lasting effect they cast. A drink heals a number
-rolled in its potion's band as it's drunk, never past the member's maximum health. A
+the member's own cooldown cycles for any lasting effect they cast. A drink heals the
+potion's own amount if the Alchemist made it, and any other potion heals a number rolled
+in its band as it's drunk, never past the member's maximum health. A
 member at full health can still be ordered to drink: the potion and the attack are used
 up and nothing is healed.
 
@@ -872,9 +873,9 @@ one pile is the user's, 2026-12-03: "One shared pile no longer slotted item." Ev
 standing order ending with the pile's last healing potion, Auto drinking from the pile
 with the first cooldown first, and the count showing just the number from 10 up are
 defaults the build chose, not yet the user's word, proposed as questions in "Questions
-on drinking a potion"; the count's look is cheap to change. The heal rolled in the
-potion's band is in Specialists' change "Every potion carries a rank, and its amount is
-rolled when it's used, for now"; the count taking every rank together is a going-ahead
+on drinking a potion"; the count's look is cheap to change. What a drink heals is in
+Specialists' change "Every potion carries a rank, for now"; the count taking every rank
+together is a going-ahead
 default, cheap to change, proposed as a question in Look and Feel.
 
 ## Change: Questions on drinking a potion
@@ -1156,10 +1157,10 @@ in progress has resolved; if the battle ends first, nothing is used. It takes on
 of its kind from the party's pile, and reaches every party member alive at that moment,
 a specialist too, for the rest of that battle. No one is reached later, and no monster
 is reached at all. A use can be taken only while the pile holds one of its kind that no
-use still waiting has spoken for. A stat buff's raise is rolled once, in its potion's
-band, as the use takes effect, and every member it reaches gets that same raise. Using
-a kind that's already running replaces the running raise with the new roll, even a
-lower one.
+use still waiting has spoken for. A stat buff's raise is its potion's own amount if the
+Alchemist made it, and any other potion's is rolled once, in its band, as the use takes
+effect; every member it reaches gets that same raise. Using a kind that's already running
+replaces the running raise with the new one, even a lower one.
 
 A buff's raise counts everywhere the battle reads that stat: damage, defence, each
 cooldown wait, the support ring's help, which of two attacks ready on the same tick goes
@@ -1213,15 +1214,16 @@ each other for the same tokens.
 Every Luck check a character makes draws from the same bag, so the checks compete with
 each other for the same tokens.
 
-A God's Wish turns a number of the Falses left in each reached member's bag into Trues,
-rolled once for the use from its potion's band in the Specialists doc: a bag with fewer
-Falses left than the roll converts what it has, and the bag holds as many tokens
+A God's Wish turns a number of the Falses left in each reached member's bag into Trues:
+its potion's own amount if the Alchemist made it, and for any other potion a number rolled
+once for the use from its band in the Specialists doc. A bag with fewer Falses left than
+that number converts what it has, and the bag holds as many tokens
 as before. For now, when a True is drawn while any converted True is still in the bag, a
 converted one is spent first, whatever the check. When the battle ends — won, lost, in a
 stand-off, or with the party turning back out of it — every converted True still unspent
 turns back into a False and stays in the bag. A God's Wish used while one is already
 running turns back what's left of the first before converting afresh, so a bag never
-holds more converted Trues than one wish's roll.
+holds more converted Trues than one wish converts.
 ```
 
 **Why:** Specialists' `## The Alchemist` says God's Wish turns some Falses into Trues,

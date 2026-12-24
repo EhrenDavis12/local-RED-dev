@@ -47,7 +47,7 @@ Dungeon diving yields materials or items, and the floor itself pays gold. A dive
 drop a weapon or a piece of armour on certain floors. For now the materials and items are
 ore, herb and the healing potion. When a floor is cleared, each enemy on it has its own
 one-in-four chance to drop something: one time in four one healing potion, F rank
-whatever the dungeon's rank, the same as a bought one, and the other three times one ore
+whatever the dungeon's rank, and the other three times one ore
 or one herb, at even odds. The loot drops with the
 floor's gold, and only once every battle on the floor is won, so a floor the party leaves
 early drops nothing, and neither does a rest area. A floor's drops are rolled again each
@@ -57,7 +57,7 @@ a second time. Each unit of ore or herb records the rank of the dungeon it came 
 A find the party has no room for isn't lost: the find is shown while the dive is running
 and the party can throw something away to make room for it. What comes
 home goes into the guild's stores: ore and herb counted by kind and rank, and a dropped
-potion with the bought ones. Nothing found is in the stores until the party goes home,
+potion with the others there. Nothing found is in the stores until the party goes home,
 and the rest area says so: "Go home to put your finds in the stores."
 ```
 

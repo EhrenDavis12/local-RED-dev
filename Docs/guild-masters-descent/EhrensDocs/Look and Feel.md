@@ -420,8 +420,8 @@ equipped items. They just show the items that are not equipped." (queue item #26
 Sell side has Materials as its sixth category, listing the ore and herb in the stores, one
 card per kind and rank. Each card carries the picture, the rank badge, how many are held
 as "12 in stores" (999+ above 999) and the price of one; one unit sells per tap, and
-after a sale the stack stays picked while units are left. Buy has no Materials. The
-category rows stand closer together on Sell so all six fit.
+after a sale the stack stays picked while units are left. Buy has no Materials and no
+Potions. The category rows stand closer together on Sell so all six fit.
 
 **The Barracks.** The Barracks has no details page: the selected member's card holds
 everything. The user, 2026-12-11: "just remove the details, Page. ... that should bring
@@ -539,8 +539,8 @@ base without a new map.
 
 It holds twelve buildings: arena, guild, cave, home, armory, about, shop, settings, mead
 hall, alchemist hall, blacksmith forge and the blue Test Arena at the bottom left. The
-armory, the alchemist hall and the forge are drawn but open nothing until they have a
-room.
+alchemist hall opens the Alchemist's page, which wears the game's approved look. The
+armory and the forge are drawn but open nothing until they have a room.
 
 The Test Arena is a tool for testing as a developer, and it always shows for now. The
 user, 2026-12-18: "This arena is meant for kind of dev testing in a way. Just always show
@@ -613,8 +613,8 @@ other characters."
 portrait or an item's art, the rank badge sits on the picture's bottom-right corner and
 overlaps it only a little. With a small icon, like a member's small round icon or a small
 item icon, the badge and the icon sit side by side, and the badge never covers the icon.
-Every potion wears its rank this way wherever it's drawn: the shop, the Potions pop-up,
-the stores and the battle screen's potion buttons. So do the Shop's other products and the
+Every potion wears its rank this way wherever it's drawn: the Potions pop-up, the stores
+and the battle screen's potion buttons. So do the Shop's products and the
 loot in the victory list and the end-of-dive loot list, whose ore and herbs wear their
 rank too. The user, 2026-12-11: "The picture that the icon ranking is
 going over is a picture, then attach the icon image to the corner of that picture if the

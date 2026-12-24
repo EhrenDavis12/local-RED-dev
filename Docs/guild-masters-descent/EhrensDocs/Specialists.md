@@ -63,7 +63,7 @@ None.
 its tier, for now", and so is its mead hall heal leaving out gear, in "The Cook's mead hall
 heal leaves out gear, for now".
 
-## Change: Every potion carries a rank, and its amount is rolled when it's used, for now
+## Change: Every potion carries a rank, for now
 
 > Proposed 2026-12-04 · for review
 
@@ -83,32 +83,36 @@ The band doubles at each rank, the same way the buff band above it does.
 
 For now every potion carries a rank, F to SSS, the healing potion and all five buffs
 alike, and the guild counts its potions by kind and rank: the stores, a raid's pile and
-a dive's plan each hold a count of every kind at every rank, and two potions of one kind
-and rank are the same. A potion keeps its rank wherever it goes — into a raid's pile,
-back to the stores when the raid ends, and through a played mission. A potion's amount
-is rolled when it's used, never when it's bought, dropped or packed: a healing potion's
-as it's drunk, a buff's as its use takes effect. The roll is a whole number from the
-bottom of its rank's band to the top, both ends included, every one as likely, and the
-four stat buffs share the one buff band. God's Wish carries a rank like any potion, and
-turns a number of Falses into Trues rolled in its rank's band, from 2 to 3 at F up to 8
-to 10 at SSS: a table of its own rather than a band that doubles, no rank worse than the
-one below it at either end. Wherever the game, not the player, picks which
+a dive's plan each hold a count of every kind at every rank. A potion the Alchemist makes
+carries an amount of its own too, inside its rank's band and fixed when it's made. A
+potion keeps its rank, and its amount if it has one, wherever it goes — into a raid's
+pile, back to the stores when the raid ends, and through a played mission. Any other
+potion, one found on a dive included, has its amount rolled when it's used, never when
+it's dropped or packed: a healing potion's as it's drunk, a buff's as its use takes
+effect. The roll is a whole number from the bottom of its rank's band to the top, both
+ends included, every one as likely, and the four stat buffs share the one buff band.
+God's Wish carries a rank like any potion, and turns a number of Falses into Trues from
+its rank's band, from 2 to 3 at F up to 8 to 10 at SSS: a table of its own rather than a
+band that doubles, no rank worse than the one below it at either end. Wherever the game,
+not the player, picks which
 potion of a kind to use — a drink, a buff use, the healing potion a newly picked member
 adds to a dive's plan, or a played mission's packing — it takes the lowest rank first.
 ```
 
 **Why:** The user, 2026-12-04, approving potion ranks: "If you have the docs to support
 it yes!" `## The Alchemist` gives each rank a band and says a buff "raises its stat by a
-number rolled" from it. Counting potions by kind and rank, rolling the amount as it's
-used, the roll's even odds, and the lowest rank going first are going-ahead defaults,
-cheap to change; the first two and the last are proposed as questions in "Questions on
-potion ranks". The original also says the Alchemist's Intelligence and Luck place a
-brewed potion inside its band, which a potion counted only by kind and rank can't hold,
-so brewing will need a brewed potion to carry a figure of its own. Nothing brews yet:
-a dive drops F, and the shop sells every rank up to the guild's, which is F while no
-guild rises above it, so every potion in the game is F and rolls across the whole F band.
-God's Wish's ends are the original's; the ranks between are placeholders, kept in the
-game's tuning file with the others.
+number rolled" from it, and that the Alchemist's Intelligence and Luck place a potion
+inside its band. So a potion the Alchemist makes carries the amount it was given, and any
+other, with no Alchemist to place it, rolls across its rank's whole band. Counting potions
+by kind and rank, a made potion's amount being fixed when it's made, any other's being
+rolled as it's used, the roll's even odds, and the lowest rank going first are going-ahead
+defaults, not yet the user's word, cheap to change. When the amount is set and which rank
+goes first are proposed as questions in "Questions on potion ranks". How a potion is made
+is in "The Alchemist makes potions at home from gold and herb, for now". A dive drops F
+potions alone, and a made potion takes its herb's rank, which is F while no guild rises
+above it, so every potion in the game is F but one a second True lifts to E. God's Wish's
+ends are the original's; the ranks between are placeholders, kept in the game's tuning
+file with the others.
 
 ## Change: Questions on potion ranks
 
@@ -131,14 +135,16 @@ None.
 - When the party holds one kind of potion at more than one rank, which is used first —
   when a member drinks, a buff is used, or a raid packs a healing potion for each member:
   the lowest rank, the highest, or one the player picks?
+- When the party holds potions of one kind and rank, some with an amount of their own and
+  some that roll, which is used first?
 ```
 
-**Why:** The game is built with a default for now on both, in "Every potion carries a
-rank, and its amount is rolled when it's used, for now": the amount rolled as it's used,
-and the lowest rank first. The pending changes to this list above are unchanged; these go
-at the end of the list, after them.
+**Why:** The first two have a default for now, in "Every potion carries a rank, for now":
+a made potion's amount fixed when it's made, any other's rolled as it's used, and the
+lowest rank first. The third has no default yet. The pending changes to this list above
+are unchanged; these go at the end of the list, after them.
 
-## Change: The Alchemist is recruited from the start and has no ability yet, for now
+## Change: The Alchemist is recruited from the start, for now
 
 > Proposed 2026-12-04 · for review
 
@@ -163,16 +169,16 @@ The guild can hold more than one of a specialist type.
 - D — the Armourer, the Alchemist and the Blacksmith
 
 For now, until the guild has a rank in the game, the Alchemist can be recruited from a
-new guild onward, offered on the recruiting board like any other type. For now, too, it
-has no ability and brews nothing.
+new guild onward, offered on the recruiting board like any other type.
 
 The guild can hold more than one of a specialist type.
 ```
 
 **Why:** The user, queue item #230: the Alchemist is "recruited from the start until
 guild ranks exist". Guild rank isn't built, so nothing is gated by it yet; once it is,
-the Alchemist unlocks at D as the list says. Brewing is a later item, so for now the
-Alchemist fights as a specialist and adds nothing else to a party. Its starting stats
+the Alchemist unlocks at D as the list says. It makes potions at home only, in "The
+Alchemist makes potions at home from gold and herb, for now", so on a dive it fights as a
+specialist and adds nothing else to a party. Its starting stats
 are in Guild Members' change "Starting stats by type", and until it has art it draws the
 missing-art stand-in, in Look and Feel.
 
@@ -250,3 +256,106 @@ diver's rule, in Equipment's `## Assignment` and its changes: they're changed in
 Barracks, locked for a dive, and a dead specialist's pieces come home a slot a piece. The
 one exception is the Cook's mead hall heal, in "The Cook's mead hall heal leaves out
 gear, for now".
+
+## Change: The Alchemist makes potions at home from gold and herb, for now
+
+> Proposed 2026-12-23 · for review
+
+**Where:** `## The Alchemist`, last paragraph (new paragraphs after it)
+
+**Now says:**
+
+```
+The Alchemist's Luck gets a check of its own, the same bag-pull check a crafted weapon
+or piece of armour gets — see the Equipment doc for how a True and a second True raise
+what gets brewed. Together with Intelligence, that's what places a potion inside its
+band and raises it — the same shape as a crafter's main stat and Luck for gear.
+```
+
+**Proposed:**
+
+```
+The Alchemist's Luck gets a check of its own, the same bag-pull check a crafted weapon
+or piece of armour gets — see the Equipment doc for how a True and a second True raise
+what gets brewed. Together with Intelligence, that's what places a potion inside its
+band and raises it — the same shape as a crafter's main stat and Luck for gear.
+
+For now the Alchemist makes potions at home only, not at a rest area. The alchemist
+building on the guild hall's map opens the Alchemist's page, where the player picks a
+potion, the healing potion or any of the five buffs, and it's made from gold and herb out
+of the guild's stores. Only the Alchemist makes potions, and the shop sells none; a dive
+still drops them.
+
+Each of the six kinds has a recipe of its own: which herb it takes, how many, and how much
+gold. For now there is one kind of herb and all six recipes are the same, placeholders to
+be balanced later. The herb that goes into a potion is all of one rank, and that is the
+potion's rank.
+
+For now the Alchemist works its station the way the Cook works the mead hall: the player
+picks the one Alchemist assigned to it, and that Alchemist works it only while at home,
+not while away on a dive or a mission. With no Alchemist working the station, no potion
+can be started. A potion takes real time to make, on the same clock as missions, and
+carries on while the game is closed: minutes at a low rank, longer at a higher one, both
+placeholders. One potion is made at a time. Its gold and herb are paid when it starts, and
+it goes into the guild's stores when it's done.
+
+For now the assigned Alchemist's Intelligence sets where in its rank's band a potion's
+amount lands, God's Wish's band included, and how far up a given Intelligence lands is a
+placeholder. Then comes the Luck check, from the Alchemist's own Luck bag. A False leaves
+the amount where it is. A True moves it half the remaining distance to the top of the
+band, and a second pull follows: a False holds it there, and a True takes it to the very
+top. If the amount was at the top before the check, a second True makes the potion one
+rank higher instead, at the top of that rank's band. The amount is fixed when the potion
+is made, and the potion carries it until it's used.
+```
+
+**Why:** The user, 2026-12-23: the page "should be making potions and activated by the
+alchemist building on the main page and in there, you need to use gold and herbs to create
+potions", "they could just select which potion", "for now just set them all to the same
+value same herb that's just for now" and "so now only the alchemist can create potions."
+A recipe for each kind, kept in the game's tuning file, is the user's too: "do this in a
+way that herbs could be different and the gold amounts could be different and the herb
+amount can be different". The Alchemist making potions at every rank is also the user's,
+2026-12-09: "I think its C.Both"; the shop's half of that answer gives way to this one.
+
+The potion taking its herb's rank is a reading put to the user, not yet the user's word.
+For the owner to reconcile: a crafted piece's class comes from its crafter's tier, in
+Equipment's `## Quality`, and nothing says what sets a potion's rank. The rest are
+going-ahead defaults, not yet the user's word and cheap to change, and they follow the
+originals: one assigned Alchemist, working only at home, from Core Concept's
+`## The Barracks and the Stations`, where the station is called the laboratory; the time a
+potion takes from Equipment's `## Where Gear Comes From`, where a craft "takes real time
+and runs on the same clock as missions"; and Intelligence, then the two pulls, from this
+section and Equipment's `## Quality`. One potion at a time, and paying when it starts, are
+defaults no doc speaks to. The original's "At a rest area, the Alchemist can brew from
+what the party has gathered" stays as the longer-term design; it isn't built. The defaults
+most likely to matter are proposed as questions in "Questions on making potions".
+
+## Change: Questions on making potions
+
+> Proposed 2026-12-23 · for review
+
+**Where:** `## Open Questions`, which now reads "None."
+
+**Now says:**
+
+```
+None.
+```
+
+**Proposed:**
+
+```
+- Is a potion's rank the rank of the herb that went into it, or does the Alchemist's tier
+  set it, the way a crafter's tier sets a piece's class? The default is the herb's.
+- How long does a potion take to make, and can the Alchemist make more than one at a time?
+  The default is minutes at a low rank, longer at a higher one, and one at a time.
+- What happens to a potion being made when its Alchemist leaves on a dive or a mission, is
+  dismissed or dies, or when the player assigns another?
+- Does a potion made from a higher-rank herb cost more gold?
+```
+
+**Why:** The first two have a default for now, in "The Alchemist makes potions at home from
+gold and herb, for now". The last two have none yet. None of the docs settles them. The
+pending changes to this list above are unchanged; these go at the end of the list, after
+them.

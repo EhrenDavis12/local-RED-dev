@@ -1,6 +1,6 @@
 # Open Questions — for the design docs' owner
 
-> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25, 2026-12-09 and 2026-12-16, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Buying soul gems with real money isn't built, so those questions say "the proposal is" instead.
+> **Status:** Questions the build is waiting on, asked 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-25, 2026-12-09, 2026-12-16 and 2026-12-23, for the design docs' owner to answer. Write an answer under each question; "going ahead with" means the game already does that, so answer only if you want it different. Buying soul gems with real money isn't built, so those questions say "the proposal is" instead.
 
 ## How to answer
 
@@ -35,8 +35,8 @@ each Porter.
    **Answer:**
 
 9. **Loot.** Going ahead with: when a party clears a floor, each enemy on it has a
-   one-in-four chance to drop something — one time in four a healing potion like the
-   shop's, otherwise one ore or one herb. Fine, or should an item of loot be something
+   one-in-four chance to drop something — one time in four an F-rank healing potion,
+   otherwise one ore or one herb. Fine, or should an item of loot be something
    other than a healing potion? (Cheap to change.)
 
    **Answer:**
@@ -168,14 +168,6 @@ The five buff potions — Wind Step, Dragon's Vein, Rock Skin, Ancient Gift and 
 are in the game. The player uses one from the battle screen and it helps the whole party
 for the rest of that fight.
 
-30. **Buffs at the shop.** Buffs come from the Alchemist, who brews nothing yet.
-    Going ahead with: the shop sells all five from the start, 30 gold each and God's Wish
-    40 at F rank, each rank above at double the rank below, up to the guild's rank. An F
-    buff raises its stat by 2 to 5, rolled when it's used (God's Wish turns 2 or 3
-    Falses into Trues at F, more at higher ranks). Fine? (Cheap to change.)
-
-    **Answer:**
-
 31. **Where a buff reaches.** Going ahead with: a buff's raise counts everywhere the
     fight uses that stat — the support ring's help, which of two attacks on the same tick
     goes first, and the Tank's Shields Up included. Rock Skin still never adds health.
@@ -192,6 +184,26 @@ for the rest of that fight.
 
 34. **Auto and buffs.** Going ahead with: Auto never uses a buff; only the player does.
     Should Auto use them too, and when? (Cheap to change.)
+
+    **Answer:**
+
+### Making potions
+
+The Alchemist makes the healing potion and the five buffs at home, from gold and herb, on
+a page the alchemist building on the map opens. The shop sells none. Those are settled,
+and nothing below asks about them.
+
+67. **How the Alchemist works.** Going ahead with: the player picks one Alchemist for the
+    station, who works it only while at home. One potion is made at a time, and it takes
+    minutes at a low rank and longer at a higher one, with the game closed too. The gold
+    and herb are paid when it starts. Fine? (Cheap to change.)
+
+    **Answer:**
+
+68. **How strong a made potion is.** Going ahead with: the potion's rank is the rank of
+    the herb used. The Alchemist's Intelligence, then two pulls from its Luck bag, set its
+    amount inside that rank's band, and the amount is fixed when it's made. A potion found
+    on a dive still rolls its amount when it's used. Fine? (Cheap to change.)
 
     **Answer:**
 
